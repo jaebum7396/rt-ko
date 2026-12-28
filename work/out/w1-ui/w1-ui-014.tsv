@@ -94,9 +94,9 @@
 94	항성계 탐사
 95	{g|Encyclopedia:WarhammerArmourGlossary}방어구{/g}를 착용하지 않은 상태에서 {g|Encyclopedia:HitPoints}체력{/g}을 10% 잃을 때마다 시스터 아젠타의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +5%, {g|Encyclopedia:MovementPoints}이동력{/g}이 +1 증가하며, 매 턴 시작 시 +<u>{g|Encyclopedia:Resolve}결의{/g}</u>만큼 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}을 얻습니다. 모든 {g|Encyclopedia:Bonus}보너스{/g}는 전투 종료 시 사라집니다.\n또한 방어구를 착용하지 않은 동안 시스터 아젠타의 결의가 {g|Encyclopedia:Injury}부상{/g} 하나당 +2, {g|Encyclopedia:Traumas}중상{/g} 하나당 +6 증가합니다. 부상과 중상으로 얻은 보너스는 치료 후 사라집니다.
 96	죽음의 그림자
-97	1{g|Encyclopedia:Round}라운드{/g} 동안 코르다의 모든 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 자동으로 치명타로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하며, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 2)</u>% 증가합니다.{br}\n<i>! 전투당 1회만 사용할 수 있습니다.</i>
+97	1{g|Encyclopedia:Round}라운드{/g} 동안 초르다의 모든 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 자동으로 치명타로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하며, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 2)</u>% 증가합니다.{br}\n<i>! 전투당 1회만 사용할 수 있습니다.</i>
 98	정화
-99	코르다는 적의 모든 {g|Encyclopedia:DamageGlossary}피해{/g}나 {g|Encyclopedia:Ability}능력{/g}을 <u>(2 × {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>% 확률로 무시합니다. 데몬의 공격이나 능력, {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 상대로는 이 확률이 두 배가 됩니다.\n또한 코르다는 {g|Encyclopedia:Resolve}결의{/g}를 계산할 때와 {g|Encyclopedia:CareerTacticianGlossary}마스터 택티션{/g} 능력에 {g|Encyclopedia:WarhammerFellowship}친화력{/g} 대신 의지력을 사용합니다.
+99	초르다는 적의 모든 {g|Encyclopedia:DamageGlossary}피해{/g}나 {g|Encyclopedia:Ability}능력{/g}을 <u>(2 × {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>% 확률로 무시합니다. 데몬의 공격이나 능력, {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 상대로는 이 확률이 두 배가 됩니다.\n또한 초르다는 {g|Encyclopedia:Resolve}결의{/g}를 계산할 때와 {g|Encyclopedia:CareerTacticianGlossary}마스터 택티션{/g} 능력에 {g|Encyclopedia:WarhammerFellowship}친화력{/g} 대신 의지력을 사용합니다.
 100	신앙의 방패
 101	우랄론이 핑크 호러, 데모넷, 플레이그베어러, 블러드레터 중 하나를 무작위로 소환합니다. 소환된 데몬은 전투 종료 시까지 우랄론의 편에서 싸웁니다. 전투에서 적을 9명 이상 처치하면 이 {g|Encyclopedia:Ability}능력{/g}을 다시 사용할 수 있습니다.
 102	지옥의 부름

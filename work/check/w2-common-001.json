@@ -7,6 +7,7 @@
  {"n": 40, "code": "length", "detail": "ratio 0.21 (ko 4 / en 19 chars, allowed 0.25-1.60)"},
  {"n": 41, "code": "length", "detail": "ratio 0.21 (ko 4 / en 19 chars, allowed 0.25-1.60)"},
  {"n": 63, "code": "length", "detail": "ratio 0.17 (ko 4 / en 23 chars, allowed 0.25-1.60)"},
+ {"n": 93, "code": "glossary", "detail": "Pattern -> 패턴 not found"},
  {"n": 109, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 153, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 168, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
