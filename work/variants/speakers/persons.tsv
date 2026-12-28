@@ -1,0 +1,61 @@
+# 게임 자료의 유닛 이름이나 판정에 적힌 영어 인물 이름(정규식) → 한국어 인물, 같은 인물의 화자 이름. 위에서부터 먼저 맞는 줄을 쓴다.
+# group 이 none 인 줄은 이름만 비슷하고 대상이 아닌 인물이다. person 칸에 까닭을 적는다.
+# group	name	person	speaker
+none	tech[-_ ]?priest|MB_AltarTemplumPriest|MonkPrior|electro-?priest	기계교
+none	Vox-Cleric|GenestealerCult	진스틸러 교단
+none	^Aurora$|GhostOfDawn	가면 쓴 예언자와 그 유령. 아스타르테스 오로라는 decisions.tsv 에 적는다
+none	ImperialZealot	코모라의 죄수
+none	Pilgrim|Footfall_Piligrim|penitent|repent|FaithRepentance	순례자와 회개하는 사람
+none	DrusianAcolyte	시민과 함께 쓰는 외침
+none	Sororitas_?Quest|UlfarQuest|BloodPreaching	이단 교단과 악마
+none	Q2_\w+Sister	에레비스 집안 자매
+none	InfernusSister|OrphanBad|SEArgentaSpecial	소로리타스가 아닌 사람
+none	EnforcerDetective3|EnforcerNeofit	집행관 시절의 흐로트코
+none	AstartesChest	물건
+astartes	UlfarInPrison|ArenaUlfar	울파르	UlfarInPrison
+astartes	GhostSpaceMarine	스페이스 울프	FriendlySpacewolfMarine
+astartes	ulfar	울파르	UlfarCompanion
+astartes	uralon|dark ?apostle	우랄론	Uralon_Companion
+astartes	zorael|death ?watch captain	조라엘	Blood_Raven
+astartes	thorbald|torbald|regind	토르발드	Torbald_WarCouncil
+astartes	halbrandt	할브란트	HalbrandtSpacewolfMarine
+astartes	doomscream|hel+_?brute	파멸의 비명	HellBrute_UlfarQuest
+astartes	word bearer|chaos ?(space ?)?marine|chaos chaplain	워드 베어러	ChaosSpacemarine_Preacher_Ranged
+astartes	space ?(wol|marine)|battle-brother	스페이스 울프	FriendlySpacewolfMarine
+ecclesiarchy	ZealotWitness|juth|doleful host	비탄의 군세 신도	VC_ZealotWitness_female
+ecclesiarchy	sisterling	스텔라	StellaCompanion
+sororitas	argenta|SororitasCompanion	아젠타	ArgentaCompanion
+sororitas	lorcanda|palatine	팔라틴 로르칸다	Lorcanda
+sororitas	SisterOfBattle|sister|sororit	이름 없는 전투 수녀	SisterOfBattleCutscene
+ecclesiarchy	hieronymus|doloroso|ZandorDrusian	히에로니무스 돌로로소	FootfallZandorDrusian
+ecclesiarchy	chaplain	채플린	SideQuestChaplain
+ecclesiarchy	adalbert	고해사제 아달베르트	ShipConfessorPeaceful
+ecclesiarchy	zeke|ziek	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush
+ecclesiarchy	hrotko	흐로트코	TheAlly_MeleeRanged_VoidshipTempleAmbush
+ecclesiarchy	klotus|clotus	수련자 클로투스	Clotus
+ecclesiarchy	th?add?eus	고해사제 타데우스	TaddeusTank_Melee_AstropathicChapelCH2
+ecclesiarchy	cecilia	고해사제 세실리아	Confessor_Chaos
+ecclesiarchy	tercitius	고해사제 테르키티우스	Confessor_Death
+ecclesiarchy	arabella	고해사제 아라벨라	Confessor_Eccl
+ecclesiarchy	zirmen	고해사제 지르멘	Confessor_Void
+ecclesiarchy	(?<!ca)stella|aegis|miraculist	스텔라	StellaCompanion
+ecclesiarchy	bernart	고해사제 베르나르트	DLC4_Bernart
+ecclesiarchy	claudius	고해사제 클라우디우스	BA_Claudius
+ecclesiarchy	lucius	루시우스	Lucius_Support_NPC
+ecclesiarchy	Chorda(Enforcer|Guard)|patrolling confessor	초르다의 순찰 고해사제	Footfall_ChordaEnforcer
+ecclesiarchy	drusian ?preacher	드루수스 교단 설교자	FootfallDrusianPreacher
+ecclesiarchy	Chaos_Preacher|self-proclaimed	자칭 고해신부	LT_Chaos_Preacher_Unique
+ecclesiarchy	LT_Preacher	하층 갑판의 성직자	LT_Preacher
+ecclesiarchy	TruePriest|young priest	봉건 세계의 젊은 사제	FW_HideAndSeek3_TruePriest_Male
+ecclesiarchy	FakePriest|old priest	봉건 세계의 늙은 사제	FW_HideAndSeek3_FakePriest_Male
+ecclesiarchy	FW_Preacher	봉건 세계의 성직자	FW_Preacher
+ecclesiarchy	Priest_Servant	이상 지대의 성직자	Priest_Servant
+ecclesiarchy	AZ_?Confessors	이상 지대의 고해사제들	AZ_Confessors
+ecclesiarchy	NPC_Priest|regimental priest	연대 사제	SurvivorCamp_NPC_Priest
+ecclesiarchy	ChaosPriest	이름 없는 고해사제	ChaosPriest
+ecclesiarchy	^Priest "Confessor"	이름 없는 고해사제	Priest_Confessor
+ecclesiarchy	Faith_Missionary	선교사	SoulMark_Faith_Missionary_Male
+ecclesiarchy	Anvylas|CardinalWitness	안빌라스 추기경	VC_CardinalWitness_male
+ecclesiarchy	Faith_Cardinal	추기경	SoulMark_Faith_Cardinal
+ecclesiarchy	hectarchius	고위 성직자 헥타르키우스	Prelate_Hectarchius
+ecclesiarchy	Patient_Priest|PriestAmalgam|cleophanes	설교자 클레오파네스	MB_PriceOfLife_Patient_Priest

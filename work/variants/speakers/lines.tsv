@@ -1,0 +1,485 @@
+guid	group	person	speaker	scope	scene	note
+10bf7a24-3302-45ac-bf6f-7fdb390e08e2	astartes	우랄론	DarkApostleMob	solo	Units/NPC/Unique/SpaceMarine/Ch04_Eufrates/Abilities	로그 트레이더와 맞서는 줄
+d07dd452-c50b-472d-ba22-05ebbdd6fe8a	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	Units/NPC/Unique/SpaceMarine/Ch04_Eufrates/SpaceMarineFight/Abilities	
+3eb5b3bc-2d98-41a7-ba37-bdf78ab8c360	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_1	
+3d6ed6af-c2c3-4b3c-9363-b6b2066f5c20	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_1	
+4ca64f95-bd81-46f3-9139-b8e094857001	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_5	
+801be3ad-d874-4605-9a8b-b9060e7d5172	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_5	
+b163f13d-8488-4852-86d4-63227437abed	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_5	
+a1123269-0241-42a1-9159-d1a917100bb2	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_5	
+c79dbe0e-47d7-460c-959c-3b53367f25dd	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_1	
+58ef1a83-68d4-4911-b972-f93b18041995	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_1	
+98932fb1-b964-49bc-b4e1-754c230bca33	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_2	
+5a43df16-63cb-4c19-9ba1-4da1bf120b92	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_4	
+82c05b7f-d6bc-4bbc-b155-c2bbc3310ea6	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_4	
+4fecf452-6837-4254-b8e6-5e2d72c5ac30	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_4	
+6f165766-dc03-4f2e-b208-4f9b9ea389a9	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_4	
+05e8a386-ca69-477f-ba29-b07170e0ec9b	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_5	
+29e519df-eeda-4163-a69d-c57510a028ef	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_5	
+92074883-4ef3-48e2-bd44-e2ebcc820d10	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Janus/Janus_Part_3	
+3c0afa16-ca6b-4298-aa7b-6a9269557067	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Janus/Janus_Part_3	
+753b8d23-80a8-4985-9f65-2acf1a015a64	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Janus/Janus_Part_5	
+836f7e1e-1004-4f7f-bdf9-6b5590217968	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/KiavaGamma/KiavaGamma_Part_1	
+f3d1b982-2a76-4248-bc48-c540165f8dda	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/KiavaGamma/KiavaGamma_Part_1	
+cd8f4427-5f5c-44da-9828-f7fbf858e888	sororitas	아젠타	ArgentaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_3	
+b2cb3c67-238a-4345-bd24-ba1f43a0ca0a	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_4	
+df9356de-9f4f-4448-9e40-23edc74ade5b	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_4	
+03eff0d8-076b-4766-b2bd-5147e6366568	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_5	
+8ed4168d-6294-4d00-a359-d60c4e677b6d	astartes	울파르	UlfarCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_5	
+c2209587-524b-449e-ad98-be94ae898ec3	astartes	울파르	UlfarCompanion	solo	GlobalMaps/StarSystemObjects/ExplorationPlanetPoints/Epitaphia	
+b6a21e55-83f9-4abf-bf40-3b3c3b516b8b	astartes	울파르	UlfarCompanion	solo	GlobalMaps/StarSystemObjects/ExplorationPlanetPoints/Epitaphia	
+96899aef-756b-4c7c-993d-7351cfdbb735	astartes	울파르	UlfarCompanion	solo	GlobalMaps/StarSystemObjects/ExplorationPlanetPoints/Epitaphia	
+1ee87808-35a8-470e-9a53-456ee399392d	astartes	울파르	UlfarCompanion	solo	GlobalMaps/StarSystemObjects/ExplorationPlanetPoints/Epitaphia	
+a710e802-ae44-423e-9743-2f759f472159	sororitas	아젠타	ArgentaCompanion	mixed	GlobalMaps/StarSystemObjects/ExplorationPlanetPoints/GiantAnomaly	
+a1db94bf-6ab0-40ce-9db2-fe92d78ccbf7	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch0_Prologue/Barks	
+938384ac-1c2f-49c2-9b50-0d7598d35030	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch0_Prologue/Barks	
+2d71db19-1332-4a28-abd7-e6d3fca50057	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch0_Prologue/Barks	
+1fb02696-3389-4fa7-abd3-dfe974466750	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch0_Prologue/Barks	
+2eb6c9ff-fa75-4255-8f4f-4e7eb206b464	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch0_Prologue/Barks	
+e1d3f8c8-ced0-4c08-b668-42f6478a61f3	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch1/NavisNobiliteStation/Barks	
+9e0a9d75-1c3a-4c31-ac35-7ad50de75116	astartes	오로라	ChaosSpacemarineStarportBoss_unit	solo	World/Dialogs/Ch1/StarPort/Barks	화면 이름만 오로라인 카오스 마린. 이름 있는 화자 Aurora 는 사람이다
+b53b294b-5ea3-4e01-ac00-8ffb2d58aaec	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/Dargonus/3ChapterStart	
+7e208429-fb4a-42f8-af11-53bbba54cbe2	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Ch2_VS/Dargonus/3ChapterStart	
+d20bbcac-c25e-4178-bce2-dc6a14a124bf	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/Dargonus/Ceremony_Coronation/Barks/Companions	
+efb0a00c-1e63-45e9-b7c8-a1f667c9954b	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Dargonus/Ceremony_Coronation/Barks/Guests	
+8bb0a858-7d9a-4d19-ab66-d678164cd2a4	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/Dargonus/Ceremony_Coronation/Barks/Start_Cutscenes/Ceremony_Cutscene_Mass	대관식 미사 장면. 유닛은 못 찾았고 게임 자료에도 쓰는 곳이 없다
+0e18c4c6-cb41-473c-9388-02f7371115da	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/Dargonus/Ceremony_Coronation/Barks/Start_Cutscenes/Ceremony_Cutscene_Mass	대관식 미사 장면. 유닛은 못 찾았고 게임 자료에도 쓰는 곳이 없다
+32661ca5-3786-42f0-b50f-0581f8a8a640	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/ChordaAtrium	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+c09feabb-2086-494a-9b04-35126f41e133	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+6214b188-9e8e-4730-bc1a-a91ff4c2d88d	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+4a1b9fb8-b028-4245-8512-7b9950c5cf5f	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+56541d86-8acf-4e2b-b478-ff16fbcdb88c	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+5bb14769-5ee6-40b8-84e8-a10a50f4088d	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+8e402e51-3b8b-4c21-ac21-66c4cb727a44	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+af2d2122-dfe6-4b53-b3aa-e59f22f1ff5c	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	너글을 섬기게 된 뒤
+3b7b087e-587a-4c47-ae33-2b10f20e4d9e	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	
+bc594e68-aab6-4a28-a655-d57a69a465cd	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	
+24c54736-f1ac-4aae-bb8b-207b786308bb	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/DrusianBishop	
+6ed98613-3877-480b-a9c0-8d4179b8da06	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/LivingUpBarks	
+6cf130af-5b59-4ff9-acc2-4b1cc962b40f	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/LivingUpBarks	
+b340939a-b616-4b74-a225-f5f41acddaf9	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/LivingUpBarks	
+daf24741-1b47-45d8-b43a-24ad977fe992	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/LivingUpBarks	
+5bc071f6-864d-43a6-8b96-88dfd174d23b	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/LivingUpBarks	
+486facd8-7918-4801-a9c7-1d8cc5f9502e	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/LivingUpBarks	
+78cd1b50-577d-4e06-8d73-49d9acfa4270	ecclesiarchy	채플린	SideQuestChaplain	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/UnderworldQuest	
+bfce9f17-ad1d-4edf-9655-3cdddea9d467	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/UnderworldQuest	
+ea60f5dc-2712-4c80-a43d-b9af598d3ce7	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/UnderworldQuest	
+db328069-82e5-476f-9178-49cdca14747d	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/UnderworldQuest	
+c846e060-6c9b-40af-8001-f7796559cb8c	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/UnderworldQuest/FidRoot	
+dd71a1d0-174d-48a0-9b49-3e6326263d2f	ecclesiarchy	채플린	SideQuestChaplain	solo	World/Dialogs/Ch2_VS/Footfall/Atrium/UnderworldQuest/ScionHostage_cs	
+0524228d-b1ac-4f0b-9f3e-28db0354722e	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/Footfall/Underbelly/FilthRiver	경로 이름이 아젠타다. 게임 자료에 쓰는 곳은 없다
+71b3849f-5814-45c9-9ae0-d3c04d2ccb3c	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+9cc488b6-c975-4a48-8f8d-d8a8caa26dd8	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+2486e7c7-3c12-4645-8b65-d3aaff9eaea9	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+98b93a1b-9b21-4646-8045-9d58720e3a5c	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+6868d638-5025-4dbe-9fe1-8f5f5ceea022	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+6a1f9b0c-2e3d-43ae-be04-138f43638427	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+26e7d984-d9aa-4bf2-a4ce-8962d94e645b	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	
+c11c29c9-c08c-446a-98e1-a127c04652de	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch2_VS/FootfallAtrium/Barks	
+5b4684d9-c11b-4085-936c-3c7f9aaf302c	astartes	우랄론	DarkApostleVision	solo	World/Dialogs/Ch2_VS/ForgeWorld/ApostolFirstVisionDialogue	환영
+7d9fb512-7834-43ad-a1e8-dbf8eaafb5ba	astartes	우랄론	DarkApostleVision	solo	World/Dialogs/Ch2_VS/ForgeWorld/ApostolFirstVisionDialogue	환영
+e9a3e087-590b-4ffb-9dfd-e8fa209d147a	astartes	우랄론	DarkApostleVision	solo	World/Dialogs/Ch2_VS/ForgeWorld/ApostolFirstVisionDialogue	환영
+80ad5469-3614-4fc0-b9f4-6e1a4c653257	astartes	워드 베어러	ChaosSpacemarine_Preacher_Ranged	solo	World/Dialogs/Ch2_VS/ForgeWorld/Barks	
+e348202f-1e82-4848-9786-fbb0ec7834f9	astartes	워드 베어러	ChaosSpacemarine_Preacher_Ranged	solo	World/Dialogs/Ch2_VS/ForgeWorld/Barks	
+1ffbb1ae-ac57-4e99-8a7f-49a1a4af6263	astartes	워드 베어러	ChaosSpacemarine_Preacher_Ranged	solo	World/Dialogs/Ch2_VS/ForgeWorld/Barks	
+94947b22-9c74-49b5-8d70-801016bb91ba	ecclesiarchy	고위 성직자 헥타르키우스	Prelate_Hectarchius	mixed	World/Dialogs/Ch2_VS/Foulstone_BE	연대기 안에 인용된 말
+9d9ced1d-6999-45a1-bb24-aed96c585faa	ecclesiarchy	고위 성직자 헥타르키우스	Prelate_Hectarchius	mixed	World/Dialogs/Ch2_VS/Foulstone_BE	연대기 안에 인용된 말
+582e7abf-4ff3-4f4e-991b-962fb554525a	ecclesiarchy	고위 성직자 헥타르키우스	Prelate_Hectarchius	mixed	World/Dialogs/Ch2_VS/Foulstone_BE	연대기 안에 인용된 말
+479af078-8012-4619-b972-32bdf27d1db1	sororitas	아젠타	ArgentaCompanion	mixed	World/Dialogs/Ch2_VS/MawBreakthrough_BE	책 이벤트의 기록 안에 인용된 말
+8663f129-b6d7-4195-b72c-d0425bc88922	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/PenalWorld/Barks	
+77c5c05e-b4e3-4518-9eaf-4b48bc74e624	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+f348aa07-4016-43ec-adaa-08fc2a9debcc	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+17d6bd5c-a16e-4500-87fc-252a8a5735f9	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+5bd8badc-ca83-4044-9162-ba33580aec10	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+9fdb06d6-77b3-447d-822c-0d2e7822aa6f	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+113b8cac-ba2d-4ebf-af3d-992c08262f25	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+8754f26f-0a0d-4148-8510-a6cd15a78e09	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+990f768c-3c29-43a8-ae43-b6ae06dd12c8	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+aceb8d5e-deb5-4e39-b7db-1ff84b7435c3	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+dbec2198-8691-41f2-b2bb-676cfd1a22d3	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+8ffa7e1a-af7c-4416-9b6e-90aa3a6a2818	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+ee8b0525-ca99-47b2-83a8-9ef90df7c373	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/Ch2_VS/RogueTraderPalacePeaceful/Barks	다르고누스 궁전
+3cb2b91d-115f-4182-8b6e-667280cad804	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/SantielsPrideSurface/Barks	
+59188245-a5d2-4fd4-a422-d5cd9f8cd026	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/SantielsPrideUnderhive/Barks	
+a91deb58-38f6-401f-9012-6932588b502a	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch2_VS/SantielsPrideUnderhive/Barks	
+27d2ec44-0b33-45c4-8949-5ac121f03f01	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Arena/Barks/InCombatBarks	투기장 · 감옥. 아직 동료가 아니다
+75ecb031-cd67-489b-bcab-42ef48e577d6	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/Barks/ArgentaPrey_cs	
+b88c9329-9267-4c27-9ad9-9d648d12da26	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/Barks/ArgentaPrey_cs	
+8d026884-2e77-439d-8ca1-cb20a6fdf004	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/Barks/ArgentaPrey_cs	
+3b2184bf-e2be-4cc6-ba13-ba4a033d89c4	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/Barks/ArgentaPrey_cs	
+8e7b6a90-d224-42c8-a254-6c4317d8d247	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/Barks/ArgentaPrey_cs	
+ccda36e7-c181-4ca2-9ca9-f71cfcaae335	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Chasm/Barks/Companions	투기장 · 감옥. 아직 동료가 아니다
+d1a0363c-887c-422b-84f2-0331ae757646	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/Barks/LetsRest	
+1e8f53a2-a596-475f-bb71-76d92215669d	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+e9cc2741-4936-40f0-b7f1-15aab6f8d3f3	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+2e964fb0-6fa5-44af-9fdb-cfd94c7e8022	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+0b40bebf-8463-46a8-959a-2c464b00ba74	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+d89d462d-b4b5-4d10-8c8f-e3cbed859b66	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+c443ca4e-4f07-4344-8504-cbb255a50a25	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+52b78276-1bd7-4186-9981-a3b73e8c9f71	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+3947e543-67f3-47f0-97ef-fd2dac0f33cb	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+3aae05f5-9b3e-4bec-808b-d21e66489b78	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+e27369c3-a43c-4f88-a555-dafafff208ce	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+f41d01e3-a0d6-4dc0-861a-40d299c7f018	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+e083dc5f-6b0c-489b-81b9-22712ec7461a	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+02ba4017-f73b-475b-9bad-ac864ae9a39c	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+57aeada6-41c7-43f8-9688-2d555f98dd60	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+569c55e2-2c5f-4b85-b913-5c93a6e1fbc1	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+d05e3098-339d-47db-b867-a960f03b73dc	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+bb5eb95a-ac65-4f39-9f17-d4e422116277	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/Chasm/PitArgenta	
+ab13ea8e-7e22-4f62-b850-8b6aa72d3679	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Chasm/UlfarPrison	투기장 · 감옥. 아직 동료가 아니다
+9fb81de3-08f8-44ca-b3ba-8c9cd3c9557b	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Chasm/UlfarPrison	투기장 · 감옥. 아직 동료가 아니다
+9d8176b4-dd07-4709-87d3-8b2f78c8929e	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Chasm/UlfarPrison	투기장 · 감옥. 아직 동료가 아니다
+e659acc0-cf61-44e8-9114-bf53c946e9d6	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Chasm/UlfarPrison	투기장 · 감옥. 아직 동료가 아니다
+2183bdc5-bc97-4cdd-a4dc-3206af7380a3	astartes	울파르	UlfarInPrison	solo	World/Dialogs/Ch3/Chasm/UlfarPrison	투기장 · 감옥. 아직 동료가 아니다
+1def786d-a1d6-4f55-85b0-04f341186446	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch3/CommorraghStreets/Barks/WhereAreWe_Bark	
+1b735590-3ebd-48c1-920e-c88a63e80990	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Ch3/CommorraghStreets/Barks/WhereAreWe_Bark	
+189422e7-a01b-4d88-9e25-ef87e9dbfbd0	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Ch3/CommorraghStreets/Barks/WhereAreWe_Bark	
+d83ea1fc-ea29-421e-a199-4e4f93e09cb2	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Chapter_3/Prison/Barks	
+c6f28496-0ec9-4dc4-be1c-977e0bbfe213	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Chapter_3/Prison/Barks	
+3198ba59-9c59-4c9b-8014-cea025080040	astartes	토르발드	Torbald_WarCouncil	solo	World/Dialogs/Ch4/Eufrates/Barks/SMLastStand	
+9238b919-0329-4c32-a93f-a5e9297ed2a0	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/Eufrates/Barks/SMLastStand	
+7b6c6bd3-775a-4198-ba8a-73ca709873a8	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/Eufrates/Barks/Uralon_FirstCutscene	
+b2f58354-b9c8-45d8-a44c-87772aee41c9	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/Eufrates/Barks/Uralon_FirstCutscene	
+182579f2-e35a-4b3f-aeb2-6022a9acc848	astartes	우랄론	DarkApostleMob	solo	World/Dialogs/Ch4/Eufrates/Barks/Uralon_FirstCutscene	로그 트레이더와 맞서는 줄
+03f0b70e-e1d6-41b1-b4fe-7d86f69b5c80	astartes	우랄론	DarkApostleMob	solo	World/Dialogs/Ch4/Eufrates/Barks/Uralon_SecondCutscene	로그 트레이더와 맞서는 줄
+9d4d4337-ebcc-4ea0-8616-666939be022b	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/Eufrates/Barks/Uralon_SecondCutscene	
+9aa14b3a-2d3a-4400-8d5f-5f79c81787db	astartes	토르발드	Torbald_WarCouncil	solo	World/Dialogs/Ch4/Eufrates/Torbald_ForgeHeart	
+4900e5b5-5528-456a-8478-914d35eb295e	astartes	토르발드	Torbald_WarCouncil	solo	World/Dialogs/Ch4/Eufrates/Torbald_ForgeHeart	
+9d41ddc6-720a-4c21-9528-2b196e5543a0	astartes	토르발드	Torbald_WarCouncil	solo	World/Dialogs/Ch4/Eufrates/Torbald_ForgeHeart	
+1a88056f-fdd1-4fd8-bcf8-e6a78036786b	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+b8c4fb59-1dd9-46b5-ae8f-cffd086475a5	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+45e5ca8f-f134-4218-849b-4c113e5fc872	astartes	우랄론	DarkApostleMob	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더와 맞서는 줄
+5a3ebd62-d643-4ab6-9d6c-8a0cc36eafce	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+ac59f037-5e0a-4e7f-bc08-e2cff22c787d	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+bd936fef-3417-47af-b307-f9b178313db7	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+19cbc03a-13db-426e-96a0-95b795b8bdea	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+66629c5b-35b0-4d79-b439-af0e42b17999	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+828cdd5c-e4ee-41bd-b9bf-1bc7b0aabf22	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+61ba0a0c-24c0-4244-96d8-b0bf8e9f19c0	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+86cf1b53-9828-4ea2-823e-8e56424136c6	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+15870119-0635-43d6-8d64-50ed9e30b1eb	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch4/Eufrates/UralonFinal	로그 트레이더를 받드는 줄
+9dd3253a-c1cc-4440-b09d-070486664306	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/Amasecus_Resistant_BS	
+0a8b2003-18a8-45fc-be9d-7489cb69fd7a	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/Amasecus_Resistant_BS	
+46a713c6-0b6e-4c15-9fab-12fba4a5919d	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/Atrium_NoResistant_BS	
+8f2912ac-5cd0-4264-bc0b-a7b16a895c4e	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/Atrium_NoResistant_BS	
+e5a0edd7-2dd1-4769-942b-1eb23d4b873d	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/HieronimusPreach_barks	
+e4f91d13-ee01-499e-b2b9-50e0a0387d5a	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/HieronimusPreach_barks	
+42932471-3d83-49ad-8a71-b9f5f1799c49	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Barks/Amasecus/HieronimusPreach_barks	
+ffcc1656-f293-41f8-a23d-5a0e604f25df	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+5ae5559b-84c5-4f49-9582-fb5db5373de3	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/DrusianPreacher_bark	
+cd04f3da-ae81-4b18-921b-08aed23ff37a	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/DrusianPreacher_bark	
+e01d3a59-e0f7-44a6-a019-6377d2cae436	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/DrusianPreacher_bark	
+94080b83-33c3-4385-9762-59db9d79a433	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/DrusianPreacher_bark	너글에 물든 설교자
+57c95823-7d31-479f-8068-5247c4da9884	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/DrusianPreacher_bark	너글에 물든 설교자
+73ffc0a6-c6e0-40da-9807-50a3f3db142f	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/DrusianPreacher_bark	너글에 물든 설교자
+5072ebb8-2a63-4db1-b060-73405afd1e4e	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/FireBrigade_bs	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+68a1e0bd-c08b-46cc-8f00-79d024bcda90	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/FireBrigade_bs	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+6270a68c-dea6-43bd-8743-83e579df45fc	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/FireBrigade_bs	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+d64edf6f-086a-4c61-9a17-d6c26f6a216d	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Repressions_BS	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+04e9f970-b8fa-4a36-a198-7c149aa937d0	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Repressions_BS	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+cde56735-70ce-4e16-b74b-21ed88fb02d9	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Repressions_BS	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+424e9080-5053-4ff2-a3e8-329e92dabb40	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Repressions_BS	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+e0be35bc-388d-4efd-940e-3685cc1c4cc9	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Resistance_BS	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+c9301596-169a-4d48-982a-9e9da1dd01f5	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Resistance_BS	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+4673b56a-ef48-4e95-a6fb-6b1023c220d0	ecclesiarchy	순례자 차림의 성직자	Footfall_Piligrim	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/SMCorruptionStatue_bs	화면 이름은 '순례자'지만 스스로 에클레시아키의 대표라고 한다
+a69c5d8b-9783-484d-921e-5e51dfc14d5a	ecclesiarchy	순례자 차림의 성직자	Footfall_Piligrim	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/SMCorruptionStatue_bs	화면 이름은 '순례자'지만 스스로 에클레시아키의 대표라고 한다
+a9cb2b2d-f26c-48b4-a6a8-8985c58a3be6	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/SMFaithStatue_bs	
+c5968f01-e76f-4c9d-aa1a-1a3c4b43559d	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/SMFaithStatue_bs	
+f124b607-5ebb-4560-bcfa-1854282fe6bf	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/SMFaithStatue_bs	
+f78e16ce-9c40-45e2-b3b0-b901fc32575b	ecclesiarchy	드루수스 교단 설교자	FootfallDrusianPreacher	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/SMFaithStatue_bs	
+b5a7a2da-0785-4a0c-910f-e3f73b764bf2	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Update	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+b0bab7ec-d555-4f07-8bf4-eb9a6596c17e	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Update	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+cdc30f09-d50d-4b9f-94ea-3e2d2ed5dbc5	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Update	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+18cdb8ea-f3eb-493f-8e86-1de92360e44b	ecclesiarchy	초르다의 순찰 고해사제	Footfall_ChordaEnforcer	solo	World/Dialogs/Ch4/Footfall/Barks/Atrium/Update	화면 이름은 '순찰 중인 고해사제'지만 하는 일은 초르다의 순찰대다. 빼려면 이 인물 줄만 지운다
+f4c60298-1061-4cb0-8cb0-37c10c1f77c1	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Chaplain	
+babc5250-3e57-4e8c-a227-f411fc1fccab	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Chaplain	
+8042755e-1f86-4678-96b5-3230786bd7a4	ecclesiarchy	채플린	Footfall_Chaplain_Ch04	solo	World/Dialogs/Ch4/Footfall/Chaplain	
+86141bef-480e-4d99-842d-529a5e4a59cd	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Hieronimus	
+b4e635c9-59cf-441a-9f27-e729c36d810c	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Hieronimus	
+06531ab8-9280-4c9c-9b54-e268ee16b194	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Hieronimus	
+640c4683-d8f8-455e-8e20-7009596df8ff	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Hieronimus	
+86001a72-43f1-4b91-a571-384c20e85793	ecclesiarchy	히에로니무스 돌로로소	FootfallZandorDrusian_Hieronimus_Ch04	solo	World/Dialogs/Ch4/Footfall/Hieronimus	
+012feee2-77f8-4366-ac3c-2b533f8328dd	astartes	토르발드	Torbald_WarCouncil	solo	World/Dialogs/Ch4/ForgeHeart/Barks	
+0bbd3cbb-86cd-46d8-8897-1ee937b94a91	astartes	우랄론	DarkApostleMob	solo	World/Dialogs/Ch4/ForgeHeart/Barks	로그 트레이더와 맞서는 줄
+3489650b-d32c-4170-a9ac-8f31fcad9ae5	astartes	우랄론	DarkApostleMob	solo	World/Dialogs/Ch4/ForgeHeart/Barks	로그 트레이더와 맞서는 줄
+a0900926-44bf-4a4a-80b5-39caf7d4912c	astartes	우랄론	DarkApostleMob	solo	World/Dialogs/Ch4/ForgeHeart/Barks	로그 트레이더와 맞서는 줄
+ce19645c-d240-4ea3-bcba-ae5d4f6df5fb	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/ForgeHeart/Barks	
+4a2ca3d6-e69d-400a-b13e-f5d145f65fc9	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/ForgeHeart/Barks	
+c5750d2f-a6ec-4e82-aebf-7dd048b7b99c	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Ch4/ForgeHeart/Barks	
+d725879a-2e0d-40fa-9214-0ea101930429	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Ch4/Quetza_al_Khet/Barks	
+3aa2b8b6-9751-4810-86e4-ff817b604e06	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch4/Quetza_al_Khet/Barks	
+1751189e-f643-4b21-9eef-e43ee01b3a5c	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch5/Farewell/Barks	로그 트레이더의 함교에 선 우랄론
+4f81fc7b-c3f1-46e3-bf98-03db5308d56c	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch5/Farewell/Barks	로그 트레이더의 함교에 선 우랄론
+f7fbcbb2-ea45-4382-abb8-4a62877ae8cf	astartes	우랄론	Uralon_Companion	solo	World/Dialogs/Ch5/Farewell/Barks	로그 트레이더의 함교에 선 우랄론
+3dcf8cff-e203-4899-842c-8b6047824fd7	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Ch5/Farewell/Barks/Companions_Farewell_bark	
+61f6b672-3bc8-4ebb-9dfb-a41dc14940b2	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Ch5/Farewell/Barks/Companions_Farewell_bark	
+7c2814f7-9d95-4eb5-8cb2-77bb53d5aafe	astartes	토르발드	Torbald_WarCouncil	solo	World/Dialogs/Chapter_4/ForgeHeart/Barks	
+9dd0b434-ad3e-440d-b8eb-ba388b1934ec	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Jae/Jae_Q1/Barks	
+95ed8265-86bb-4296-b5c4-d868c872b1e7	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Jae/Jae_Q1/Barks	
+f6582508-278d-429b-9e98-a876135d42b3	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q1	
+b2c46c73-a187-4b65-8a8e-b46fe751529a	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q1/Orphans_prompt	
+5ada77f4-1798-4aa0-b786-10cca9ec2225	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2	
+f9e156d0-72fb-4ccd-9227-1318fbc5ca09	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2	
+e15a414b-9d94-4de3-a299-a24f960befe4	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/ItsTime	
+d5d26509-bc49-4bbb-aa5e-9448d6afb99f	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/ItsTime	
+0cb4bf05-8737-4844-8005-2b96e4ecbcc6	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/ItsTime	
+7106dff7-bbef-4b4d-8b1f-a9b7b5f3eeef	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/ItsTime	
+0736187d-48f4-461f-8485-61f8a22ec6b5	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/MyTrial	
+4f42b334-d7c6-44ef-b57a-a12ac57a745c	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/MyTrial	
+f610b049-580e-4e60-a94b-915569277bd8	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/MyTrial	
+3572bc65-b36e-4262-9f5d-bcb85a5fee3a	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/MyTrial	
+c827a747-c602-46e4-9b9d-fda460a190fc	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/CompanionQuests/Sororitas/Sororitas_Q2/MyTrial	
+cb908b41-6e7f-4ed0-a12c-8b4530720bb8	astartes	울파르	UlfarCompanion	solo	World/Dialogs/Companions/CompanionQuests/Ulfar/Ulfar_Q1/Barks	
+b40f3d23-a2df-4e2e-bfcc-c10ee2af01a3	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Companions/CompanionQuests/Ulfar/Ulfar_Q2/Barks/DeadWolves	
+bd40c567-fc43-4ce5-8d20-9ef3eae7d573	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Companions/CompanionQuests/Ulfar/Ulfar_Q2/Barks/DeadWolves	죽은 늑대들의 목소리
+df11b977-1303-46d4-ac52-e72de24a5482	astartes	스페이스 울프	FriendlySpacewolfMarine	solo	World/Dialogs/Companions/CompanionQuests/Ulfar/Ulfar_Q2/Barks/DeadWolves	죽은 늑대들의 목소리
+c929a93d-5df4-4bb7-b35e-77e8f5450cd0	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/Companions/Romances/Yrliet/Barks	꿈속의 아젠타
+36535426-2452-421a-9fd6-3da87a3d99ec	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/CommonStrings/Demon_CSM_barks	
+6c3427c9-6b14-46c7-8282-87baa9d96887	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/CommonStrings/Demon_CSM_barks	
+5b740e02-e8d7-4a7b-9bdc-d6e2693955a4	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/CommonStrings/Demon_CSM_barks	
+eaaba40b-a2a4-4737-8eba-edd08db47e67	ecclesiarchy	새 고해사제 넷	Confessor_Eccl	solo	World/Dialogs/DLC/OfficerDeck_Ceremony/Barks	세실리아 · 테르키티우스 · 아라벨라 · 지르멘 가운데 뽑힌 사람이 말한다
+a0c9d6b3-783b-4eb8-8441-6013c7ee2683	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+4c3fd1cf-f535-45a1-8b79-e194aa41a6c5	ecclesiarchy	수련자 클로투스	Clotus	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	스스로 말단 성직자라고 한다
+5ca35cf6-ae7d-4f4a-b6fc-48eff671238b	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	아달베르트의 편에 선 배신자. 정체가 드러난 뒤
+0bfafcac-c745-4d73-abbb-b80671accec6	ecclesiarchy	흐로트코	TheAlly_MeleeRanged_VoidshipTempleAmbush	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	집행관이면서 성소의 수련자
+a4875b28-de2f-425c-89f7-531c6f7f5dd8	ecclesiarchy	이름 없는 고해사제	ChaosPriest	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	함선 성소. 카오스에 물든 쪽
+e609bbd9-d5a1-420b-af3b-4cac1b2b165d	ecclesiarchy	이름 없는 고해사제	Priest_Confessor	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	함선 성소
+f57483f8-83c6-4cfb-854c-06859fd144f4	ecclesiarchy	이름 없는 고해사제	ChaosPriest	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	함선 성소. 카오스에 물든 쪽
+5b7d4395-f81b-47eb-be72-5d3a3493a38c	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+ccf962c6-aac7-4821-9782-b2d949a45b83	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	World/Dialogs/DLC/VoidshipReliquary/Barks	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+6a8d62ad-1fd9-4422-9e1f-18d426ddc4b7	ecclesiarchy	고해사제 타데우스	TaddeusTank_Melee_AstropathicChapelCH2	solo	World/Dialogs/DLC1/AstropathicChapel/Barks/HauntedMemories	타데우스를 흉내 낸 거짓 유령. 진짜(344)와 말투가 다르면 수수께끼의 답이 드러난다
+13b423ac-0fd1-4a0e-90dc-a0ebd3f68f13	ecclesiarchy	고해사제 타데우스	TaddeusTank_Melee_AstropathicChapelCH2	solo	World/Dialogs/DLC1/AstropathicChapel/Barks/HauntedMemories	타데우스를 흉내 낸 거짓 유령. 진짜(344)와 말투가 다르면 수수께끼의 답이 드러난다
+a835fc15-98fd-4258-8dd5-7f1bf08cf5c0	ecclesiarchy	고해사제 타데우스	TaddeusTank_Melee_AstropathicChapelCH2	solo	World/Dialogs/DLC1/AstropathicChapel/Barks/HauntedMemories	선박 고해사제의 유령
+2f5b948f-fa4c-4a1d-82b8-280b07baed73	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/DLC1/AstropathicChapel/Barks/HauntedMemories	
+121c92ec-bc7e-4998-98d6-17fb0169a5cd	astartes	울파르	UlfarCompanion	solo	World/Dialogs/DLC1/AstropathicChapel/Barks/HauntedMemories	
+498caea1-03b6-4c78-828b-cafb08ade53f	ecclesiarchy	고해사제 타데우스	TaddeusTank_Melee_AstropathicChapelCH2	solo	World/Dialogs/DLC1/AstropathicChapel/Barks/TelepathicSearch	선박 고해사제의 유령
+ad0c8a0e-de7e-48bf-91ad-94e8b3cec17b	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/ExplorationEvents/HaloDevice/Barks	
+f585d388-2d45-4685-9c07-1340151a496c	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/ExplorationEvents/KhraveRuins/Barks	
+05fe080a-29c4-42f0-86db-e7c595b6653c	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/ExplorationEvents/StryxShed/Barks	
+bc34a475-8b40-4ed6-ab86-46377e1ebbb3	astartes	울파르	UlfarCompanion	solo	World/Dialogs/ExplorationEvents/StryxShed/Barks	
+8448af04-f5e1-417e-9735-e786bc95bb77	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/ExplorationEvents/WarWorldBunker/Barks	
+3efac325-b6cd-4d81-9b82-2eb122029b06	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/ExplorationEvents/WarWorldBunker/Barks	
+6df7577b-c424-49a0-afd4-a6c46269cc92	sororitas	아젠타	ArgentaCompanion	solo	World/Dialogs/TravelPrompts/Chapter2/RaycadBane	
+a9f3f7ac-3a9d-45ee-b67f-9ad964ecff32	astartes	울파르	UlfarCompanion	solo	World/Dialogs/TravelPrompts/CompanionQuests/Ulfar/Q1	
+28dfcdd4-06b8-42c8-b579-5f41f6c72473	astartes	울파르	UlfarCompanion	solo	World/Dialogs/TravelPrompts/CompanionQuests/Ulfar/Q1	
+ec893fe0-0574-417c-8158-4b770333fe53	astartes	울파르	UlfarCompanion	solo	World/Dialogs/TravelPrompts/CompanionQuests/Ulfar/Q1	
+8bf11977-60d6-4fc7-9f03-ba8c25dc1770	astartes	울파르	UlfarCompanion	solo	World/Dialogs/TravelPrompts/CompanionQuests/Ulfar/Q1	
+567dceb1-9e8a-4386-ac27-0822fad8685c	astartes	울파르	UlfarCompanion	solo	World/Dialogs/TravelPrompts/CompanionQuests/Ulfar/Q1	
+fb7d269e-8968-4d86-bc40-d676cb3bee50	ecclesiarchy	고해사제 타데우스	TaddeusTank_Melee_AstropathicChapelCH2	mixed	DLC/DLC1/Narrative/AstropathicChapel/HauntedMemories	유령 셋의 목소리 가운데 둘째 것만. 타데우스가 선박 고해사제였다는 말은 w2-dlc1-002:60
+a484f50b-1621-4244-a4aa-18bd4ad7752c	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/Crypt/Barks	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+656c0560-4ea0-456b-802f-cad138120767	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/Crypt/Barks	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+2133cae9-d7f1-4fa4-924f-5305b34cea5b	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC1/Narrative/DeathCultTemple/Barks	
+1f3418be-08a9-4d20-a74a-5156b0c04f03	astartes	울파르	UlfarCompanion	solo	DLC/DLC1/Narrative/DeathCultTemple/Barks	
+6e4996ac-d69b-4ec4-b833-3c64a0767d6c	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks	
+355e2ad5-be22-4f32-8cb5-4f84fc68e36f	astartes	울파르	UlfarCompanion	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks	
+0b962e20-0c6d-49f5-867d-129b190a8431	ecclesiarchy	자칭 고해신부	LT_Chaos_Preacher_Unique	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks/ReactivityBarks/ChaosBarks	성직자로 행세하는 카오스 신도
+29bfa005-36d8-44e0-be15-1af328ca0c95	ecclesiarchy	자칭 고해신부	LT_Chaos_Preacher_Unique	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks/ReactivityBarks/ChaosBarks	성직자로 행세하는 카오스 신도
+6e5e9649-63e0-413b-a948-c42b09e19efd	ecclesiarchy	하층 갑판의 성직자	LT_Preacher	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks/ReactivityBarks/FaithBarks	
+c35a5a94-a8e6-4ed0-b9df-2d9484e30cb0	ecclesiarchy	하층 갑판의 성직자	LT_Preacher	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks/ReactivityBarks/FaithBarks	
+3571fc31-f14d-40ec-a80f-484323dbaa7a	ecclesiarchy	하층 갑판의 성직자	LT_Preacher	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks/ReactivityBarks/FaithBarks	
+c518fcae-0389-4579-a79e-f6e6eca7069e	ecclesiarchy	하층 갑판의 성직자	LT_Preacher	solo	DLC/DLC1/Narrative/LowerTunnels_Default/Barks/ReactivityBarks/FaithBarks	
+a1d1dbd4-a2ae-424b-8d7e-4d2b3c679e42	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC1/Narrative/LowerTunnels_DTSearching/Barks	
+ba50d881-8637-4b92-8075-0681c7a0a72f	astartes	울파르	UlfarCompanion	solo	DLC/DLC1/Narrative/LowerTunnels_DTSearching/Barks	
+61da5f75-e911-4fe8-bfe5-3e86c5be845b	ecclesiarchy	흐로트코	TheAlly_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/OfficerDeck/Barks	집행관이면서 성소의 수련자
+232f9ebf-ecec-4322-8327-bfb5a54bfa90	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+12f6032f-0454-4874-9c04-6ec5f8009faa	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+4b7bd432-b6f6-48e8-89ae-31cb80cb2363	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+eb36eb85-33df-4ba2-8ebb-a6d23c33bd59	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+6a9cb021-e7ba-4b53-a161-3a499fb508a1	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+de06e8a8-25b8-432e-be54-5fc52981c646	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+30b7c6c9-1aec-44a1-a8b7-d50cb7c74184	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+14c745d1-73cc-431c-81af-3acd9c7f18a1	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+30227587-16bb-4a91-a4f2-b908540b1687	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+947e8600-d281-49de-a7c0-8a1280ac3450	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+20a02e41-e253-4761-9532-47a44bba7b9b	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+e134bacd-3585-4064-9ce3-8f8833332184	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+b069f4c9-91b2-4bbe-88e9-ee9915e7134d	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+160c3130-174f-4368-b7f9-6ba36d237b16	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+6a4c2fe2-4800-46c2-ade0-1ea45aa01f1f	ecclesiarchy	수련자 클로투스	Clotus	solo	DLC/DLC1/Narrative/ShipTemple/BookBurner	스스로 말단 성직자라고 한다
+ccc737a8-593b-490e-9843-bf83984f4d34	ecclesiarchy	고해사제 세실리아	Confessor_Chaos	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Chaos	로그 트레이더를 신으로 받드는 이단. 성소의 고해사제 후보
+35e788f2-eae1-40d4-acd4-de417998eb9e	ecclesiarchy	고해사제 세실리아	Confessor_Chaos	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Chaos	로그 트레이더를 신으로 받드는 이단. 성소의 고해사제 후보
+00470fa5-03f4-4a23-a8e4-3bec6e5b8492	ecclesiarchy	고해사제 세실리아	Confessor_Chaos	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Chaos	로그 트레이더를 신으로 받드는 이단. 성소의 고해사제 후보
+18abf86d-0aa8-460c-ba2f-eae4ed2c8416	ecclesiarchy	고해사제 세실리아	Confessor_Chaos	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Chaos	로그 트레이더를 신으로 받드는 이단. 성소의 고해사제 후보
+1f64094a-e43c-4928-b573-34559d4f9130	ecclesiarchy	고해사제 세실리아	Confessor_Chaos	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Chaos	로그 트레이더를 신으로 받드는 이단. 성소의 고해사제 후보
+195e191e-9e9e-4812-9e36-7e5b233058fc	ecclesiarchy	고해사제 세실리아	Confessor_Chaos	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Chaos	로그 트레이더를 신으로 받드는 이단. 성소의 고해사제 후보
+7ef03b5e-ffe6-415a-a9f4-0e906b489bdb	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+29488e42-db2c-406b-af24-6874c1ad75c0	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+77fe9e54-1240-46cf-bc7c-8ecd55d4e279	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+b2923cfc-f1db-4fba-af01-dc982948dcb9	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+f7fb0ae7-0211-4707-b7cd-bb177531d501	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+2c63c3da-60bc-44c8-ace4-279a40d42adc	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+915291c0-1025-4676-b11e-b27a159af797	ecclesiarchy	고해사제 테르키티우스	Confessor_Death	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Death	죽음 교단 출신이지만 성소의 고해사제 후보
+8c3d5821-91fa-4b7f-8075-7c238054d6f5	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+0189e7ba-e654-45c5-b77b-78b0037e06f9	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+c404ef96-1f31-4c1d-a615-578d146ea5f5	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+b4cedad4-fb11-4761-ba3c-624c0895770c	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+d0b52323-6160-4338-a5dc-3fa8d87877f5	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+9e0f5916-06d0-4a53-83e0-d3f36ba19e9b	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+2b391fea-8754-43ad-9d12-09a6d4b2927d	ecclesiarchy	고해사제 아라벨라	Confessor_Eccl	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Eccl	
+a058b460-94a8-4212-9ce5-01870fa259e5	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+720b4e52-7eec-40c7-9d3a-72d281e8e4d3	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+2d428796-b18f-426c-ad3f-3d7c79041581	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+7941f2c6-2de1-4eed-895b-fcb9f256b92f	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+a454d902-3930-4424-ba8d-629839f78251	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+edfaf98d-82df-4a4a-9719-ff6dd8425184	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+edc94865-a533-4deb-aee0-a3874a3a7111	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+45ba710c-0d14-4fd1-b5f3-30d33b644c15	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+2239f416-3336-409a-8187-759b6136a5cb	ecclesiarchy	고해사제 지르멘	Confessor_Void	solo	DLC/DLC1/Narrative/ShipTemple/NewConfessor_Void	
+cb5c8ea3-e5b9-49ab-910f-a8fbe464a35b	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/RelicKeeper	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+4eacd414-6ffa-4d0d-9b39-f030a945916f	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/RelicKeeper	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+24049ba7-073c-4c2b-8760-fa63a1a031b4	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/RelicKeeper	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+d1073f8c-e29d-456f-b386-854935840aae	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/RelicKeeper	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+9bea9d31-0471-45da-aa99-0ada95f88094	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/RelicKeeper	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+5e76251e-e323-43a1-b78d-95da1d2e38b1	ecclesiarchy	수련자 지크	HumanZeke_MeleeRanged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/RelicKeeper	아달베르트의 편에 선 배신자(DLC 1 후반에 드러난다)
+47407b76-19fc-41b9-883d-7173cb7e7d66	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+04dd3a78-2099-4092-852f-6a744466d9b4	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+a0b044d2-9166-4774-a0a1-2f97b5cb8b5a	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+7dc94c5e-a84d-41c6-8d75-0e8eb68e404f	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+22153fd9-a5fe-434f-b15c-705db9500a16	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+50f3e066-1ae2-4a8a-b6e1-d7cfd306fd41	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+a73589c3-8f24-45af-8802-f1d1c4b50d0b	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+618985ab-7958-49ee-99e5-92b2f9784c82	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+a38fda95-99fd-4e6b-a582-e0fc9b740690	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+dbf8a171-416f-454d-a977-a4d984632546	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+c0ddd097-d650-4094-afce-c5a8efa6437d	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+d3949820-9718-4324-ae9b-83bb0a6b4e54	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+54b7b4f9-ffa3-4b4e-bda1-8cb61c8a8ae8	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+5c4a51bc-c878-4dd5-883c-ee9f1722aa73	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+fbfb99bb-178a-4a66-aa2d-332f47de4684	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+c9bd82c4-cfea-4721-a180-b4e7ca96a6e0	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+0340d322-1a78-4554-af4c-08e83a5ce32b	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+bbe65a39-5ac2-4e1d-8ca3-08cc83a4f733	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+a712e66a-0468-46f2-9b10-0e6b444c0e3d	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+6b7822cc-832e-4aa4-bb29-a2ae7000a86d	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+092e37af-b726-47f4-8140-f6d5456f4bfe	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+b4ed703d-7137-4479-866f-0e22c2c382b3	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+43860049-6b11-43a3-8fb6-540dc2c0c00e	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+42d0643b-5604-4400-a23d-90a8d8e42769	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+34f8e2f5-d051-4dfb-8c7a-43d246d04370	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+301f0847-5c9d-450b-8e4a-efd5983b69eb	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+4b4c067b-aabd-44b2-b5f9-a4449426b2d7	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+b0fe76b8-60c9-4e3c-8dd4-fc86754496cd	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+4d1554dd-b332-4388-874b-e1635b87cbe7	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+41929e90-7cfd-4003-927d-84d05a277867	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+f013f580-a8b4-496d-ad6e-8f4593757449	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+f917089e-13bf-4736-b8b0-882f2481cd5c	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+860e3dc8-0034-4920-a49f-3f90ed8503a2	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+121fc83a-cda6-4268-a94f-f2e8c0fd6540	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+3a3e3a82-b13a-4d4d-bec0-97b7bc955edb	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+e3289349-11f9-402c-b131-45a87bf25754	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+43103c2c-1ecb-497e-a6d7-e141c04d2738	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+e40e589a-45e5-40b7-8c2d-aa5861ed389f	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+a74a7901-3ac9-41c4-a096-f541cf3a2d84	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+6487cbc5-e0b2-456d-ad0a-462c2a9ca50a	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+b7c55d61-0bb6-43bd-801e-a9f773e4a33e	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+25022ed8-1b01-4d1b-ab83-0e36760f5a98	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+67dc59c1-ca17-4325-beae-db7bd845abd8	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+0406955c-91e3-4610-93a0-ea3204980b6e	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+0e1c943b-cf12-4e5e-b555-630e6c165027	ecclesiarchy	고해사제 아달베르트	ShipConfessorPeaceful	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessor	성직자로 행세하는 배신자(DLC 1 후반에 드러난다)
+47b49ac7-c04c-4a35-bee1-fcb33d057d55	ecclesiarchy	고해사제 아달베르트	HumanPreacher_Ranged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessorTraitor	성직자로 행세하는 배신자. 정체가 드러난 뒤
+2dff9d4a-fbf5-4024-8bbb-ccf1ef0614f4	ecclesiarchy	고해사제 아달베르트	HumanPreacher_Ranged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessorTraitor	성직자로 행세하는 배신자. 정체가 드러난 뒤
+e78d71ef-3e6b-47c8-aafb-33612297d1c3	ecclesiarchy	고해사제 아달베르트	HumanPreacher_Ranged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessorTraitor	성직자로 행세하는 배신자. 정체가 드러난 뒤
+8df99026-1a86-40a5-92a7-aa8352de1908	ecclesiarchy	고해사제 아달베르트	HumanPreacher_Ranged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessorTraitor	성직자로 행세하는 배신자. 정체가 드러난 뒤
+a8ea1e6a-3b8f-485c-88a2-1c1ad458fd37	ecclesiarchy	고해사제 아달베르트	HumanPreacher_Ranged_VoidshipTempleAmbush	solo	DLC/DLC1/Narrative/ShipTemple/ShipConfessorTraitor	성직자로 행세하는 배신자. 정체가 드러난 뒤
+e9556111-3477-4bf6-b5da-566945779fba	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC2/Narrative/Banters/Default	
+0e3f56ea-c896-493b-8cf6-0ea1d0bdc45b	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC2/Narrative/Banters/Default	
+4245e743-9529-45bd-a711-9530016d0d43	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/Default	
+8f62ff2f-511e-44cd-ae31-c5a1d84bfafe	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/Default	
+7de48d9b-4c82-4280-ae01-ec33ec9ed80f	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC2/Narrative/Banters/DLC2_Zones	
+3b562014-7e7a-4412-8ea0-def841e8ed3e	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/DLC2_Zones	
+67d1faaf-ad55-40b8-bd66-55b32496c4b8	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/DLC2_Zones	
+a11bc397-2f0b-4f3d-a462-f257622eca31	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC2/Narrative/Banters/MainGame_Reactivity	
+e82b317c-2495-4ab5-a862-038fee31d415	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC2/Narrative/Banters/MainGame_Reactivity	
+5e9ea42f-b075-429f-8cf9-7e94635520a5	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/MainGame_Reactivity	
+ca085235-fe1c-476a-89ff-71a9d30c2dbf	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/MainGame_Reactivity	
+ddf3528e-4b88-4269-9445-1c358c5c6b5e	astartes	울파르	UlfarCompanion	solo	DLC/DLC2/Narrative/Banters/MainGame_Reactivity	
+d902b897-121d-4b1d-876f-99799903e134	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC2/Narrative/Banters/MainGame_Reactivity	
+4f02500e-5098-4e51-bacf-96f1c612a3bf	ecclesiarchy	봉건 세계의 성직자	FW_Preacher	solo	DLC/DLC2/Narrative/FeudalWorld/Bark/FW_NoblesandShuttle_bs	
+ab4540b5-9aa2-4600-a48a-ba4ac1cdc437	ecclesiarchy	봉건 세계의 성직자	FW_Preacher	solo	DLC/DLC2/Narrative/FeudalWorld/Bark/FW_NoblesandShuttle_bs	
+50a2f1a6-f7af-4e14-a7df-f85a02bcc524	ecclesiarchy	봉건 세계의 성직자	FW_Preacher	solo	DLC/DLC2/Narrative/FeudalWorld/Bark/FW_NoblesandShuttle_bs	
+e93048ef-6da1-4082-936d-c0afae4747b8	ecclesiarchy	비탄의 군세 신도	VC_ZealotWitness_female	solo	DLC/DLC2/Narrative/VigilCastle/Bark	말투로 정함(시스터 주쓰와 같은 부름말). 유닛은 모르고 게임 자료에 쓰는 곳이 없다
+17209cdf-386a-43ad-9ebd-b3ff835f0cdd	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC3/Narrative/Banters/Companion	
+9e84b9ee-cf48-4348-97e4-cbbe512675ba	astartes	울파르	UlfarCompanion	solo	DLC/DLC3/Narrative/Banters/Companion	
+b5182c7b-5f94-43bc-bb5c-daa7338eba56	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC3/Narrative/Banters/Companion	
+170aba29-fea5-4122-ac54-4793f6163a47	astartes	울파르	UlfarCompanion	solo	DLC/DLC3/Narrative/Banters/Companion	
+f33b150b-5006-4e85-a8d9-d764970646b4	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC3/Narrative/ColonyChronicles/Zarkov/Zarkov_Part_1	
+0fca9e77-78f2-4a3e-bb21-6d19f26bbf96	sororitas	아젠타	ArgentaCompanion	solo	DLC/DLC3/Narrative/ColonyChronicles/Zarkov/Zarkov_Part_1	
+47cb19bf-80f6-45eb-9690-6f25fea62285	astartes	울파르	UlfarCompanion	solo	DLC/DLC3/Narrative/ColonyChronicles/Zarkov/Zarkov_Part_4	
+10d3f461-8d0d-47bb-9bdc-3714bb928a42	astartes	울파르	UlfarCompanion	solo	DLC/DLC3/Narrative/ColonyChronicles/Zarkov/Zarkov_Part_4	
+0634e32c-d00a-46f6-b02e-3f25f766cb6e	astartes	울파르	UlfarCompanion	solo	DLC/DLC3/Narrative/Companion/CompanionQuest/Manipulus_Q2/ML_EoganDestination	
+0e0d8a45-b1e3-4caf-b723-92631e8ddcb8	ecclesiarchy	연대 사제	SurvivorCamp_NPC_Priest	solo	DLC/DLC3/Narrative/Deathworld/Bark	
+e5359ea3-468f-4f2b-a897-5abc29fdeb52	ecclesiarchy	설교자 클레오파네스	MB_PriceOfLife_Patient_Priest	solo	DLC/DLC3/Narrative/Medicare/Bark	세 몸을 합친 환자 가운데 설교자의 의식
+cce36380-fc48-4cd1-ab9a-c31c49c1b69c	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion/Bark	
+bace7b20-79d6-46a6-89ee-8b2acbc6a7a2	sororitas	이름 없는 전투 수녀	SisterOfBattleCutscene	solo	DLC/DLC3/Narrative/Museion_DargonusLoop/Barks	
+1d8333d6-205a-4ccc-9d2f-9cedefe4ea11	sororitas	이름 없는 전투 수녀	SisterOfBattleCutscene	solo	DLC/DLC3/Narrative/Museion_DargonusLoop/Barks	
+e9da7753-aff7-4d5d-9ec3-7963d22754eb	sororitas	이름 없는 전투 수녀	SisterOfBattleCutscene	solo	DLC/DLC3/Narrative/Museion_DargonusLoop/Barks	
+2374894f-4e64-4266-9bba-33530b126e90	sororitas	이름 없는 전투 수녀	SisterOfBattleCutscene	solo	DLC/DLC3/Narrative/Museion_DargonusLoop/SecretVox	복스에 잡힌 뭉개진 목소리. 화면 이름은 '잡음에 일그러진 목소리'
+6b23a4e3-ef1a-41a6-8d26-93c30fe78650	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+21ca38b9-8b81-4790-9eeb-e1d3daf58ee9	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+7f4a653c-7370-42f7-b69b-cc7af192970b	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+ac64073a-da8d-457f-a8db-ebc1736c7c07	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+252957c5-dafd-4f4d-86c3-941d40e53f1f	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+5a925ac0-fbda-44bb-ab33-3663a817de15	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+00387e6f-6791-465e-95e3-15aede6241e9	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+01ba1bee-9ab7-4640-b989-255a95bac319	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+5f03c0ee-55e6-4719-b083-59820e67db22	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+81498865-fcff-4c94-b8cb-6cd530952050	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+956f56ce-ea80-473f-bd15-417cd0b249b9	astartes	조라엘	Blood_Raven	solo	DLC/DLC3/Narrative/Museion_Exhibition/EX_DeathWatchCaptainFinal	
+8bb3f1c1-c87d-4a6e-818c-cada84ed9c97	ecclesiarchy	추기경	SoulMark_Faith_Cardinal	solo	DLC/DLC3/Narrative/WarrantChamber/Barks	
+01ae57e8-c21a-4489-b6fc-7d5378dba10a	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+08160320-3218-40e0-87fc-cef450c41115	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+41f274ec-dafd-4873-805a-c07ead560e3a	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+9cff0022-46bd-4928-8b97-955bff4ee5ff	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+0d91bceb-1c8a-4303-94ac-f257828b0d77	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+51c6c8fc-469c-4707-acb2-35d44790b00c	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+c258cddc-9f5f-4287-9779-8d812e422f0e	ecclesiarchy	이상 지대의 고해사제들	AZ_Confessors	solo	DLC/DLC4/Narrative/AnomalyZone/AZ_StellaGreenZone_dialogue	스텔라의 마음이 만든 환영. 여럿이 한목소리로 외치는 대문자 대사
+58a4c6f2-cf83-4e31-a32a-f9f268579fe3	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+72827598-1bc0-4ca5-9df8-74a0a4f335cc	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+033d2415-6487-4510-a3c2-5985beac268c	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+e4bf74e7-bd72-42b8-9541-4231754912f7	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+55d474c5-c752-47c2-b5b0-7532a541d1ef	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+b19fe380-64df-4cb4-98d6-12b583589068	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+bfa94a7b-4227-4e3b-ad9e-01b79ae17be2	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+71b32f87-6d8a-44b1-a7ae-b3f7c11477bc	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+66de0670-8e62-4b70-9918-6f914d6b9964	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+fa25a280-5be7-4640-abe1-e0d9cc4d14bc	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+3d04ae86-d8dc-46c9-aabc-0be2c0c8da12	ecclesiarchy	이상 지대의 성직자	Priest_Servant	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	
+99cfc791-7aaf-42a4-8903-d089f19bae96	ecclesiarchy	이상 지대의 성직자	Priest_Servant	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	
+2f0aa66d-bbd3-4eb3-a7f0-baf5f157ec04	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+96c7179f-9b33-4990-a301-2ee145738d71	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+aaf61437-be53-4b1b-96c8-be247e826c7d	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+536813e4-694e-4815-aac3-fdf54be4c1a9	ecclesiarchy	스텔라	StellaCompanion_AZ_Spikes	solo	DLC/DLC4/Narrative/AnomalyZone/Barks	이상 지대의 환영
+163745ac-093d-41cb-a039-73ff5ed31930	ecclesiarchy	고해사제 클라우디우스	BA_Claudius	mixed	DLC/DLC4/Narrative/BloodAngelsShip/BloodAngelDecks/BA_LuciusSermon_dialogue	초고([draft]). 같은 말의 새 판은 u172-dlc4-009:4
+d81e625e-36de-4d71-86c3-5c29855782f6	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+dfe940c9-6ee8-46a2-992a-b32aa8eddaad	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+4e2da6cb-b82a-4e1f-90d0-14d614bfb5b0	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+48d2882d-9609-46e8-8b49-8587574a9925	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+c50ecdec-ef02-4fe2-be05-0114c1b02977	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+6035c1d4-c01b-4733-b80b-e818e2a7bc56	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+58691c6d-b5eb-4cf5-acbf-51f03b75ad64	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/Bookevents/PGM_EnterTheProcession_BE_1	베르나르트가 쓴 기록 안에 인용된 말
+76186a34-1276-4b27-bf76-0be0111ddc87	ecclesiarchy	스텔라	StellaCompanion	solo	DLC/DLC4/Narrative/Companion/QuestCompanion/ EmperorsMiracle/EmperorsMiracle_dialogue	옛 판. 같은 말의 새 판은 u172-dlc4-015:102, 104
+f817dc5e-8a4c-4927-915d-c00895b57fba	ecclesiarchy	스텔라	StellaCompanion	solo	DLC/DLC4/Narrative/Companion/QuestCompanion/ EmperorsMiracle/EmperorsMiracle_dialogue	옛 판. 같은 말의 새 판은 u172-dlc4-015:102, 104
+2ad7f833-284d-4f5c-bca4-2b673d9c80d2	ecclesiarchy	스텔라	StellaCompanion	mixed	DLC/DLC4/Narrative/CultistRuins/CR_SkinCanvas_Dialogue	앞 줄(70)에서 한 말을 그대로 다시 옮긴 인용
+aee8af43-2891-4be2-b1ac-048553827918	ecclesiarchy	루시우스	Lucius_Support_NPC	solo	DLC/DLC4/Narrative/GroveOfWhispers/Bark	청종자를 이끄는 이. 공용 목록(variant_common.py)이 루시우스를 이 묶음에 넣어 맞췄다
+b612e24a-9332-45b0-ac6e-f59b26c41c07	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_1	
+9984ae2c-1e0a-4482-887a-fbc628ea6e9c	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_1	
+03696229-14bc-4f70-8f04-65a5c361b666	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_4	
+e413672c-250e-4a32-8bf2-36d4c59350c0	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Dargonus/Dargonus_Part_4	
+7cf20d1b-37bf-4f03-bc68-6ec4c198bcc4	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_1	
+38bd26dd-05ae-4c37-98ac-883fbb1fee79	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_1	
+96da6895-da3b-4a71-a0a3-732a634d5f44	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_4	
+e798d1a9-344f-4838-956a-a3b919f20246	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_4	
+c4fb59af-437b-425e-b2c6-a9d6a4e0c7f8	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_5	
+c63a185a-767c-4979-a72a-96e3ea58bd23	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Foulstone/Foulstone_Part_5	
+63bd9e8b-f57a-46b7-8acc-0e95fc6c7433	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Janus/Janus_Part_4	
+0c5e770b-1c29-4fff-8a92-9db1b54a5906	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Janus/Janus_Part_4	
+6784b6c1-12fd-498d-8ae2-245cde275558	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_1	
+d4ba5210-c051-4bc7-9325-ac5e4200c5b3	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_1	
+b26f5ddb-d8d1-46a0-92f2-98474699d7db	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_4	
+677862a0-4986-4c7f-a85f-7f8427ce5949	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_4	
+f7f988be-7065-4912-90d8-50c52370511e	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_5	
+3f280563-b8ef-4492-b86a-e545c5b3f9de	ecclesiarchy	스텔라	StellaCompanion	solo	GlobalMaps/Colonization/Colonization_Narrative/ColonyChronicles/Veabos/Veabos_Part_5	
+393fea80-fe2c-4b84-82e0-62f2c2f9b098	ecclesiarchy	스텔라	StellaCompanion	solo	DLC/DLC3/Narrative/ColonyChronicles/Zarkov/Zarkov_Part_4	
+d112093f-c407-4c22-8339-c26d200fc2b0	ecclesiarchy	스텔라	StellaCompanion	solo	DLC/DLC3/Narrative/ColonyChronicles/Zarkov/Zarkov_Part_4	
+648e3c5f-9678-4387-9868-8fce96c08455	ecclesiarchy	스텔라	StellaCompanion	mixed	World/Dialogs/Epilogues	맺음 이야기. 스텔라와 이지스가 한목소리로 하는 말
