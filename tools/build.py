@@ -388,32 +388,33 @@ def cmd_enGB(a):
 
 # ---------------------------------------------------------------- zip
 
-def install_text(date, meta, font=True):
+def install_text(date, meta, font=True, edition=''):
     ver = (meta or {}).get('game_version')
-    head = '빌드: %s' % date + (' · 게임 버전: %s' % ver if ver else '')
+    head = ('%s · ' % edition if edition else '') + '빌드: %s' % date + (' · 게임 버전: %s' % ver if ver else '')
     lines = ['로그 트레이더 한글패치 (rt-ko) 설치 방법', '=' * 40, head]
     if meta:
-        lines.append('번역 %s줄 · 기존 한글패치 문장 %s줄 · 영어 그대로 %s줄 (전체 %s줄)' % (
-            format(meta['translated'], ','), format(meta['from_patch'], ','), format(meta['english'], ','),
-            format(meta['strings'], ',')))
+        other = ' · 기존 한글패치 문장 %s줄' % format(meta['from_patch'], ',') if meta['from_patch'] else ''
+        lines.append('번역 %s줄%s · 제작진 명단 등 %s줄은 영어 그대로' % (
+            format(meta['translated'], ','), other, format(meta['english'], ',')))
     lines += [
         '',
-        '1. 맨 먼저, 자동 갱신 모드(KoreanPatch_AutoUpdate)를 지웁니다.',
+        '1. 게임을 완전히 종료합니다.',
+        '',
+        '2. 자동 갱신 모드(KoreanPatch_AutoUpdate)를 지웁니다.',
         '   아래 폴더를 통째로 삭제하세요. (탐색기 주소창에 붙여 넣으면 바로 열립니다.)',
         '',
         '     %s\\KoreanPatch_AutoUpdate' % UMM_DIR,
         '',
         '   이 모드는 게임을 켤 때마다 자기 enGB.json 을 새로 내려받아 게임의 enGB.json 을 덮어씁니다.',
         '   지우지 않으면 아래 4번에서 넣은 번역이 게임을 켜는 순간 사라집니다.',
-        '   폴더가 없으면(기존 한글패치를 쓴 적이 없으면) 이 단계는 건너뜁니다.',
-        '',
-        '2. 게임을 완전히 종료합니다.',
+        '   폴더가 없으면 이 단계는 건너뜁니다.',
         '',
         '3. 원본 enGB.json 을 백업합니다.',
         '   Steam 라이브러리에서 게임을 우클릭 -> 관리 -> 로컬 파일 탐색. 열린 폴더 안의',
         '     WH40KRT_Data\\StreamingAssets\\Localization',
         '   로 들어가 enGB.json 의 이름을 enGB.json.bak 으로 바꿉니다.',
         "   (확장자가 안 보이면 탐색기 '보기' 메뉴에서 '파일 확장명'을 켭니다.)",
+        '   * 다른 한글패치를 쓰던 중이면 지금의 enGB.json 은 원본이 아니라 그 패치의 파일입니다. 백업하지 말고 지웁니다.',
         '   * 이미 enGB.json.bak 이 있고 그 뒤로 게임이 업데이트되지 않았다면 그 파일이 원본입니다.',
         '     그대로 두고 지금의 enGB.json 만 지웁니다.',
         '   * 그 사이 게임이 업데이트됐다면 enGB.json.bak 은 낡은 원본입니다. 지우고 지금의 enGB.json 을 새로 백업합니다.',
@@ -426,10 +427,10 @@ def install_text(date, meta, font=True):
         '        이미 있으면 덮어씁니다. 한글 글꼴을 보충하는 Unity Mod Manager 모드이며,',
         '        기존 한글패치를 쓰던 PC에는 이미 설치돼 있습니다.',
     ] if font else [
-        '   (나) 한글 글꼴 모드가 필요합니다. 기존 한글패치를 쓰던 PC에는 이미 설치돼 있습니다.',
-        '        없다면 https://github.com/geungogma/RogueTrader-KoreanPatch/releases 에서 FontKorean.zip 만 받아',
-        '        압축을 풀고, 안에 든 FontKorean 폴더를 아래 폴더에 넣습니다. 폴더가 없으면 게임을 한 번 켰다 끄면 생깁니다.',
+        '   (나) 한글 글꼴 모드가 필요합니다. 아래 폴더에 FontKorean 폴더가 있으면 넘어갑니다.',
         '        %s\\' % UMM_DIR,
+        '        없으면 https://github.com/geungogma/RogueTrader-KoreanPatch/releases 에서 FontKorean.zip 만 받아',
+        '        압축을 풀고, 안에 든 FontKorean 폴더를 위 폴더에 넣습니다. 위 폴더가 없으면 게임을 한 번 켰다 끄면 생깁니다.',
     ]) + [
         '',
         '5. 게임을 켭니다. 언어 설정은 English(영어) 그대로 둡니다.',
@@ -437,7 +438,7 @@ def install_text(date, meta, font=True):
         '',
         '[되돌리기]',
         ' - Localization 폴더의 enGB.json 을 지우고 enGB.json.bak 의 이름을 enGB.json 으로 되돌립니다.',
-        " - 백업이 없으면 Steam 에서 게임 우클릭 -> 속성 -> 설치된 파일 -> '게임 파일 무결성 검사'로 원본을 복구합니다.",
+        " - 영어 원본을 백업해 두지 않았으면 Steam 에서 게임 우클릭 -> 속성 -> 설치된 파일 -> '게임 파일 무결성 검사'로 원본을 복구합니다.",
         ' - FontKorean 모드는 그대로 둬도 영어 화면에는 영향이 없습니다. 지우려면 UnityModManager\\FontKorean 폴더를 삭제합니다.',
         '',
         '[게임이 업데이트되면]',
@@ -446,6 +447,7 @@ def install_text(date, meta, font=True):
     ]
     if ver:
         lines.append(' 이 압축 파일은 게임 %s 기준입니다. 더 새로운 게임에 넣으면 새로 생긴 글이 빈칸으로 나오니, 새 버전용 압축 파일을 받아 쓰세요.' % ver)
+        lines.append(' 내 게임 버전은 WH40KRT_Data\\StreamingAssets\\Version.info 를 메모장으로 열면 보입니다.')
     return NL.join(lines) + NL
 
 
@@ -484,7 +486,7 @@ def cmd_zip(a):
     out.parent.mkdir(parents=True, exist_ok=True)
     stamp = time.localtime()[:6]
     # 설치방법.txt 는 BOM + CRLF — 메모장이 한글을 바로 알아본다 (enGB.json 은 BOM 없음)
-    guide = codecs.BOM_UTF8 + install_text(today.isoformat(), meta, font=not a.no_font).encode('utf-8')
+    guide = codecs.BOM_UTF8 + install_text(today.isoformat(), meta, font=not a.no_font, edition=a.edition).encode('utf-8')
     members = [('설치방법.txt', guide), ('enGB.json', data)]
     for p in ([] if a.no_font else font_files):
         members.append(('UnityModManager/FontKorean/' + p.relative_to(font).as_posix(), p.read_bytes()))
@@ -559,6 +561,7 @@ def main(argv=None):
     p.add_argument('--engb', help='넣을 enGB.json (기본: <root>/build/enGB.json)')
     p.add_argument('--out', help='출력 zip (기본: <root>/build/rt-ko-YYYYMMDD.zip)')
     p.add_argument('--no-font', action='store_true', help='글꼴 모드를 넣지 않는다 (공개 배포용 — 원 배포처로 안내)')
+    p.add_argument('--edition', default='', help='설치방법.txt 첫머리에 적을 판 이름')
     p.set_defaults(func=cmd_zip)
 
     p = sub.add_parser('diff', help='게임 업데이트 비교')

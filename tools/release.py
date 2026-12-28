@@ -57,7 +57,7 @@ def cmd_build(a):
     tool = [sys.executable, 'tools/build.py']
     run_all([tool + ['enGB', '--orig', orig, '--fallback', 'english', '--out', out[name]] + (['--overlay', ov] if ov else [])
              for name, _, ov in EDITIONS])
-    run_all([tool + ['zip', '--no-font', '--engb', out[name], '--out', zip_path(name, a.version)] for name, _, _ in EDITIONS])
+    run_all([tool + ['zip', '--no-font', '--engb', out[name], '--out', zip_path(name, a.version), '--edition', ko] for name, ko, _ in EDITIONS])
 
 
 def tags(t):
