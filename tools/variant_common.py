@@ -37,6 +37,9 @@ MISLABELLED = {  # GUID -> who really speaks, by the portrait the game shows
     '18ba9258-d2ff-4e0c-8da3-7c67fff4d14a': 'DLC4_Bernart', '4a72cabb-2123-4586-94bf-61d339812916': 'DLC4_Bernart',  # not Idira
     '240cee1c-815d-406a-87a5-0e7f761c091e': 'StellaCompanion',                                                       # her voice, not Jae's
     '6b5d27a0-5baf-4e12-83bc-4214a062ae79': 'UlfarCompanion',                                                        # not Vigdis
+    '088263c4-ac60-49a0-a8c2-94ad9bd5e189': 'Lucius_Neutral_BloodAngelsShip',                                        # not Bernart
+    '5caa6640-ac0b-4a48-97d8-1920a2e6af8f': 'Lucius_Neutral_BloodAngelsShip',                                        # not Claudius
+    'b0a69be0-3225-429a-a6eb-fa2e3bc5e3e4': 'GW_Bonesinger',                                                         # an Aeldari, not Stella
 }
 
 FIRST_SCENES = ('Ch3/Chasm/UlfarPrison', 'Ch3/CommorraghStreets/UlfarWhatTheHell')

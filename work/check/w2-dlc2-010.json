@@ -1,8 +1,8 @@
 {"errors": [],
 "warnings": [
  {"n": 8, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
- {"n": 11, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 11, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 11, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 13, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 32, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
  {"n": 43, "code": "glossary", "detail": "Go down -> 내려가기 not found"},
