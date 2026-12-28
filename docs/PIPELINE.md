@@ -90,4 +90,7 @@
 3. `tools/update_diff.py` → `new.keys`, `changed.keys`, `removed.tsv`, `prev.tsv`(옛 영어 · 지금 한국어), `context.tsv`(이미 번역된 대화에 끼어든 줄의 앞뒤). **청크를 만들기 전에 한 번만** 돌린다. 새 청크가 생긴 뒤에는 그 줄도 번역한 줄로 본다.
 4. `extract.py --keys … --prefix u172-dlc4 --dialog-map … --context …` → 새 줄 청크. 바뀐 줄은 `--prefix u172-edit --prev prev.tsv`로 따로 만든다.
 5. 바뀐 줄 청크의 지시서에는 "지금 한국어를 새 영어와 달라진 만큼만 고친다"가 붙는다 (`<청크>.prev.tsv`가 있으면 run_astra.py가 넣는다).
-6. 번역 → check.py → `name_clash.py` → `build.py enGB --orig src/engb/<버전>/enGB.json`.
+6. 번역 → check.py → `name_clash.py` → `build.py enGB --orig src/engb/<버전>/enGB.json --fallback english`.
+   - 번역은 `run_astra.py --jobs 4`로 돌린다. 한 계정에서 한꺼번에 응답을 받는 것은 8개 안팎이고, 더 띄우면 `429 Too Many Requests`로 10분씩 함께 멈춘다(다른 작업의 codex도 같이 멈춘다).
+   - 묶음마다 줄거리 · 호칭 · 낱말 메모를 `glossary/<묶음 앞머리>.notes.md`(예: `u172.notes.md`)에 적으면 지시서에 붙는다. 번역하는 동안 고치면 그 뒤에 시작하는 청크부터 반영된다.
+   - check.py는 상태를 바꾸므로 run_astra.py가 끝난 뒤에 돌린다.

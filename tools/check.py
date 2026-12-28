@@ -77,10 +77,16 @@ APOS = "'" + chr(0x2019)
 HANGUL_RANGES = ((0x1100, 0x11FF), (0x3130, 0x318F), (0xAC00, 0xD7A3))    # Jamo, compatibility Jamo, syllables
 
 TOKEN = re.compile(r'\{[^{}]*\}')
-HTML = re.compile(r'<[^<>]*>')
+# Tags the game's text engine (TextMeshPro) knows.  Anything else in angle brackets - <ACCESS DENIED> on a cogitator
+# screen - is shown to the player as it is, so it is text and has to be translated.
+TMP_TAGS = ('align allcaps alpha b br color cr cspace font font-weight gradient i indent line-height line-indent link '
+            'lowercase margin mark material mspace nbsp nobr noparse page pos quad rotate s shy size smallcaps space '
+            'sprite style sub sup u uppercase voffset width zwsp').split()
+TMP = r'</?(?:%s)(?=[\s=>/])[^<>]*>' % '|'.join(sorted(map(re.escape, TMP_TAGS), key=len, reverse=True))
+HTML = re.compile(TMP, re.I)
 PAIR = re.compile(r'\{(?:g|d)\|[^{}]*\}|\{n\}|\{/(?:g|d|n)\}')
 ESC = re.compile(r'\\(.?)')
-MARK = re.compile(r'\{(?:mf|rt_mf|nc)\|([^{}|]*)\|([^{}|]*)\}|\{[^{}]*\}|<[^<>]*>')
+MARK = re.compile(r'\{(?:mf|rt_mf|nc)\|([^{}|]*)\|([^{}|]*)\}|\{[^{}]*\}|' + TMP, re.I)
 WORD = re.compile(r"[A-Za-z]+(?:[%s\-][A-Za-z]+)*" % APOS)
 W = re.compile(r'\w+')
 HANGUL = re.compile('[%s]' % ''.join('%s-%s' % (chr(a), chr(b)) for a, b in HANGUL_RANGES))

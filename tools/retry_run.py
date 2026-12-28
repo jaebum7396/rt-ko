@@ -1,6 +1,6 @@
 """Re-translate only selected lines (check errors + an optional extra list) with Astra, then merge (RTKO-29).
 
-usage: retry_run.py [--extra FILE] [--jobs N]
+usage: retry_run.py [--extra FILE] [--jobs N (4)]
   FILE: TSV `chunk<TAB>n` — extra lines to re-translate (e.g. a voice fix). Check errors are always included.
 """
 from __future__ import annotations
@@ -24,7 +24,7 @@ def main():
             p = ln.rstrip('\n').split('\t')
             if len(p) >= 2:
                 extra[p[0]].add(p[1])
-    jobs = sys.argv[sys.argv.index('--jobs') + 1] if '--jobs' in sys.argv else '30'
+    jobs = sys.argv[sys.argv.index('--jobs') + 1] if '--jobs' in sys.argv else '4'
     py('tools/check.py', '--all', '--retry')
     man = {c['id']: c for c in json.load(open(os.path.join(W, 'manifest.json'), encoding='utf-8'))['chunks']}
     rdir = os.path.join(W, 'retry')
@@ -58,7 +58,7 @@ def main():
     print('retry rounds to run:', len(chunks), 'lines:', sum(c['strings'] for c in chunks))
     if not chunks:
         return
-    py('tools/run_astra.py', '--root', TMP, '--status', 'new', '--jobs', jobs, '--global-max', '40')
+    py('tools/run_astra.py', '--root', TMP, '--status', 'new', '--jobs', jobs, '--global-max', '12', '--stagger', '6')
     for c in chunks:
         out = os.path.join(TMP, 'out', 'retry', c['id'] + '.tsv')
         if os.path.exists(out):

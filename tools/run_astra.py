@@ -15,6 +15,9 @@ Only the main thread writes manifest.json and usage.tsv; worker threads run code
 
 New launches stop on a usage limit, on --stop-at-pct, after --max-fails failures in a row, and on a
 signal (SIGINT/SIGTERM/SIGHUP once = let running chunks finish; again = kill them, status goes back).
+
+Keep --jobs at 4-6.  All codex runs of one account share a rate limit: with about 8 answered at once, the rest wait
+and fail together with `429 Too Many Requests` every 10 minutes, and so do the runs of anybody else on the account.
 """
 
 import argparse
