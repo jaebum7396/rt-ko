@@ -1,26 +1,38 @@
 """경상하이고딕판 (RTKO-48): astartes + sororitas + ecclesiarchy lines -> Astra shares -> overlay.tsv.
 
-usage: variant_gyeongsang.py sample         write the sample shares (work/variants/gyeongsang/sample.tsv) under run/
-       variant_gyeongsang.py prepare        write every share under run/
-       variant_gyeongsang.py run [--jobs N] [share...]   run Astra on shares that have no out.tsv yet
-       variant_gyeongsang.py collect        validate the share outputs and write overlay.tsv (GUID TAB escaped text)
-       variant_gyeongsang.py page           write SAMPLE.md (has the English text: never commit it)
+usage: variant_gyeongsang.py prepare [--base]   put every line without a current result into new shares s001, s002, ...
+                                                (--base: named speakers of the base game only, the 1.7.2 update,
+                                                DLC 4 and work/variants/speakers/lines.tsv come later)
+       variant_gyeongsang.py run [--jobs N] [share...]   run Astra on the shares without a result, check each as it ends
+       variant_gyeongsang.py redo               lines that fail the check, and the ones in redo.tsv, into new shares r001, ...
+       variant_gyeongsang.py collect            merge the results and write overlay.tsv (GUID TAB escaped text)
+       variant_gyeongsang.py stats              how often curses, call words and endings come up, by person and by scene
+       variant_gyeongsang.py sample | page      the sample shares (sample.tsv) and SAMPLE.md
 
+A result counts only while the standard line is the one it was made from: when a line is retranslated, prepare sends it
+again. redo.tsv holds lines a reader sent back (GUID, reason). run/, redo.tsv and SAMPLE.md have game text: never commit them.
 Lines that are narration only are not sent: this edition changes speech, so they keep the standard text.
 """
 from __future__ import annotations
-import collections, concurrent.futures as cf, os, re, subprocess, sys, threading, time
+import collections, concurrent.futures as cf, os, re, signal, subprocess, sys, threading, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from run_astra import DEFAULT_CODEX_HOME, NODE_BIN  # noqa: E402
-from variant_check_gyeongsang import check, narration, speech  # noqa: E402
+from variant_check_gyeongsang import check, glossary, narration, speech, variants  # noqa: E402
 from variant_common import GROUPS, ROOT, W, lines, tags  # noqa: E402
 
 V = os.path.join(W, 'variants', 'gyeongsang')
 RUN = os.path.join(V, 'run')
 BRIEF = os.path.join(ROOT, 'tools', 'variant_brief_gyeongsang.md')
-SHARE = 40
+REDO = os.path.join(V, 'redo.tsv')
+SHARE = 80
 LIMIT = re.compile(r'usage limit|rate limit reached|out of credits', re.I)
+ANSWERED = 8       # codex runs the account answers at once; what is above that waits and ends in 429 (see run_astra.py)
+TRIES, PAUSE = 20, 60   # a share that ends in 429 is started again after a pause
+AGAIN = """## 이 몫은 다시 쓰는 줄이다
+`input.tsv`에 열이 둘 더 있다. `before`는 지난번에 쓴 글이고 `why`는 고칠 점이다. `why`에 적힌 곳을 반드시 고친다. 그 문장은 새로 짜도 된다. 멀쩡한 문장은 그대로 두고, 고치면서 위 규칙을 새로 어기지 않는다.
+
+"""
 
 
 def todo():
@@ -36,15 +48,41 @@ def sample_ids():
             if ln.strip() and not ln.startswith('#')]
 
 
-def write_share(name, rows):
+def write_share(name, rows, again=None):
+    """again: {GUID: (text of last time, what to fix)} for a redo share."""
     d = os.path.join(RUN, name)
     os.makedirs(d, exist_ok=True)
     with open(os.path.join(d, 'input.tsv'), 'w', encoding='utf-8') as f:
-        f.write('id\twho\tstage\tscope\tenglish\tkorean\n')
+        f.write('\t'.join(['id', 'who', 'stage', 'scope', 'english', 'korean'] + (['before', 'why'] if again else [])) + '\n')
         for r in rows:
-            f.write('\t'.join((r.id, r.person or r.speaker, r.stage, r.scope, r.english, r.korean)) + '\n')
+            f.write('\t'.join((r.id, r.person or r.speaker, r.stage, r.scope, r.english, r.korean) + (again[r.id] if again else ())) + '\n')
+    text = open(BRIEF, encoding='utf-8').read()
+    if again:
+        text = text.replace('## 지킬 것', AGAIN + '## 지킬 것')
     with open(os.path.join(d, 'brief.md'), 'w', encoding='utf-8') as f:
-        f.write(open(BRIEF, encoding='utf-8').read())
+        f.write(text)
+
+
+def inputs(name):
+    """GUID -> the row the share was given."""
+    path = os.path.join(RUN, name, 'input.tsv')
+    rows = [ln.rstrip('\n').split('\t') for ln in open(path, encoding='utf-8')][1:] if os.path.exists(path) else []
+    return {r[0]: r for r in rows}
+
+
+def shares(kind='sr'):
+    """Shares of the full run: s001 ..., then r001 ... (a later result replaces an earlier one)."""
+    return [x for k in kind for x in sorted(os.listdir(RUN)) if re.match(k + r'\d{3}$', x)]
+
+
+def new_shares(kind, rows, again=None):
+    first = max([int(x[1:]) for x in shares(kind)] or [0]) + 1
+    names = ['%s%03d' % (kind, first + i) for i in range(-(-len(rows) // SHARE))]
+    for i, name in enumerate(names):
+        write_share(name, rows[i * SHARE:(i + 1) * SHARE], again)
+    print('lines', len(rows), 'shares', ' '.join(names) or '-', '|', collections.Counter(r.stage for r in rows).most_common(),
+          '| mixed', sum(r.scope == 'mixed' for r in rows))
+    return names
 
 
 def tsv(path):
@@ -66,12 +104,48 @@ def sample():
         print('sample-' + part, len(rows))
 
 
-def prepare():
-    rows = list(todo())
-    for i in range(0, len(rows), SHARE):
-        write_share('s%03d' % (i // SHARE + 1), rows[i:i + SHARE])
-    print('lines', len(rows), 'shares', -(-len(rows) // SHARE), collections.Counter(r.stage for r in rows).most_common(),
-          'mixed', sum(r.scope == 'mixed' for r in rows))
+def prepare(base=False):
+    rows, named = list(todo()), set().union(*GROUPS.values())
+    if base:
+        rows = [r for r in rows if r.speaker in named and not r.source.startswith('u172')]
+    have = {g: r[5] for d in shares() for g, r in inputs(d).items()}
+    new_shares('s', [r for r in rows if have.get(r.id) != r.korean])
+
+
+def keep_narration(text, ko):
+    """The new line with the narration of the standard line put back, if the model touched it."""
+    if narration(text) != narration(ko) and '""' not in ''.join(narration(ko)):
+        parts = re.findall(r'\{n\}.*?\{/n\}', ko, flags=re.S)
+        if len(parts) == len(re.findall(r'\{n\}.*?\{/n\}', text, flags=re.S)):
+            return re.sub(r'\{n\}.*?\{/n\}', lambda m: parts.pop(0), text, flags=re.S)
+    return text
+
+
+def results(names, std):
+    """GUID -> new text, for the lines whose standard text is still the one the share was given."""
+    got = {}
+    for d in names:
+        new = tsv(os.path.join(RUN, d, 'out.tsv'))
+        got.update((g, keep_narration(new[g], std[g].korean)) for g, r in inputs(d).items() if g in new and g in std and std[g].korean == r[5])
+    return got
+
+
+def redo():
+    std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
+    got, terms = results(shares(), std), glossary()
+    tried = collections.Counter((g, r[7]) for d in shares('r') for g, r in inputs(d).items())
+    asked = {g: why for g, why in tsv(REDO).items() if not tried[g, why]}
+    again, left = {}, []
+    for g, text in got.items():
+        r = std[g]
+        why = asked.get(g) or ' / '.join(dict.fromkeys(d if len(d) > 8 else '%s: %s' % (c, d) for _, c, d in
+                                                       check(text, r.korean, r.group, r.scope, r.stage, r.english, terms)))
+        if why and tried[g, why] < 2:
+            again[g] = text, why
+        elif why:
+            left.append(g)
+    new_shares('r', [std[g] for g in std if g in again], again)
+    print('still marked after two tries (read them):', len(left), *left)
 
 
 def run_one(name, stop):
@@ -80,11 +154,20 @@ def run_one(name, stop):
         return name, 'skipped', 0
     env = dict(os.environ, CODEX_HOME=DEFAULT_CODEX_HOME, PATH=NODE_BIN + ':' + os.environ.get('PATH', ''))
     t0 = time.time()
+    for old in ('out.tsv', 'last.md'):
+        if os.path.exists(os.path.join(d, old)):
+            os.remove(os.path.join(d, old))
     with open(os.path.join(d, 'brief.md'), 'rb') as bi, open(os.path.join(d, 'events.jsonl'), 'wb') as ev, \
             open(os.path.join(d, 'stderr.log'), 'wb') as er:
-        subprocess.run(['codex', 'exec', '-C', d, '-m', 'gpt-6-astra', '-c', 'model_reasoning_effort="medium"', '--approve-for-me',
-                        '--skip-git-repo-check', '--color', 'never', '--json', '-o', os.path.join(d, 'last.md'), '-'],
-                       stdin=bi, stdout=ev, stderr=er, env=env, timeout=3600)
+        p = subprocess.Popen(['codex', 'exec', '-C', d, '-m', 'gpt-6-astra', '-c', 'model_reasoning_effort="medium"', '--approve-for-me',
+                              '--skip-git-repo-check', '--color', 'never', '--json', '-o', os.path.join(d, 'last.md'), '-'],
+                             stdin=bi, stdout=ev, stderr=er, env=env, start_new_session=True)
+        while p.poll() is None:
+            time.sleep(5)
+            last = (open(os.path.join(d, 'events.jsonl'), encoding='utf-8', errors='replace').read().rstrip().split('\n') or [''])[-1]
+            if '429 Too Many Requests' in last or time.time() - t0 > 3600:  # codex would sit out ten minutes; a new start is sooner
+                os.killpg(p.pid, signal.SIGTERM)
+                p.wait()
     events = open(os.path.join(d, 'events.jsonl'), encoding='utf-8', errors='replace').read()
     want, got = tsv(os.path.join(d, 'input.tsv')), tsv(os.path.join(d, 'out.tsv'))
     if '"turn.completed"' in events and len(set(want) & set(got)) == len(want) - 1:  # input.tsv has a header row
@@ -96,46 +179,96 @@ def run_one(name, stop):
     return name, 'FAIL %d/%d lines' % (len(set(want) & set(got)), len(want) - 1), int(time.time() - t0)
 
 
+class Room:
+    """Lets a share start while the account has room. run/JOBS (a number) changes the number of jobs during a run."""
+    def __init__(self, jobs):
+        self.jobs, self.mine, self.lock = jobs, 0, threading.Lock()
+
+    def __enter__(self):
+        while True:
+            with self.lock:
+                path = os.path.join(RUN, 'JOBS')
+                jobs = int(open(path).read()) if os.path.exists(path) else self.jobs
+                busy = int(subprocess.run(['pgrep', '-fc', r'^node [^ ]*/codex exec '], stdout=subprocess.PIPE).stdout or 0)
+                if self.mine < jobs and (self.mine < 2 or busy < ANSWERED):
+                    self.mine += 1
+                    time.sleep(3)  # until the new run shows up in pgrep
+                    return
+            time.sleep(10)
+
+    def __exit__(self, *_):
+        with self.lock:
+            self.mine -= 1
+
+
 def run(names, jobs):
-    names = names or sorted(x for x in os.listdir(RUN) if not os.path.exists(os.path.join(RUN, x, 'out.tsv')))
-    stop, bad = threading.Event(), 0
-    with cf.ThreadPoolExecutor(jobs) as ex:
-        for name, what, sec in ex.map(lambda n: run_one(n, stop), names):
+    names = names or [x for x in sorted(os.listdir(RUN)) if os.path.exists(os.path.join(RUN, x, 'input.tsv'))
+                      and not os.path.exists(os.path.join(RUN, x, 'out.tsv'))]
+    std, terms = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}, glossary()
+    stop, room, bad = threading.Event(), Room(jobs), 0
+
+    def work(name):
+        for n in range(TRIES):
+            with room:
+                what, sec = run_one(name, stop)[1:]
+            if not what.startswith('FAIL') or stop.is_set():
+                break
+            print(time.strftime('%H:%M'), name, what, '%ds, try %d' % (sec, n + 1), flush=True)
+            time.sleep(PAUSE)
+        return name, what, sec
+
+    with cf.ThreadPoolExecutor(32) as ex:
+        for f in cf.as_completed([ex.submit(work, n) for n in names]):
+            name, what, sec = f.result()
             bad += what != 'ok'
-            print(name, what, '%ds' % sec, flush=True)
+            marks = collections.Counter(level + ' ' + code for g, t in results([name], std).items() for level, code, _ in
+                                        check(t, std[g].korean, std[g].group, std[g].scope, std[g].stage, std[g].english, terms))
+            print(time.strftime('%H:%M'), name, what, '%ds' % sec, dict(marks) or 'clean', flush=True)
     sys.exit(3 if stop.is_set() else 1 if bad else 0)
 
 
-def outputs(prefix):
-    """GUID -> new text for every share whose name starts with prefix; narration is put back if the model touched it."""
-    std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
-    good, bad, fixed, missing = {}, [], 0, []
-    for d in sorted(x for x in os.listdir(RUN) if x.startswith(prefix)):
-        got = tsv(os.path.join(RUN, d, 'out.tsv'))
-        for gid in tsv(os.path.join(RUN, d, 'input.tsv')):
-            if gid not in std:
-                continue
-            if gid not in got:
-                missing.append(gid)
-                continue
-            text, ko = got[gid], std[gid].korean
-            if narration(text) != narration(ko) and '""' not in ''.join(narration(ko)):
-                parts = re.findall(r'\{n\}.*?\{/n\}', ko, flags=re.S)
-                if len(parts) == len(re.findall(r'\{n\}.*?\{/n\}', text, flags=re.S)):
-                    text, fixed = re.sub(r'\{n\}.*?\{/n\}', lambda m: parts.pop(0), text, flags=re.S), fixed + 1
-            if tags(text) != tags(ko):
-                bad.append(gid)  # markup changed -> the standard line stays
-            else:
-                good[gid] = text
-    return good, bad, fixed, missing
-
-
 def collect():
-    good, bad, fixed, missing = outputs('s0')
-    good.update({k: v for k, v in tsv(os.path.join(V, 'review.tsv')).items() if k in good})  # reviewed lines win
+    std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
+    want = [r.id for r in todo()]
+    got = results(shares(), std)
+    good = {g: got[g] for g in want if g in got and tags(got[g]) == tags(std[g].korean)}
     with open(os.path.join(V, 'overlay.tsv'), 'w', encoding='utf-8') as f:
         f.writelines('%s\t%s\n' % kv for kv in good.items())
-    print('overlay lines', len(good), '| markup changed (kept standard)', len(bad), '| narration restored', fixed, '| missing', len(missing))
+    print('overlay lines', len(good), '| markup changed (standard line stays)', sum(g in got for g in want) - len(good),
+          '| not done yet', sum(g not in got for g in want))
+
+
+# What a reader gets tired of when it comes too often: 100 lines of one person, or one scene.
+WORDS = {k: re.compile(v) for k, v in {
+    '새끼': r'새끼', '지랄': r'지랄', '존나': r'존나', '미친놈': r'미친\s?(?:놈|년|것|새끼)', '썩을': r'썩을', '빌어묵을': r'빌어묵을', '망할': r'망할',
+    '아가리': r'아가리', '대가리': r'대가리', '주디': r'주디', '모가지': r'모가지', '꼬라지': r'꼬라지', '글마': r'글마|점마|일마',
+    '마': r'(?<![가-힣])마(?=[\s,!.?])', '어이': r'(?<![가-힣])어이(?=[\s,!])', '보소': r'(?<![가-힣])보소', '-다 아이가(요)': r'다 아이[가요]|다 아입니꺼', '카이': r'카이(?![가-힣])',
+    '맞제': r'맞제|맞지예|맞지요', '글체 · 안 글나': r'글체|안 글나|안 그렇', '택도 없다': r'택도 없', '단디': r'단디', '억수로': r'억수로', '퍼뜩': r'퍼뜩',
+    '고마': r'(?<![가-힣])고마(?=[\s,])', '싹 다': r'싹 다', '참말로': r'참말', '하여튼': r'하여튼', '쪼매': r'쪼매', '-데이': r'데이(?=[\s,.!?"]|$)',
+    '-래이': r'래이(?=[\s,.!?"]|$)', '-는 기라': r'기라(?=[\s,.!?"]|$)', '-제': r'[가-힣]제(?=[,.!?"]|$)', '-ㄹ 끼다': r'끼다', '-뿌다': r'뿌|뿟|뿐다|뿔',
+}.items()}
+
+
+def stats():
+    """Lines per 100 with each word, by person; then the scenes where one word sits in half of a person's lines."""
+    std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
+    new = tsv(os.path.join(V, 'overlay.tsv'))
+    who, scene = collections.defaultdict(list), collections.defaultdict(list)
+    for g, t in new.items():
+        say = speech(next(variants(t)))
+        has = {k for k, rx in WORDS.items() if rx.search(say)}
+        for key in (std[g].stage, '전체'):
+            who[key].append(has)
+        scene[os.path.dirname(std[g].scene), std[g].stage].append(has)
+    for key, rows in sorted(who.items(), key=lambda kv: -len(kv[1])):
+        n = collections.Counter(w for has in rows for w in has)
+        print('%s (%d줄)\t%s' % (key, len(rows), ' · '.join('%s %.0f' % (w, 100 * k / len(rows)) for w, k in n.most_common() if k >= 2 and 100 * k / len(rows) >= 1)))
+    print('--- 한 장면에 몰린 말')
+    for (path, st), rows in scene.items():
+        n = collections.Counter(w for has in rows for w in has)
+        for w, k in n.items():
+            if k >= 4 and k >= 0.4 * len(rows):
+                print('%s\t%s\t%s %d/%d' % (st, path, w, k, len(rows)))
 
 
 def cell(t):
@@ -149,7 +282,7 @@ def cell(t):
 def page():
     want = sample_ids()
     std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
-    new, bad, fixed, missing = outputs('sample-')
+    new = results(['sample-astartes', 'sample-church'], std)
     hb = tsv(os.path.join(W, 'variants', 'haebyeong', 'overlay.tsv'))
     titles = {'astartes': '아스타르테스', 'sororitas': '아뎁타 소로리타스', 'ecclesiarchy': '제국교'}
     out = ['# 경상하이고딕판 예문', '',
@@ -173,19 +306,20 @@ def page():
     extra = os.path.join(V, 'sample_notes.md')  # 높낮이 두 안 비교처럼 표 뒤에 붙일 글
     if os.path.exists(extra):
         out.append(open(extra, encoding='utf-8').read().rstrip() + '\n')
-    out += ['## 검사', '', '`tools/variant_check_gyeongsang.py` 결과: %s. 서술을 되돌린 줄 %d, 태그가 달라진 줄 %d, 빠진 줄 %d.' % (
-        ', '.join('%s %d' % kv for kv in marks.most_common()) or '걸린 것 없음', fixed, len(bad), len(missing)), '']
+    out += ['## 검사', '', '`tools/variant_check_gyeongsang.py` 결과: %s.' % (', '.join('%s %d' % kv for kv in marks.most_common()) or '걸린 것 없음'), '']
     open(os.path.join(V, 'SAMPLE.md'), 'w', encoding='utf-8').write('\n'.join(out))
-    print('SAMPLE.md', len(want), 'lines', dict(marks), 'missing', len(missing))
+    print('SAMPLE.md', len(want), 'lines', dict(marks), 'missing', sum(g not in new for g, _, _ in want))
 
 
 if __name__ == '__main__':
-    cmd = sys.argv[1] if len(sys.argv) > 1 else ''
+    cmd, args = (sys.argv[1:] or [''])[0], sys.argv[2:]
     if cmd == 'run':
-        args = sys.argv[2:]
-        jobs = int(args[args.index('--jobs') + 1]) if '--jobs' in args else 6
-        run([a for i, a in enumerate(args) if not a.startswith('--') and (i == 0 or args[i - 1] != '--jobs')], jobs)
-    elif cmd in ('sample', 'prepare', 'collect', 'page'):
+        n = args.index('--jobs') if '--jobs' in args else None
+        jobs = 4 if n is None else int(args[n + 1])
+        run(args if n is None else args[:n] + args[n + 2:], jobs)
+    elif cmd == 'prepare':
+        prepare('--base' in args)
+    elif cmd in ('sample', 'redo', 'collect', 'stats', 'page'):
         globals()[cmd]()
     else:
         print(__doc__)

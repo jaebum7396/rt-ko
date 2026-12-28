@@ -33,12 +33,15 @@ SENT = re.compile(r'(?<=[.!?…])["\'”’)]*\s+|\\n|\n|["“”]')
 
 # --- 금지어 --------------------------------------------------------------------------------------------------------
 BANNED = [
-    ('일베말', r'이기야|이기이기|(?<![가-힣])노무(?!자|관리)|(?<![가-힣])운지|응디|일게이|게이야|앙망|홍어|슨상|통구이|부엉이\s*바위|재기해'),
+    ('일베말', r'(?<![가-힣])이기야|이기이기|(?<![가-힣])노무(?!자|관리)|(?<![가-힣])운지|응디|일게이|게이야|앙망|홍어|슨상|통구이|부엉이\s*바위|재기해'),
     ('영화대사', r'시다바리|하와이|마이\s*(?:무따|묵었다|뭇다)|아부지\s*(?:머|뭐)\s*하시노|느그\s*서장|살아\s*있네'),
     ('영상유행어', r'마따\s*마따|맞다\s*맞다|라이라이|차차차|춘식|달콤한\s*로우\s*고딕|철의\s*축복이다|할\s*건\s*해야'),
     ('해병문학', r'아쎄이|기열|찐빠|짜세|따흐|긴빠이|역돌격|해병수육|오도해병'),
-    ('비하', r'문디|빙시|병신|벙어리|귀머거리|절름발이|곰보|언청이'),
+    ('비하', r'문디|빙시|병신|등신|벙어리|귀머거리|절름발이|곰보|언청이|가시나|(?:잡|썅|쌍|미친|망할)\s?년(?!\s?(?:동안|간|전|뒤|후))|염병|깜둥이|짱깨|쪽바리'),
+    ('성적인 욕', r'씨발|씨팔|씨바|시발(?!점)|씨부랄|씹(?:새|할|팔|창)|(?<![가-힣])좆|니미|니기미|느금|(?<![가-힣])[니너지]\s?(?:애미|에미)|창녀'),
+    ('비속어로 읽힘', r'(?<![가-힣])(?:지|내|니|제|네|저|그)\s(?:보지|자지)(?![가-힣])'),
 ]
+CURSE = re.compile(r'새끼|지랄|존나|미친\s?(?:놈|년|것|새끼|소리)|썩을|빌어묵을|망할|아가리')  # 지시서의 '거친 말'
 OTHER_DIALECT = [
     ('전라', r'당께|랑께|긍께|거시기|허벌나|겁나게|아따|오메|(?<![가-힣])시방|부렀|부러야|잉[.!?~]'),
     ('충청', r'[했었았겠됐]어유|이유[.!]|[가-힣]구먼유|뭐여|그려[.!?]|[가-힣]겨\?'),
@@ -68,7 +71,9 @@ def level(w):
         return 'both'
     if len(w) > 2 and w.endswith(('거요', '끼요', '기요', '이요')) or w in ('거요', '끼요', '기요'):
         return 'mid'
-    if last in '요예' and w != '아예' and w[-2] in '아어여해지네데세에까래게돼와워봐줘겨라':
+    if w == '아요':    # 하오체 '안다' ('내도 아요'); 해요체 is 알아요 · 압니더
+        return 'mid'
+    if last in '요예' and w != '아예' and w[-2] in '아어여해지네데세에까래게돼와워봐줘겨라군고나':
         return 'high'
     if last == '오' and w[-2] in '하가보주되이마시리으니르크쓰' and not w.endswith(('라디오', '시나리오', '비디오', '피델리오')):
         return 'mid'
@@ -79,8 +84,10 @@ def level(w):
     return ''
 
 
-def levels(t):
-    return {level(w) for v in variants(speech(t)) for s in SENT.split(v) for w in words(s or '')} - {''}
+def levels(t, hao=False):
+    """hao: the speaker uses 하오체, where '-요' after a vowel is the dialect of '-오' (안 떠나요 = 안 떠나오)."""
+    return {'mid' if hao and w.endswith('요') and level(w) else level(w)
+            for v in variants(speech(t)) for s in SENT.split(v) for w in words(s or '')} - {''}
 
 
 def variants(t):
@@ -91,6 +98,8 @@ def variants(t):
 
 
 def words(sentence):
+    # '먼 지랄이고?' = 무슨 지랄이냐. 먼 also means 'far', so it is a question word only before these nouns.
+    sentence = re.sub(r'(?<![가-힣])먼(?=\s(?:지랄|소리|일|말|짓|수작|헛소리|개소리))', '무신', sentence)
     return [w for w in (x.strip('.,!?…~—-:;\'"“”‘’()[]') for x in re.split(r'\s+', sentence)) if w]
 
 
@@ -134,8 +143,39 @@ def narration(t):
     return [re.sub(r'"[^"]*"', '""', x) for x in re.findall(r'\{n\}(.*?)\{/n\}', t, flags=re.S)]
 
 
-def check(text, std, group='astartes', scope='solo'):
+# a syllable ending in ㄴ or ㄹ, as before '것': 중요한 (기는), 묵을 (기를); not '이 기'
+ADNOMINAL = '[%s]' % ''.join(chr(c) for c in range(0xAC00, 0xD7A4) if (c - 0xAC00) % 28 in (4, 8))
+# nouns that also make a verb: 'X와 Y' must not turn into 'X하고 Y'
+HADA = (r'(용맹|용기|기억|존경|분노|증오|복수|기도|배교|반역|배신|타락|정화|전쟁|전투|저주|심판|회개|찬양|맹세|명령|희생|헌신|봉사|고백|참회|파괴|학살'
+        r'|약탈|의심|사랑|행복|절망|승리|패배|신뢰|충성|복종|순종|경배|숭배|구원|지배|통치|교만|오만|순결|고결|비겁|강인|위대|신성|불결|추악|나약|무지)')
+
+
+def glossary():
+    """[(English pattern, Korean)] of names and setting terms. A name counts only in its capitalised form: 'crushing blow' is not Crushing Blow."""
+    out = {}
+    for name in ('names', 'dlc4', 'terms.override', 'setting'):
+        path = os.path.join(os.path.dirname(W), 'glossary', name + '.tsv')
+        for ln in open(path, encoding='utf-8') if os.path.exists(path) else ():
+            q = ln.rstrip('\n').split('\t')
+            if len(q) > 1 and ln[0] != '#' and len(q[0]) > 2 and len(q[1]) > 1 and re.search('[가-힣]', q[1]):
+                out[q[0], q[1]] = re.compile(r'(?<![A-Za-z])%s(?![A-Za-z])' % re.escape(q[0]), re.I if name == 'setting' else 0)
+    return [(rx, ko) for (_, ko), rx in out.items()]
+
+
+def lost_terms(text, std, english, terms):
+    """Glossary names and terms of the standard line that the new line no longer has."""
+    # word by word, without particles: '풋폴의 그림자 구역' may become '풋폴 그림자 구역'
+    lost = {ko for rx, ko in terms if ko in std and ko not in text and rx.search(english)
+            and any(w not in text for w in (re.sub(r'(?<=.)(?:들의|들|의|께서)$', '', w) for w in ko.split()) if w not in ('친히', '이자'))}
+    return sorted(k for k in lost if not any(k != x and k in x for x in lost))
+
+
+def check(text, std, group='astartes', scope='solo', stage='', english='', terms=()):
     out = []
+    for ko in lost_terms(text, std, english, terms):
+        out.append(('W', '용어', '일반판의 말이 없다: ' + ko))
+    for d in set(re.findall(r'\d+', speech(std))) - set(re.findall(r'\d+', speech(text))):
+        out.append(('W', '숫자', '일반판의 수가 없다: ' + d))
     say = speech(text)
     plain = ' '.join(dict.fromkeys(variants(text)))
     std_plain = ' '.join(dict.fromkeys(variants(std)))
@@ -153,8 +193,9 @@ def check(text, std, group='astartes', scope='solo'):
         for m in re.finditer(rx, plain):
             if m.group() not in std_plain:
                 out.append(('W', '다른 지역 말 (%s)' % name, m.group()))
-    now, was = levels(text), levels(std)
-    if now and not was:
+    hao = stage in ('chaplain', 'claudius')
+    now, was = levels(text, hao), levels(std)
+    if now and not was and not (now == {'mid'} and hao):  # '-지 · -겠지' in a 하오체 line reads as no level
         out.append(('E' if group == 'astartes' else 'W', '높임', '일반판은 낮춤인데 높였다'))
     if was and not now:
         out.append(('W', '낮춤', '일반판은 높임인데 낮췄다'))
@@ -165,13 +206,25 @@ def check(text, std, group='astartes', scope='solo'):
             out.append(('W', '의문형', '의문사가 있는데 -나: ' + w))
         if question and not asked and re.search(r'[가-힣]고$', w) and not re.search(r'(?:[다라자냐]|그리|하)고$', w):
             out.append(('W', '의문형', '의문사가 없는데 -고: ' + w))
-    for rx, why in ((r'\s맨치로', '맨치로는 붙여 쓴다'), (r'[어아여해러겨져려켜] 도(?=[,.!?\s"])', "'-어 도'는 글로 못 알아본다"),
-                    (r'는 자네[.,!?]', "'…하는 자네'는 '너'로 읽힌다"), (r'(?:용맹|기억|존경|분노|증오|복수|기도)하고 (?!있|싶|나)', "'하고'가 동사로 읽힌다")):
+    for rx, why in ((r'\s맨치로', '맨치로는 붙여 쓴다'), (r'[가-힣]*' + ADNOMINAL + r'\s기[는를](?![가-힣])', "'기'는 '것이'다: 기는 → 거는, 기를 → 거를"), (r'[어아여해러겨져려켜] 도(?=[,.!?\s"])', "'-어 도'는 글로 못 알아본다"),
+                    (r'는 자네[.,!?]', "'…하는 자네'는 '너'로 읽힌다")):
         if re.search(rx, say) and not re.search(rx, speech(std)):
             out.append(('W', '표기', why))
+    for noun in dict.fromkeys(re.findall(HADA + r'(?:와|과) ', std_plain)):
+        if re.search(noun + r'하고 (?!있|싶|나[서면])', say) and not re.search(noun + '하고', std_plain):
+            out.append(('W', '표기', "'%s하고'가 동사로 읽힌다" % noun))
     flat, std_flat = ' '.join(variants(say)), ' '.join(variants(speech(std)))
-    if len(re.findall(r'네(?=[.!,…"]|$)', flat)) > len(re.findall(r'(?:군|구나|구먼|로다|네요|걸)(?=[.!,…"]|$)', std_flat)):
+    # '지랄하네 · 웃기고 자빠졌네' is a jeer, not a leftover 하게체 ending
+    if len(re.findall(r'(?<!자빠졌)(?<!앉았)(?<!지랄하)(?<!기가 차)(?<!부었)네(?=[.!,…"]|$)', flat)) > len(re.findall(r'(?:군|구나|구먼|로다|네요|걸)(?=[.!,…"]|$)', std_flat)):
         out.append(('W', '말끝', "하게체 '-네'가 남았다"))
+    if re.search(r'니까 그래(?=[.,!?"]|$)', say):
+        out.append(('W', '말끝', "'-으니까 그래'로 맺었다"))
+    curses = [re.sub(r'\s', '', m) for m in CURSE.findall(next(variants(say)))]
+    if curses and group != 'astartes' and stage != 'stella' and now & {'high', 'mid'}:
+        out.append(('W', '욕', '높임말로 하는 말에 욕이 있다: ' + ' · '.join(dict.fromkeys(curses))))
+    for m, n in collections.Counter(curses).items():
+        if n > 1:
+            out.append(('W', '되풀이', '%s ×%d' % (m, n)))
     if re.search(r'단디 (?:잘못|틀|미쳤|미치|속|화)', say):
         out.append(('W', '말뜻', "'단디'는 제대로 · 조심해서의 뜻이다"))
     a, b = len(re.sub(r'\{[^}]*\}|\s', '', say)), len(re.sub(r'\{[^}]*\}|\s', '', speech(std)))
@@ -231,6 +284,26 @@ RULES = [  # (text, standard, group, codes expected)
     ('"그분은 신이 아이다."', '"그분은 신이 아니네."', 'astartes', set()),
     ('"겁이 없네, 니."', '"겁이 없군, 자네."', 'astartes', set()),
     ('"단디 잘못 짚었다."', '"단단히 잘못 짚었네."', 'astartes', {'말뜻'}),
+    ('"이기 먼 지랄이고?"', '"이게 무슨 짓이냐?"', 'astartes', set()),
+    ('"그 먼 데까지 잘도 갔노."', '"그 먼 곳까지 잘도 갔군."', 'astartes', {'노'}),
+    ('"그거는 내도 아요."', '"그건 나도 알고 있소."', 'ecclesiarchy', set()),
+    ('"웃기고 자빠졌네! 기가 차네."', '"우습다!"', 'astartes', set()),
+    ('"받아들이기야 어렵겠다마는."', '"받아들이기야 어렵겠지만."', 'astartes', set()),
+    ('"배교하고 반역에 맞서 싸운다."', '"배교와 반역에 맞서 싸우네."', 'astartes', {'표기'}),
+    ('"배교하고 도망쳤다."', '"배교하고 도망쳤네."', 'astartes', set()),
+    ('"중요한 기는 그거 하나다."', '"중요한 것은 그것 하나네."', 'astartes', {'표기'}),
+    ('"묵을 기를 내놔라."', '"먹을 것을 내놓게."', 'astartes', {'표기'}),
+    ('"이 기를 받아라. 중요한 기 하나 있다. 싸우기는 싫다."', '"이 기를 받게. 중요한 것이 하나 있네. 싸우기는 싫네."', 'astartes', set()),
+    ('"쓸데없다 카셨습니꺼?"', '"필요 없으시다고요?"', 'sororitas', set()),
+    ('"내 보지 마라."', '"날 보지 말게."', 'astartes', {'비속어로 읽힘'}),
+    ('"내를 보지 마라. 내 보고 있을 끼다."', '"날 보지 말게. 보고 있겠네."', 'astartes', set()),
+    ('"명예롭게 죽었으니까 그래."', '"명예롭게 죽었으니."', 'astartes', {'말끝'}),
+    ('"수백 년 동안 미친 듯이 싸웠다."', '"수백 년 동안 미친 듯이 싸웠네."', 'astartes', set()),
+    ('"이 새끼, 지랄하지 마라."', '"이놈, 허튼소리 마라."', 'astartes', set()),
+    ('"이 새끼, 저 새끼!"', '"이놈, 저놈!"', 'astartes', {'되풀이'}),
+    ('"저 썩을 놈을 잡겠심더."', '"저놈을 잡겠습니다."', 'sororitas', {'욕'}),
+    ('"아가리 닥치라, 썩을 놈아!"', '"닥쳐라, 이놈!"', 'sororitas', set()),
+    ('"가시나야!"', '"여인이여!"', 'astartes', {'비하'}),
     ('"단디 봐라. 단디 들어라."', '"잘 보게. 잘 듣게."', 'astartes', {'되풀이'}),
 ]
 
@@ -257,6 +330,7 @@ def main():
     files = [a for a in sys.argv[1:] if not a.startswith('-')] or [OVERLAY]
     std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
     show = '--show-no' in sys.argv
+    terms = glossary()
     n, asked, codes, ends = 0, 0, collections.Counter(), collections.Counter()
     for path in files:
         for ln in open(path, encoding='utf-8'):
@@ -271,7 +345,7 @@ def main():
                     if any(w.endswith('노') and not w.endswith(NO_NOUNS) for w in words(s or '')):
                         print('노', gid, r.speaker, s.strip(), sep='\t')
             ends.update(name for name, rx in ENDINGS if re.search(rx, speech(text)))
-            for level, code, detail in check(text, r.korean, r.group, r.scope):
+            for level, code, detail in check(text, r.korean, r.group, r.scope, r.stage, r.english, terms):
                 codes[level + ' ' + code] += 1
                 print('\t'.join((level, code, gid, r.speaker, detail)))
     print('lines %d | question words ending in -노 %d, without a question word %d | %s' % (

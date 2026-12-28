@@ -26,14 +26,15 @@ GROUPS = {
                  'HellBrute_UlfarQuest', 'UlfarCompanion_Level47_ExportedPregen'},
     'sororitas': {'ArgentaCompanion', 'ArgentaCompanion_2lvl', 'SororitasCompanion'},
     'ecclesiarchy': set().union(*PRIESTS.values()) | {
-        'ShipConfessorPeaceful', 'HumanPreacher_Ranged_VoidshipTempleAmbush', 'Priest',       # 고해신부 아달베르트
+        'ShipConfessorPeaceful', 'HumanPreacher_Ranged_VoidshipTempleAmbush', 'Priest',       # 고해사제 아달베르트
         'HumanZeke_MeleeRanged_VoidshipTempleAmbush', 'TheAlly_MeleeRanged_VoidshipTempleAmbush',  # 성소 수련자 지크 · 흐로트코
         'FW_HideAndSeek3_TruePriest_Male', 'FW_HideAndSeek3_FakePriest_Male',                 # 봉건 세계 사제 둘
         'SoulMark_Faith_Cardinal', 'VC_CardinalWitness_male', 'APA_ServoSkullScriptor',       # 추기경들
         'VC_ZealotWitness_female', 'Confessor_Chaos', 'Confessor_Death'},                     # 시스터 주쓰 · 고해사제들
 }
-MISLABELLED = {  # GUID -> who really speaks: the file says Stella, the game shows Bernart's portrait
-    '787e56a8-9823-4fe7-9f4c-9ad3c2a3bb77': 'DLC4_Bernart', 'bc240dd1-be92-4a6f-85dd-36e950a9a6fd': 'DLC4_Bernart',
+MISLABELLED = {  # GUID -> who really speaks, by the portrait the game shows
+    '787e56a8-9823-4fe7-9f4c-9ad3c2a3bb77': 'DLC4_Bernart', 'bc240dd1-be92-4a6f-85dd-36e950a9a6fd': 'DLC4_Bernart',  # not Stella
+    '6b5d27a0-5baf-4e12-83bc-4214a062ae79': 'UlfarCompanion',                                                        # not Vigdis
 }
 
 FIRST_SCENES = ('Ch3/Chasm/UlfarPrison', 'Ch3/CommorraghStreets/UlfarWhatTheHell')
