@@ -104,3 +104,6 @@
    - `variant_sync.py haebyeong` → 이 판을 쓴 뒤 일반판이 달라진 줄(바뀐 곳 · 영어 · 일반판 · 이 판의 글)과 아직 이 판에 없는 줄 수. 볼 줄이 있으면 종료 코드가 1이라 릴리스 전 확인으로 쓴다.
    - 고칠 줄은 `work/variants/haebyeong/review.tsv`에 적고 `variant_haebyeong.py --collect`. 목록을 다 보았으면 `variant_sync.py haebyeong --accept`로 지금 일반판을 기준(`seen.tsv`)으로 적는다.
    - 새 줄은 `variant_haebyeong.py`(몫 나누기) → `--run` → `--check` → `--collect`. 누구에게 하는 말인지는 장면을 읽고 `stages.tsv`에 적는다. `overlay.tsv`는 `--collect`가 다시 쓰므로 손으로 고치지 않는다.
+8. 릴리스. 옵션판까지 맞춘 뒤에 한다.
+   - `release.py build <버전> --game <게임 버전>` → 세 판 빌드와 zip. `release.py check …` → zip에서 꺼낸 글을 원본과 대조(차례 · 태그 · 줄바꿈 · 빈 글, 옵션판에 없는데 달라진 줄). `release.py gate --game …` → push할 글에 영어 원문이나 접속 정보가 있는지. 셋 다 10초 안에 끝나고, 걸리면 종료 코드가 1이다.
+   - README의 게임 버전 · 줄 수 · 예문을 새 빌드에 맞춘다. 지난 게임 버전을 쓰는 사람은 옛 릴리스로 안내한다.
