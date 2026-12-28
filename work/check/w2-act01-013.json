@@ -1,7 +1,7 @@
 {"errors": [],
 "warnings": [
- {"n": 8, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 8, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 8, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 28, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 57, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 62, "code": "glossary", "detail": "the Master -> 주인 not found"},
