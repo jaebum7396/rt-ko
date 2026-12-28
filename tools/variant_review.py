@@ -11,7 +11,7 @@ V = os.path.join(W, 'variants', 'haebyeong')
 X = os.path.join(W, 'review', '_haebyeong')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from review_run import manifest, run_one  # noqa: E402
-from variant_haebyeong import stage, tags  # noqa: E402
+from variant_haebyeong import lines, tags  # noqa: E402
 
 PER_JOB = 90
 
@@ -22,6 +22,7 @@ def tsv(path):
 
 def items():
     overlay = tsv(os.path.join(V, 'overlay.tsv'))
+    line = {r.id: r for r, _ in lines()}
     for c in manifest():
         g, cid = c['group'], c['id']
         keys = {}
@@ -46,7 +47,7 @@ def items():
                 continue
             ctx = ['%s [%s] %s' % ('앞' if j < i else '뒤', rows[j][1], rows[j][2][:150])
                    for j in range(max(0, i - 3), min(len(rows), i + 2)) if j != i and rows[j][3] == sc]
-            yield dict(id=gid, speaker=s, stage=stage(s, path, e), scene=sc, en=e, std=out.get(n, ''), hb=overlay[gid], ctx=ctx)
+            yield dict(id=gid, speaker=line[gid].person or s, stage=line[gid].stage, scene=sc, en=e, std=out.get(n, ''), hb=overlay[gid], ctx=ctx)
 
 
 def prepare():
