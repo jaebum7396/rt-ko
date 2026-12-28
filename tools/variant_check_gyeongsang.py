@@ -1,0 +1,284 @@
+"""경상하이고딕판 검사 (RTKO-48): 의문사 없는 '-노', 금지어, 태그 · 서술 보존, 높낮이, 길이.
+
+usage: variant_check_gyeongsang.py FILE.tsv...   check `GUID<TAB>text` files against the standard edition
+       variant_check_gyeongsang.py               check work/variants/gyeongsang/overlay.tsv
+       variant_check_gyeongsang.py --show-no [FILE.tsv...]   also print every sentence with '-노', for a person to read
+       variant_check_gyeongsang.py --self-test
+
+E = must be fixed before release (exit status 1), W = a person looks at it.
+"""
+from __future__ import annotations
+import collections, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from variant_common import GROUPS, W, lines, tags  # noqa: E402
+
+OVERLAY = os.path.join(W, 'variants', 'gyeongsang', 'overlay.tsv')
+
+# --- '-노' ---------------------------------------------------------------------------------------------------------
+# 표준 번역 전체에서 '노'로 끝나는 말은 이 명사들뿐이다. 그 밖의 '…노'는 의문형 어미로 본다.
+NO_NOUNS = ('분노', '격노', '진노', '농노', '인페르노', '모노', '마그노', '로노', '카르노', '골디노', '라에타노', '제노',
+            '카지노', '피아노', '나노', '도미노')
+NU_NOUNS = ('비누', '누누', '카누')
+# 의문사로 시작하는 어절. '머리 · 머물다 · 누나 · 언제나 · 누군가 · 와락' 같은 말은 뺀다.
+WH = re.compile(
+    r'^(?:(?:머|뭐)(?![리물금나뭇무슴저잖]|지\s*않|지않)|뭘|뭔|멀(?=$|로|라꼬)|머를|무슨|무신|무엇|무어|무얼|문\s?일'
+    r'|와(?=$|이리|이래|이라|이카|그리|그래|그라|그카|저래|저라|저카|안$|안\s|하필|요$|예$|노$)'
+    r'|왜|우째|우짜|우짤|우예|우얄|어째|어쩌|어쩐|어찌|어떻|어떤|어떠|어데|어디|어딨|어뎄|어느'
+    r'|언제(?!나|든|고$)|누(?=$|가|구|굴|군|를|한테|더러|보고|하고|랑|고$|꼬$)(?!구나|구든|군가|가\s*됐든)'
+    r'|몇|얼마|얼매|얼만|만다꼬|말라꼬|뭐할라꼬|머할라꼬)')
+ANY = re.compile(r'^(?:누|어데|어디|언제|머|뭐|무엇|무어|어느).*(?:나|도)$')
+CONCEDE = re.compile(r'(?:든|든지|든가|든동|더라도|[어아여해라]도)$')
+SENT = re.compile(r'(?<=[.!?…])["\'”’)]*\s+|\\n|\n|["“”]')
+
+# --- 금지어 --------------------------------------------------------------------------------------------------------
+BANNED = [
+    ('일베말', r'이기야|이기이기|(?<![가-힣])노무(?!자|관리)|(?<![가-힣])운지|응디|일게이|게이야|앙망|홍어|슨상|통구이|부엉이\s*바위|재기해'),
+    ('영화대사', r'시다바리|하와이|마이\s*(?:무따|묵었다|뭇다)|아부지\s*(?:머|뭐)\s*하시노|느그\s*서장|살아\s*있네'),
+    ('영상유행어', r'마따\s*마따|맞다\s*맞다|라이라이|차차차|춘식|달콤한\s*로우\s*고딕|철의\s*축복이다|할\s*건\s*해야'),
+    ('해병문학', r'아쎄이|기열|찐빠|짜세|따흐|긴빠이|역돌격|해병수육|오도해병'),
+    ('비하', r'문디|빙시|병신|벙어리|귀머거리|절름발이|곰보|언청이'),
+]
+OTHER_DIALECT = [
+    ('전라', r'당께|랑께|긍께|거시기|허벌나|겁나게|아따|오메|(?<![가-힣])시방|부렀|부러야|잉[.!?~]'),
+    ('충청', r'[했었았겠됐]어유|이유[.!]|[가-힣]구먼유|뭐여|그려[.!?]|[가-힣]겨\?'),
+    ('경북', r'니껴|이껴|(?<![가-힣])마카(?![가-힣])|(?<![가-힣])우예|에나로|(?<![가-힣])에나(?![가-힣])'),
+    ('강원 · 제주 · 북녘', r'드래요|하영|혼저|수다[.!]|갔수|았수|었수|간나|내래|합네다|습네다'),
+]
+
+# --- 높낮이 --------------------------------------------------------------------------------------------------------
+HAO_VERBS = ('보소', '하소', '가소', '오소', '두소', '마소', '주소', '드소', '으소')
+
+
+def batchim(ch):
+    """Index of the final consonant (0 none, 4 ㄴ, 17 ㅂ, 20 ㅆ ...)."""
+    return (ord(ch) - 0xAC00) % 28 if '가' <= ch <= '힣' else 0
+
+
+def level(w):
+    """'high' 하십시오체 · 해요체, 'mid' 하오체, 'both' 합시다, '' anything else. Standard and Gyeongsang endings."""
+    if len(w) < 2:
+        return ''
+    before, last = w[-3] if len(w) > 2 else '', w[-1]
+    if w.endswith(('니다', '니까', '니더', '니꺼')):
+        return 'high' if before and batchim(before) == 17 else ''    # 합니다 · 합니꺼, not 그러니까 · 니꺼
+    if w.endswith(('십시오', '심더', '심꺼', '이소', '죠')):
+        return 'high'
+    if w.endswith(('시다', '시더')) and before and batchim(before) == 17:
+        return 'both'
+    if len(w) > 2 and w.endswith(('거요', '끼요', '기요', '이요')) or w in ('거요', '끼요', '기요'):
+        return 'mid'
+    if last in '요예' and w != '아예' and w[-2] in '아어여해지네데세에까래게돼와워봐줘겨라':
+        return 'high'
+    if last == '오' and w[-2] in '하가보주되이마시리으니르크쓰' and not w.endswith(('라디오', '시나리오', '비디오', '피델리오')):
+        return 'mid'
+    if last == '소' and (batchim(w[-2]) in (6, 7, 9, 10, 11, 15, 18, 19, 20, 22, 25, 26, 27) or w.endswith(HAO_VERBS)):
+        return 'mid'
+    if w.endswith('구려') or (last == '교' and w[-2] in '능는인은던큰된'):
+        return 'mid'
+    return ''
+
+
+def levels(t):
+    return {level(w) for v in variants(speech(t)) for s in SENT.split(v) for w in words(s or '')} - {''}
+
+
+def variants(t):
+    """The line as each player gender reads it, other markup removed."""
+    for k in (0, 1):
+        s = re.sub(r'\{(?:mf|rt_mf|nc)\|([^|}]*)\|([^}]*)\}', lambda m: m.group(k + 1), t)
+        yield re.sub(r'\{/?[ngd](?:\|[^}]*)?\}|\{(?!name)[^}]*\}|<[^>]*>', '', s)
+
+
+def words(sentence):
+    return [w for w in (x.strip('.,!?…~—-:;\'"“”‘’()[]') for x in re.split(r'\s+', sentence)) if w]
+
+
+def asks(asked, w):
+    """Is a question word in force after reading w? '어데든 · 누구한테나 · 머가 오든 · 우째 해도' ask nothing."""
+    if ANY.search(w) or CONCEDE.search(w):
+        return False
+    return asked or bool(WH.match(w))
+
+
+def stray_no(t):
+    """Words ending in '-노' whose sentence has no question word before them."""
+    bad = []
+    for v in dict.fromkeys(variants(t)):
+        for s in SENT.split(v):
+            asked = False
+            for w in words(s or ''):
+                asked = asks(asked, w)
+                if w.endswith('노') and not asked and not w.endswith(NO_NOUNS):
+                    bad.append(w)
+                elif w.endswith('누') and not w.endswith(NU_NOUNS) and w != '누':
+                    bad.append(w)
+    return list(dict.fromkeys(bad))
+
+
+def endings(t):
+    """(word, has question word, is a question) for the last word of every sentence."""
+    for v in dict.fromkeys(variants(t)):
+        for m in re.finditer(r'[^.!?…\n"“”]+[.!?…]*', v.replace('\\n', '\n')):
+            ws = words(m.group())
+            if ws:
+                yield ws[-1], any(WH.match(w) for w in ws), '?' in m.group()
+
+
+def speech(t):
+    return re.sub(r'\{n\}.*?\{/n\}', ' ', t, flags=re.S)
+
+
+def narration(t):
+    """Narration segments, with quotes inside them blanked (a quote there is somebody speaking)."""
+    return [re.sub(r'"[^"]*"', '""', x) for x in re.findall(r'\{n\}(.*?)\{/n\}', t, flags=re.S)]
+
+
+def check(text, std, group='astartes', scope='solo'):
+    out = []
+    say = speech(text)
+    plain = ' '.join(dict.fromkeys(variants(text)))
+    std_plain = ' '.join(dict.fromkeys(variants(std)))
+    for w in stray_no(text):
+        out.append(('E', '노', w))
+    for name, rx in BANNED:
+        for m in re.finditer(rx, plain):
+            if m.group() not in std_plain:
+                out.append(('E', name, m.group()))
+    if tags(text) != tags(std):
+        out.append(('E', '태그', '%s != %s' % (tags(text), tags(std))))
+    elif narration(text) != narration(std):
+        out.append(('E', '서술', '서술이 일반판과 다르다'))
+    for name, rx in OTHER_DIALECT:
+        for m in re.finditer(rx, plain):
+            if m.group() not in std_plain:
+                out.append(('W', '다른 지역 말 (%s)' % name, m.group()))
+    now, was = levels(text), levels(std)
+    if now and not was:
+        out.append(('E' if group == 'astartes' else 'W', '높임', '일반판은 낮춤인데 높였다'))
+    if was and not now:
+        out.append(('W', '낮춤', '일반판은 높임인데 낮췄다'))
+    if was == {'mid'} and 'high' in now or was == {'high'} and now == {'mid'}:
+        out.append(('W', '높낮이', '하오체와 하십시오체가 바뀌었다'))
+    for w, asked, question in endings(say):
+        if question and asked and re.search(r'[하가있없었았했겠되오보자사]나$', w) and not re.search(r'(?:거|이|언제|누구)나$', w):
+            out.append(('W', '의문형', '의문사가 있는데 -나: ' + w))
+        if question and not asked and re.search(r'[가-힣]고$', w) and not re.search(r'(?:[다라자냐]|그리|하)고$', w):
+            out.append(('W', '의문형', '의문사가 없는데 -고: ' + w))
+    for rx, why in ((r'\s맨치로', '맨치로는 붙여 쓴다'), (r'[어아여해러겨져려켜] 도(?=[,.!?\s"])', "'-어 도'는 글로 못 알아본다"),
+                    (r'는 자네[.,!?]', "'…하는 자네'는 '너'로 읽힌다"), (r'(?:용맹|기억|존경|분노|증오|복수|기도)하고 (?!있|싶|나)', "'하고'가 동사로 읽힌다")):
+        if re.search(rx, say) and not re.search(rx, speech(std)):
+            out.append(('W', '표기', why))
+    flat, std_flat = ' '.join(variants(say)), ' '.join(variants(speech(std)))
+    if len(re.findall(r'네(?=[.!,…"]|$)', flat)) > len(re.findall(r'(?:군|구나|구먼|로다|네요|걸)(?=[.!,…"]|$)', std_flat)):
+        out.append(('W', '말끝', "하게체 '-네'가 남았다"))
+    if re.search(r'단디 (?:잘못|틀|미쳤|미치|속|화)', say):
+        out.append(('W', '말뜻', "'단디'는 제대로 · 조심해서의 뜻이다"))
+    a, b = len(re.sub(r'\{[^}]*\}|\s', '', say)), len(re.sub(r'\{[^}]*\}|\s', '', speech(std)))
+    if b >= 12 and a > 1.4 * b:
+        out.append(('W', '길이', '%.2f배' % (a / b)))
+    for rx, most in ((r'(?<![가-힣])마(?=[\s,!.])', 1), (r'아이가', 1), (r'데이(?=[\s,.!?"]|$)', 2), (r'기라(?=[\s,.!?"]|$)', 2),
+                     (r'단디', 1), (r'억수로', 1), (r'싹 다', 1), (r'퍼뜩', 1)):
+        n = len(re.findall(rx, say))
+        if n > most:
+            out.append(('W', '되풀이', '%s ×%d' % (re.sub(r'[^가-힣]', '', re.sub(r'\(.*?\)|\[.*?\]', '', rx)) or '마', n)))
+    return out
+
+
+ENDINGS = (('-는 기라', r'기라(?=[\s,.!?"]|$)'), ('-데이', r'데이(?=[\s,.!?"]|$)'), ('-래이', r'래이(?=[\s,.!?"]|$)'), ('-제', r'[가-힣]제(?=[,.!?"]|$)'),
+           ('아이가', r'아이가'), ('-ㄹ 끼다', r'끼다'), ('마', r'(?<![가-힣])마(?=[\s,!.?])'))
+
+
+TESTS = [  # (text, words the '-노' rule must catch)
+    ('"니 거서 머 하노?"', []), ('"와 이리 말이 많노!"', []), ('"우째 알았노, 필멸자."', []), ('"어데 있었노?"', []),
+    ('"누가 그라드노?"', []), ('"언제까지 기다리야 되노?"', []), ('"이 도끼가 얼매나 무겁노?"', []), ('"무신 말이 그래 많노?"', []),
+    ('"누더러 약하다 카노?"', []), ('"몇 놈이나 남았노?"', []), ('"몇이나 남았노?"', []), ('"얼매나 좋노!"', []), ('"머가 오든 와 겁을 내노?"', []),
+    ('"어데든 잘 가노."', ['가노']), ('"누구한테나 잘하노."', ['잘하노']), ('"머가 기다리든 잘 싸우노!"', ['싸우노']), ('"우째 해도 잘 되노."', ['되노']),
+    ('"{name}, 와 그라노?"', []), ('"이기 다 무슨 소리고?"', []), ('"뭘 보노?"', []),
+    ('"날씨 좋노."', ['좋노']), ('"에트바테르, 잘 싸우노!"', ['싸우노']), ('"맞노?"', ['맞노']), ('"머리가 좋노."', ['좋노']),
+    ('"머물 데가 있노."', ['있노']), ('"누나가 오노."', ['오노']), ('"언제나 이기노."', ['이기노']), ('"누군가 오노."', ['오노']),
+    ('"머 하나? 잘 싸우노."', ['싸우노']), ('"와락 달려드노."', ['달려드노']), ('"내 분노는 안 식는다."', []), ('"이기 내 분노!"', []),
+    ('"인페르노!"', []), ('"그 농노, 살려 줘라."', []), ('"내 명하노라."', []), ('"그분께 비노니, 지켜 주소서."', []),
+    ('"{mf|가노|간다}."', ['가노']), ('{n}울파르가 웃는다.{/n} "잘 싸우누."', ['싸우누']), ('"맹세하노\\n머 하노"', ['맹세하노']),
+    ('"어느 놈이 {g|Encyclopedia:Xenos}제노스{/g} 편을 드노?"', []), ('"{g|Encyclopedia:Xenos}제노스{/g}가 많노."', ['많노']),
+]
+RULES = [  # (text, standard, group, codes expected)
+    ('"가자."', '"가세."', 'astartes', set()),
+    ('"가입시더."', '"가세."', 'astartes', {'높임'}),
+    ('"가입시더, 로드 캡틴."', '"갑시다, 로드 캡틴."', 'sororitas', set()),
+    ('"맹세합니더."', '"맹세합니다."', 'sororitas', set()),
+    ('"맹세한데이."', '"맹세합니다."', 'sororitas', {'낮춤'}),
+    ('"보소, 각하."', '"보시오, 각하."', 'ecclesiarchy', set()),
+    ('"내도 그렇게 생각하요. 아능교?"', '"나도 그렇게 생각하오. 아시오?"', 'ecclesiarchy', set()),
+    ('"내가 맡겠심더."', '"내가 맡겠소."', 'ecclesiarchy', {'높낮이'}),
+    ('"피델리오가 받을 끼요."', '"피델리오가 받을 거요."', 'ecclesiarchy', set()),
+    ('"손님 두고 한 말은 아니었소."', '"손님을 두고 한 말은 아니오."', 'ecclesiarchy', set()),
+    ('"몬 찾았을 끼다."', '"못 찾았을 거요."', 'ecclesiarchy', {'낮춤'}),
+    ('"그라이까네 성소가 필요하다."', '"그러니까 성소가 필요하네."', 'astartes', set()),
+    ('"이기야!"', '"이것이다!"', 'astartes', {'일베말'}),
+    ('"무거운지 들어 봐라."', '"무거운지 들어 보게."', 'astartes', set()),
+    ('"아쎄이!"', '"필멸자!"', 'astartes', {'해병문학'}),
+    ('{n}웃는 기라.{/n} "가자."', '{n}웃는다.{/n} "가세."', 'astartes', {'서술'}),
+    ('"{g|A}제국{/g}이다."', '"{g|B}제국{/g}이네."', 'astartes', {'태그'}),
+    ('"머 하나?"', '"무엇을 하나?"', 'astartes', {'의문형'}),
+    ('"니 늑대고?"', '"자네 늑대인가?"', 'astartes', {'의문형'}),
+    ('"긍께 가자."', '"그러니 가세."', 'astartes', {'다른 지역 말 (전라)'}),
+    ('"겁쟁이 맨치로 숨었다."', '"겁쟁이처럼 숨었네."', 'astartes', {'표기'}),
+    ('"장례 치러 도, 에트바테르."', '"장례를 치러 주게, 에트바테르."', 'astartes', {'표기'}),
+    ('"충성하는 자네."', '"충성하는 자로군."', 'astartes', {'표기'}),
+    ('"그래 해 도 된다."', '"그렇게 해도 되네."', 'astartes', {'표기'}),
+    ('"그분은 신이 아이네."', '"그분은 신이 아니네."', 'astartes', {'말끝'}),
+    ('"그분은 신이 아이다."', '"그분은 신이 아니네."', 'astartes', set()),
+    ('"겁이 없네, 니."', '"겁이 없군, 자네."', 'astartes', set()),
+    ('"단디 잘못 짚었다."', '"단단히 잘못 짚었네."', 'astartes', {'말뜻'}),
+    ('"단디 봐라. 단디 들어라."', '"잘 보게. 잘 듣게."', 'astartes', {'되풀이'}),
+]
+
+
+def self_test():
+    bad = 0
+    for t, want in TESTS:
+        got = stray_no(t)
+        if got != want:
+            bad += 1
+            print('FAIL -노', t, 'want', want, 'got', got)
+    for t, std, group, want in RULES:
+        got = {c for _, c, _ in check(t, std, group)}
+        if got != want:
+            bad += 1
+            print('FAIL', t, 'want', want, 'got', got)
+    print('self-test: %d cases, %d failed' % (len(TESTS) + len(RULES), bad))
+    return bad
+
+
+def main():
+    if '--self-test' in sys.argv:
+        sys.exit(1 if self_test() else 0)
+    files = [a for a in sys.argv[1:] if not a.startswith('-')] or [OVERLAY]
+    std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
+    show = '--show-no' in sys.argv
+    n, asked, codes, ends = 0, 0, collections.Counter(), collections.Counter()
+    for path in files:
+        for ln in open(path, encoding='utf-8'):
+            gid, _, text = ln.rstrip('\n').partition('\t')
+            if gid not in std or not text:
+                continue
+            n += 1
+            r = std[gid]
+            asked += sum(w.endswith('노') and not w.endswith(NO_NOUNS) for v in list(variants(text))[:1] for s in SENT.split(v) for w in words(s or ''))
+            if show:
+                for s in SENT.split(next(variants(text))):
+                    if any(w.endswith('노') and not w.endswith(NO_NOUNS) for w in words(s or '')):
+                        print('노', gid, r.speaker, s.strip(), sep='\t')
+            ends.update(name for name, rx in ENDINGS if re.search(rx, speech(text)))
+            for level, code, detail in check(text, r.korean, r.group, r.scope):
+                codes[level + ' ' + code] += 1
+                print('\t'.join((level, code, gid, r.speaker, detail)))
+    print('lines %d | question words ending in -노 %d, without a question word %d | %s' % (
+        n, asked, codes['E 노'], dict(codes.most_common()) or 'clean'))
+    print('말끝이 나오는 줄: ' + ' · '.join('%s %d%%' % (k, 100 * v / max(n, 1)) for k, v in ends.most_common()))
+    sys.exit(1 if any(k.startswith('E') for k in codes) else 0)
+
+
+if __name__ == '__main__':
+    main()

@@ -4,59 +4,19 @@ usage: variant_haebyeong.py           write shares under work/variants/haebyeong
        variant_haebyeong.py --collect  validate share outputs and write overlay.tsv (GUID TAB escaped text)
 """
 from __future__ import annotations
-import collections, json, os, re, sys
+import collections, os, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-W = os.path.join(ROOT, 'work')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import variant_common  # noqa: E402
+from variant_common import ROOT, W, stage, tags  # noqa: E402,F401  (variant_review.py takes stage and tags from here)
+
 V = os.path.join(W, 'variants', 'haebyeong')
-SPEAKERS = {'UlfarCompanion', 'UlfarInPrison', 'UlfarNPC_Naked', 'Torbald_WarCouncil', 'Uralon_Companion', 'Blood_Raven',
-            'DarkApostleVision', 'DarkApostleMob', 'RegindSpacewolfMarine_Ranged', 'RegindSpacewolfMarine_Melee',
-            'HalbrandtSpacewolfMarine_WarCouncilKTC', 'HalbrandtSpacewolfMarine', 'ChaosSpacemarine_Preacher_Ranged',
-            'HellBrute_UlfarQuest'}
 SHARE = 110
 
 
-FIRST_SCENES = ('Ch3/Chasm/UlfarPrison', 'Ch3/CommorraghStreets/UlfarWhatTheHell')
-SCORN = re.compile(r"\b(mortal|pup|whelp|cub|little one|reek|corrupt|heretic|traitor|unwise|warned you|threat|insult|do not utter|comeuppance|arrogant)\b", re.I)
-HOSTILE_SCENES = ('ConfrontCorruption',)  # Ulfar turns on a corrupted Rogue Trader
-
-
-def stage(speaker, path, english):
-    """Relationship of the Astartes speaker to the Rogue Trader for this line (drives 반말 vs 다나까)."""
-    if speaker.startswith('Ulfar'):
-        if speaker == 'UlfarInPrison' or any(x in path for x in FIRST_SCENES):
-            return 'first'
-        return 'scorn' if SCORN.search(english) or any(x in path for x in HOSTILE_SCENES) else 'superior'
-    if speaker.startswith(('Torbald', 'Regind', 'Halbrandt')):
-        return 'ally'
-    if speaker == 'Blood_Raven':
-        return 'aloof'
-    if speaker == 'Uralon_Companion':
-        return 'reverent'
-    return 'hostile'
-
-
 def lines():
-    m = json.load(open(os.path.join(W, 'manifest.json'), encoding='utf-8'))
-    for c in m['chunks']:
-        g, cid = c['group'], c['id']
-        src = {}
-        for ln in open(os.path.join(W, 'chunks', g, cid + '.src.tsv'), encoding='utf-8'):
-            if not ln.startswith('#'):
-                p = ln.rstrip('\n').split('\t', 2)
-                src[p[0]] = (p[1], p[2])
-        kl = [ln.rstrip('\n').split('\t') for ln in open(os.path.join(W, 'chunks', g, cid + '.keys.tsv'), encoding='utf-8')]
-        keys = {r[0]: r[1] for r in kl}
-        paths = {r[0]: r[2] for r in kl if len(r) > 2}
-        for ln in open(os.path.join(W, 'out', g, cid + '.tsv'), encoding='utf-8'):
-            p = ln.rstrip('\n').split('\t', 1)
-            if len(p) == 2 and src.get(p[0], ('',))[0] in SPEAKERS:
-                yield keys[p[0]], src[p[0]][0], src[p[0]][1], p[1], stage(src[p[0]][0], paths.get(p[0], ''), src[p[0]][1])
-
-
-def tags(t):
-    t = re.sub(r'\{(mf|rt_mf|nc)\|[^}]*\}', r'{\1}', t)
-    return sorted(re.findall(r'\{[^}]*\}|<[^>]*>', t)), t.count('\\n')
+    for r in variant_common.lines(('astartes',)):
+        yield r.id, r.speaker, r.english, r.korean, r.stage
 
 
 def main():
