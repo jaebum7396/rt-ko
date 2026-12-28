@@ -63,7 +63,7 @@
 63	<u>(2 × {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
 64	{g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}가 데몬, 제노스, 사이커, 내비게이터에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|861d54d2692d40659389d706a277e492}% 증가하며, 이들이 이 능력에 맞서 수행하는 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 −{uip|DC|861d54d2692d40659389d706a277e492} {g|Encyclopedia:Penalty}불이익{/g}이 적용됩니다.
 65	흉물을 살려 두지 말라
-66	기적술사가 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태여도 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 유지됩니다. 매 {g|Encyclopedia:Round}라운드{/g} 종료 시 자동으로 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을 사용합니다.
+66	기적술사가 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태인 동안 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}이 유지되고, 매 {g|Encyclopedia:Round}라운드{/g} 종료 시 자동으로 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을 사용합니다.
 67	신성한 개입
 68	{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 반경을 정할 때 {g|Encyclopedia:VeilThickness}베일 손상{/g}을 실제보다 <b>3</b> 높게 계산합니다.
 69	그분의 빛이 비치게 하소서
@@ -135,9 +135,9 @@
 135	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군의 각 {g|Encyclopedia:Characteristic}능력치{/g}가 +<u>(<b>1</b>~{uip|Max|6f73b37ad56a477c921158a941d0ead3})</u> 증가합니다. 중첩되지 않습니다.
 136	신황제의 은총
 137	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
-138	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 {g|Encyclopedia:MovementPoints}이동력{/g} +{uip|MP|828bc46b0e7d4637a5f52d098bf7c44e}을 얻으며, 위협받는 구역에서 이동해도 추가 이동력을 소모하지 않습니다. 중첩되지 않습니다.
+138	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 {g|Encyclopedia:MovementPoints}이동력{/g} +{uip|MP|828bc46b0e7d4637a5f52d098bf7c44e}을 얻으며, 위협 범위 안에서 이동해도 추가 이동력을 소모하지 않습니다. 중첩되지 않습니다.
 139	그분의 뜻에 실려
-140	이 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g}하면 다음 {g|Encyclopedia:Ability}능력{/g} 중 하나가 발동합니다.\n-<indent=5%>{g|f:bb1194ced73d4fbba7ce4e71cd9f113a}감당할 수 없는 계시{/g}: 적에게 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.</indent>\n-<indent=5%>{g|f:ffe38138016f40ddacba3210f5090946}그분 앞에 전율하라!{/g}: 적에게 {g|Encyclopedia:StaggeredEffect}비틀거림{/g}을 부여합니다.</indent>\n-<indent=5%>{g|f:6f73b37ad56a477c921158a941d0ead3}신황제의 은총{/g}: 아군에게 {g|Encyclopedia:Characteristic}능력치{/g} {g|Encyclopedia:Bonus}보너스{/g}를 부여합니다.</indent>\n-<indent=5%>{g|f:828bc46b0e7d4637a5f52d098bf7c44e}그분의 뜻에 실려{/g}: 아군에게 추가 {g|Encyclopedia:MovementPoints}이동력{/g}을 부여하고, 위협받는 구역에서 이동해도 추가 이동력을 소모하지 않게 합니다.</indent>
+140	이 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g}하면 다음 {g|Encyclopedia:Ability}능력{/g} 중 하나가 발동합니다.\n-<indent=5%>{g|f:bb1194ced73d4fbba7ce4e71cd9f113a}감당할 수 없는 계시{/g}: 적에게 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.</indent>\n-<indent=5%>{g|f:ffe38138016f40ddacba3210f5090946}그분 앞에 전율하라!{/g}: 적에게 {g|Encyclopedia:StaggeredEffect}비틀거림{/g}을 부여합니다.</indent>\n-<indent=5%>{g|f:6f73b37ad56a477c921158a941d0ead3}신황제의 은총{/g}: 아군에게 {g|Encyclopedia:Characteristic}능력치{/g} {g|Encyclopedia:Bonus}보너스{/g}를 부여합니다.</indent>\n-<indent=5%>{g|f:828bc46b0e7d4637a5f52d098bf7c44e}그분의 뜻에 실려{/g}: 아군에게 추가 {g|Encyclopedia:MovementPoints}이동력{/g}을 부여하고, 위협 범위 안에서 이동해도 추가 이동력을 소모하지 않게 합니다.</indent>
 141	왜곡의 후광
 142	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
 143	<u>(15 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
@@ -164,7 +164,7 @@
 164	{g|f:36ba72c4e65641d8b41b81ae6c3104ec}거부된 죽음{/g}을 사용하면 에오건은 전투 종료 시까지 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태인 아군 한 명당 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 +<b>10</b> 증가합니다.
 165	{g|f:eee557ad43424730967029f9b661ef1e}오만의 목소리{/g}를 사용한 후, 자이가 받는 {g|f:1203ee29bd66493c9d1eee6f4ee1c989}광란의 목소리{/g}의 지속 시간이 전투 종료 시까지에서 <b>2</b>{g|Encyclopedia:Round}라운드{/g}로 바뀝니다.
 166	{g|f:1203ee29bd66493c9d1eee6f4ee1c989}광란의 목소리{/g}가 추가로 자이의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}을 −<b>50</b>% 감소시킵니다.
-167	이 효과의 중첩마다 대상의 {g|Encyclopedia:WarhammerToughness}강인함{/g}이 −<b>10</b>, {g|Encyclopedia:MovementPoints}이동력{/g}이 −<b>1</b> 감소합니다. 최대 <b>3</b>회 중첩됩니다.\n<b>2</b>중첩 이하일 때는 아무 구급상자로나 제거할 수 있습니다.\n<b>3</b>중첩일 때는 {g|f:5cb792047d8945f8beba608d6f8a828e}외과의 구급상자{/g}, {g|f:a676f7b14cf445159680c73184e2aaea}피부 패치{/g}, {g|f:a1ef13863d0245c6956f84c46f105dcb}해몬쿨루스의 주사기{/g}, {g|f:4158054f16214c129f2bca3167f892f6}구호 수도사 구급상자{/g} 같은 특수 의료 장비로만 제거할 수 있습니다.
+167	이 효과의 중첩마다 대상의 {g|Encyclopedia:WarhammerToughness}강인함{/g}이 −<b>10</b>, {g|Encyclopedia:MovementPoints}이동력{/g}이 −<b>1</b> 감소합니다. 최대 <b>3</b>회 중첩됩니다.\n<b>2</b>중첩 이하일 때는 아무 구급상자로나 제거할 수 있습니다.\n<b>3</b>중첩일 때는 특수 의료 장비({g|f:5cb792047d8945f8beba608d6f8a828e}외과의 구급상자{/g}, {g|f:a676f7b14cf445159680c73184e2aaea}피부 패치{/g}, {g|f:a1ef13863d0245c6956f84c46f105dcb}해몬쿨루스의 주사기{/g}, {g|f:4158054f16214c129f2bca3167f892f6}구호 수도사 구급상자{/g})로만 제거할 수 있습니다.
 168	잔류 신경 가스
 169	이 대상이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −<b>10</b>% 감소합니다.
 170	이 대상이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>10</b>% 증가합니다.
@@ -194,7 +194,7 @@
 194	광신도가 인접한 칸을 지정해 그 칸에 대상이 있으면 무기 {g|Encyclopedia:DamageGlossary}피해{/g}의 <b>50</b>%를 주고, 해당 방향으로 뻗는 폭 <b>1칸</b>, 길이 {unit_stat|WarhammerStrength|bonus}칸의 직선 안에 있는 모든 대상에게 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g} 피해를 줍니다.\n이 공격은 {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다.
 195	충격파
 196	<u>({g|Encyclopedia:SkillAthletics}운동{/g} / 3)</u>
-197	광신도는 사슬에 매단 둔기로 이단자와 제노스에게 신황제의 심판을 내리는 열렬한 투사입니다. 이 무기로 근접 공격을 가할 때마다 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 터져 나와 적과 아군을 가리지 않고 대상에 인접한 모두를 타격하며, {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태인 대상에게는 두 배의 피해를 줍니다.\n광신도는 적을 한데 모아 넘어뜨린 뒤 한꺼번에 짓뭉갭니다. {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}으로 무기를 던져 명중한 대상마다 이동력을 회복하고, {g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}으로 피해를 준 모든 적이 자신을 노리게 하며, 그 적의 수에 따라 받는 피해가 감소합니다.\n주요 특화: 둔기, 범위 피해, 적 모으기와 넘어뜨리기, 도발과 받는 피해 감소, 이동력 회복, {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g}.
+197	광신도는 사슬에 매단 둔기로 이단자와 제노스에게 신황제의 심판을 내리는 열렬한 투사입니다. 이 무기로 근접 공격을 가할 때마다 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 터져 나와 적과 아군을 가리지 않고 대상에 인접한 모두를 타격하며, {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태인 대상에게는 두 배의 피해를 줍니다.\n광신도는 적을 한데 모아 넘어뜨린 뒤 한꺼번에 짓뭉갭니다. {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}으로 무기를 던져 명중한 대상마다 이동력을 회복하고, {g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}을 사용해 자신이 피해를 준 모든 적이 자신을 노리게 하며, 그 적의 수에 따라 받는 피해가 감소합니다.\n주요 특화: 둔기, 범위 피해, 적 모으기와 넘어뜨리기, 도발과 받는 피해 감소, 이동력 회복, {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g}.
 198	광신도
 199	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 광신도는 자신이 {g|Encyclopedia:DamageGlossary}피해를 준{/g} 모든 적의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 됩니다. 이 적 하나당 광신도가 받는 피해가 −{uip|ReducedDamage|21e2339722d642f2b1d8a6ffa23f78ee}% 감소합니다.
 200	열정
@@ -267,7 +267,7 @@
 267	<u>(지식(제노스) / 5)</u>
 268	{g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상 하나당 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>1</b> 대신 +<b>3</b> 회복합니다.
 269	이단자를 사냥하라
-270	<b>사슬 풀린 징벌</b>이 활성화된 동안 광신도는 한 칸 이동할 때마다 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 5%만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다. 자신의 {g|Encyclopedia:Turn}턴{/g}이 끝나면 광신도의 최대 {g|Encyclopedia:MovementPoints}이동력{/g}이 {unit_stat|WarhammerWillpower|bonus}으로 감소합니다.
+270	<b>사슬 풀린 징벌</b>이 활성화된 동안 광신도는 한 칸 이동할 때마다 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 5%만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다. 자신의 {g|Encyclopedia:Turn}턴{/g}이 끝나면 광신도의 최대 {g|Encyclopedia:MovementPoints}이동력{/g}이 {unit_stat|WarhammerWillpower|bonus}(으)로 감소합니다.
 271	이 {g|Encyclopedia:Ability}능력{/g}을 사용하면 광신도는 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 <b>사슬 풀린 징벌</b> +{unit_stat|WarhammerWillpower|bonus}중첩을 얻고, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}가 제거됩니다.\n광신도가 즉시 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}으로 인접한 모든 대상에게 무기 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 발동시킵니다. 이 공격은 중첩을 소모하지 않습니다.\n자신의 턴 종료 시까지 광신도는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다. 적과 인접한 칸에 진입할 때마다 중첩을 −<b>1</b> 소모하고 다시 범위 공격을 합니다.\n양손 무기는 범위 공격마다 추가 피해를 +{unit_stat|WarhammerWeaponSkill|bonus} 주며, 무기 세트에 무기가 두 개 있으면 각 범위 공격을 두 번 수행합니다. 광신도는 모든 중첩을 소모할 때까지 무기 세트를 바꿀 수 없습니다.\n광신도의 단일 대상 무기 공격은 반드시 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하며, 남은 중첩을 전부 소모하고 소모한 중첩마다 주는 피해가 +<b>50</b>% 증가합니다.
 272	사슬 풀린 징벌
 273	{g|f:4bf7221574a34794ba30f3e816b5ec1e}사슬 풀린 징벌{/g} 도중 {g|Encyclopedia:MovementPoints}이동력{/g}을 1 소모할 때마다, 광신도는 전투 종료 시까지 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:BlockChance}방패 막기{/g} +<b>2</b>%를 얻습니다.

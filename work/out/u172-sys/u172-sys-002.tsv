@@ -20,9 +20,9 @@
 20	절망의 반지
 21	<u>({g|Encyclopedia:SkillLoreImperium}지식(제국){/g} / 2)</u>
 22	착용자가 장비한 방어구는 방어도와 {g|Encyclopedia:Deflection}피해 감소{/g}를 제공하지 않습니다. 착용자의 방어도가 +{uip|Armour|51121d6d4ceb464db5f4a69cc9d92679}% 증가합니다.
-23	<u>15 + (5 × {g|Encyclopedia:SoulMarkFaith}교조적{/g} 단계)</u>
+23	<u>15 + (5 × {g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급)</u>
 24	착용자는 중화기로 주는 피해가 +{uip|Damage|dd3999d764154173bb18fe11636bee1a}% 증가하고, 중화기 {g|Encyclopedia:Reload}재장전{/g}에 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b> 감소합니다.
-25	착용자가 적에게 피해를 주지 않은 동안에는 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>10</b> 얻고, {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 무시하며, 위협 지역을 통과할 때 추가 이동력을 소모하지 않습니다.
+25	착용자가 적에게 피해를 주지 않은 동안에는 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>10</b> 얻고, {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 무시하며, 위협 범위를 통과할 때 추가 이동력을 소모하지 않습니다.
 26	착용자가 사이커라면 전투 중 {g|f:37a95446c4e74c77bf46439923527646}지배{/g}를 사용할 수 있습니다.\n착용자가 이미 {g|f:37a95446c4e74c77bf46439923527646}지배{/g}를 보유했다면, 대상은 최초 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g} 없이 효과를 받습니다.
 27	<u>({g|Encyclopedia:MaxWounds}최대 체력{/g}의 10% (최소 1))</u>
 28	공격이 아닌 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용해도 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 적용되지 않지만, 사용할 때마다 착용자는 {uip|DMG|cb18304edf9948d3ab617720ad0294e4}의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다.
@@ -118,15 +118,15 @@
 118	위상 장갑이 함선을 보호하여 각 면에서 받는 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 <b>6</b> 상쇄합니다. 함선의 {g|Encyclopedia:EvasionSpace}회피{/g}가 +<b>20</b>% 증가합니다.
 119	이 함선의 무기 하나가 비활성화되고 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}이 감소합니다.
 120	과부하 서보
-121	{g|Encyclopedia:TorpedoLaunchersSpace}어뢰 발사관{/g}으로 서보 아나테마 공격정을 발진시킬 수 있습니다.\n명중할 때마다 <b>1</b>라운드 동안 대상의 무기 하나를 비활성화하고 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}을 감소시킵니다.\n! <i>{g|Encyclopedia:ProwSpace}함수{/g}에 장착한 어뢰 발사관으로만 사용할 수 있습니다.</i>\n! <i>서보 아나테마 공격정은 동시에 최대 <b>2</b>개 편대까지 운용할 수 있습니다.</i>
+121	{g|Encyclopedia:TorpedoLaunchersSpace}어뢰 발사관{/g}으로 서보 아나테마 공격용 함재기를 출격시킬 수 있습니다.\n명중할 때마다 <b>1</b>라운드 동안 대상의 무기 하나를 비활성화하고 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}을 감소시킵니다.\n! <i>{g|Encyclopedia:ProwSpace}함수{/g}에 장착한 어뢰 발사관으로만 사용할 수 있습니다.</i>\n! <i>서보 아나테마 공격용 함재기는 동시에 최대 <b>2</b>개 편대까지 운용할 수 있습니다.</i>
 122	서보 아나테마 편대
-123	{g|Encyclopedia:TorpedoLaunchersSpace}어뢰 발사관{/g}으로 서보 아나테마 공격정 편대를 발진시킵니다.
-124	서보 아나테마 편대 발진
+123	{g|Encyclopedia:TorpedoLaunchersSpace}어뢰 발사관{/g}으로 서보 아나테마 공격용 함재기 편대를 출격시킵니다.
+124	서보 아나테마 편대 출격
 125	이 무기는 대상의 {g|Encyclopedia:HullIntegritySpace}선체 내구도{/g}를 감소시키지 않습니다. 대신 명중할 때마다 <b>1</b>라운드 동안 대상의 무기 하나를 비활성화하고 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}을 감소시킵니다.
 126	서보 커터
 127	서보 커터가 사격하여 <b>1</b>라운드 동안 대상의 무기 하나를 비활성화하고 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}을 감소시킵니다.
 128	서보 모터 아나테마 편대
-129	심우주 오거 배열
+129	심우주 오거 탐지 장치
 130	공허선 무기에 조준 정보를 제공하여 명중률 <b>85</b>%와 치명타 확률 <b>10</b>%를 부여합니다.\n{g|Encyclopedia:LanceWeaponSpace}랜스 무기{/g}나 {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}으로 공격하면 <b>65</b>% 확률로 추가 사격을 얻습니다.
 131	이 함선은 턴 시작 시 {g|f:ed4b6b9fdd574738aea94e37d35f5061}"끝없는 성가대" 랜스 포대{/g}로 인한 직접 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 받고, 이 효과는 제거됩니다.\n이 효과가 발동하기 전에 이 함선에 공격이 명중할 때마다 효과의 피해가 기본 피해의 +<b>50</b>%만큼 증가합니다.
 132	잔향
@@ -150,11 +150,11 @@
 150	이 함선은 이동하거나 공격하지 않습니다. 해적이 아닌 함선이 반경 6칸 안에 들어올 때까지 은폐 상태를 유지합니다. 탐지되면 주위에 1칸 범위의 구역이 나타납니다. 해적이 아닌 함선이 이 구역에 들어오면 폭발이 일어나, 자신을 포함하여 구역 내 모든 함선에 {uip|dmg|2d9977b4be3e472f93be48c169032714}의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 줍니다.
 151	불안정한 발전기
 152	"로드 캡틴, 버려진 함선들은 멀리하십시오. 반응로가 언제 터질지 모릅니다."
-153	체력이 일부 감소한 상태로 시작합니다\n공격 시 때때로 자신에게 피해를 줍니다\n턴 종료 시 다음 효과가 발생할 수 있습니다:\n- 20% 확률로 3라운드 동안 {g|f:3ee2bda728944d7bb3a20362058e4b13}함내 화재{/g} 발생\n- 10% 확률로 1라운드 동안 {g|f:a85cbb5d41094f52ab2181db142e2d61}발전기 손상{/g} 발생\n- 10% 확률로 2라운드 동안 {g|f:0ae9dc6665584dc18dc13f0ccabe9726}워프 엔진 손상{/g} 발생\n- 60% 확률로 5~-15의 피해를 받음
+153	체력이 일부 감소한 상태로 시작합니다\n공격 시 때때로 자신에게 피해를 줍니다\n턴 종료 시 다음 효과가 발생할 수 있습니다:\n- 20% 확률로 3라운드 동안 {g|f:3ee2bda728944d7bb3a20362058e4b13}함내 화재{/g} 발생\n- 10% 확률로 1라운드 동안 {g|f:a85cbb5d41094f52ab2181db142e2d61}발전기 손상{/g} 발생\n- 10% 확률로 2라운드 동안 {g|f:0ae9dc6665584dc18dc13f0ccabe9726}워프 엔진 손상{/g} 발생\n- 60% 확률로 5~15의 피해를 받음
 154	낡은 체계
 155	이 함선은 {g|Encyclopedia:HullIntegritySpace}선체 내구도{/g}가 감소한 상태로 전투를 시작합니다.\n이 함선은 공격할 때마다 일정 확률로 자신에게 피해를 줍니다.\n턴 종료 시 다음 효과가 발생할 수 있습니다:\n-<indent=5%>20% 확률로 3라운드 동안 {g|f:3ee2bda728944d7bb3a20362058e4b13}함내 화재{/g} 발생;</indent>\n-<indent=5%>20% 확률로 <u>(20~40)</u>의 피해를 받음;</indent>\n-<indent=5%>60% 확률로 <u>(10~20)</u>의 피해를 받음.</indent>
 156	{g|Encyclopedia:VoidshipShieldsGlossary}보이드 실드{/g}를 재가동하고 있으며, 이 효과가 제거되면 완전히 복구됩니다.
-157	실드 발생기 고장
+157	보호막 생성기 고장
 158	<b>40</b>% {g|Encyclopedia:ArmourPenetration}방어 관통{/g}으로 <u>(9~27)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 주고 {g|Encyclopedia:SlowedEffect}감속{/g}과 {g|f:0f35d0d55ae34ce094eb36f5d74db16e}절망의 수렁{/g} 효과를 부여합니다. 교도와 데몬에게는 영향을 주지 않습니다.
 159	엠피리언 균열
 160	유탄 발사기는 다른 무기와 달리 캐릭터의 소지품에 있는 수류탄을 탄약으로 사용하므로, 항상 여분을 확보해 두십시오.\n{g|Encyclopedia:Reload}재장전{/g} 행동을 사용하면 사용 가능한 수류탄 목록 창이 열리며, 전투 중에도 수류탄을 빠른 사용 슬롯에 장착할 수 있습니다. 유탄 발사기를 발사하거나 무기를 교체하면 이 창이 닫히고, 재장전에 소모한 {g|Encyclopedia:ActionPoints}행동력{/g}은 돌려받지 못합니다.
@@ -162,8 +162,8 @@
 162	유탄 발사기는 특수한 무기입니다. 자체 탄창 없이 사용자의 빠른 사용 슬롯에 장착한 수류탄을 발사합니다. 수류탄은 여전히 손으로 던질 수 있지만, 유탄 발사기를 쓰면 더 멀리 날릴 수 있으며 효과가 강화되기도 합니다.\n{g|Encyclopedia:DamageGlossary}피해{/g}와 {g|Encyclopedia:ArmourPenetration}방어 관통{/g}은 유탄 발사기 자체가 아니라 발사하는 수류탄에 따라 결정됩니다.\n수류탄에 영향을 주는 모든 {g|Encyclopedia:Talent}재능{/g}과 효과는 유탄 발사기로 발사할 때도 적용되지만, {g|Encyclopedia:ActionPoints}행동력{/g} 비용을 바꾸는 효과는 적용되지 않습니다.\n수류탄은 빠른 사용 슬롯 중 수류탄이 있는 첫 번째 슬롯부터 슬롯 순서대로 발사됩니다.
 163	유탄 발사기
 164	광기 능력
-165	일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g} 기준치 아래로 떨어지면 캐릭터들이 특별한 광기 {g|Encyclopedia:Ability}능력{/g}을 사용할 수 있습니다.\n사람마다 마음이 다르듯 광기 능력도 저마다 다릅니다. 각 캐릭터는 저마다 다른 갈등과 {g|Encyclopedia:Traumas}중상{/g}을 겪어 왔기에, 오직 자신만 사용할 수 있는 고유 능력을 얻습니다. 용병은 이 능력을 얻지 못합니다.\n각 캐릭터는 전투당 1회만 광기 능력을 사용할 수 있습니다. 광기 능력을 사용한 뒤에도 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}이나 필사의 결단을 사용할 수 있으며, 광기 능력 사용 자체는 원동력에 영향을 주지 않습니다.\n광기 능력은 전세를 유리하게 {g|Encyclopedia:Turn}뒤집을{/g} 만큼 강력하지만 반드시 대가가 따릅니다. 사용할지, 언제 사용할지 신중히 결정하십시오.
-166	기적술사는 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 힘을 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}과 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}라는 두 가지 방식으로 발산할 수 있습니다.\n둘 다 {g|Encyclopedia:ActionPoints}행동력{/g} 비용은 <b>0</b>이며, 기적술사 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 소모합니다. 어느 쪽을 사용하든 양쪽 모두 재사용 대기시간이 적용됩니다. 효과는 현재 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향인 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}, {g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}, {g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}, {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}에 따라 달라집니다. 각 후광 분출은 해당 성향에 연결된 두 효과 중 하나를 무작위로 일으키며, 기적술사의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 높을수록 위력이 증가합니다.\n<b>축복</b>은 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 아군에게만 영향을 줍니다. 무기 공격에 {g|Encyclopedia:FireDamage}화염 피해{/g}를 추가하거나 화염으로부터 보호하고, 피해 감소나 반격을 부여하며, 실패한 {g|Encyclopedia:Test}판정{/g}을 한 번 더 시도하거나 {g|Encyclopedia:Lethality}치명적인{/g} 피해를 견디게 하고, 능력치나 {g|Encyclopedia:MovementPoints}이동력{/g}을 증가시킵니다.\n<b>저주</b>는 후광에 닿은 적에게만 영향을 줍니다. 화염, 직접, 정신 또는 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 주거나, {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:BlindedEffect}실명{/g}, 당혹, 비틀거림 상태가 되거나 기적술사에게서 도망치게 합니다.
+165	일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g} 기준치 아래로 떨어지면 캐릭터들이 특별한 광기 {g|Encyclopedia:Ability}능력{/g}을 사용할 수 있습니다.\n사람마다 마음이 다르듯 광기 능력도 저마다 다릅니다. 각 캐릭터는 저마다 다른 갈등과 {g|Encyclopedia:Traumas}마음의 상처{/g}를 안고 있기에, 오직 자신만 사용할 수 있는 고유 능력을 얻습니다. 용병은 이 능력을 얻지 못합니다.\n각 캐릭터는 전투당 1회만 광기 능력을 사용할 수 있습니다. 광기 능력을 사용한 뒤에도 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}이나 필사의 결단을 사용할 수 있으며, 광기 능력 사용 자체는 원동력에 영향을 주지 않습니다.\n광기 능력은 전세를 유리하게 {g|Encyclopedia:Turn}뒤집을{/g} 만큼 강력하지만 반드시 대가가 따릅니다. 사용할지, 언제 사용할지 신중히 결정하십시오.
+166	기적술사는 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 힘을 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}과 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}라는 두 가지 방식으로 발산할 수 있습니다.\n둘 다 {g|Encyclopedia:ActionPoints}행동력{/g} 비용은 <b>0</b>이며, 기적술사 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 소모합니다. 어느 쪽을 사용하든 양쪽 모두 재사용 대기시간이 적용됩니다. 효과는 현재 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향인 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}, {g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}, {g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}, {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}에 따라 달라집니다. 각 후광 분출은 해당 성향에 연결된 두 효과 중 하나를 무작위로 일으키며, 기적술사의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 높을수록 위력이 증가합니다.\n<b>축복</b>은 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 아군에게만 영향을 줍니다. 무기 공격에 {g|Encyclopedia:FireDamage}화염 피해{/g}를 추가하거나, 화염으로부터 보호하거나, 피해 감소나 반격을 부여하거나, 실패한 {g|Encyclopedia:Test}판정{/g}을 한 번 더 시도하게 하거나, {g|Encyclopedia:Lethality}치명적인{/g} 피해를 견디게 하거나, 능력치나 {g|Encyclopedia:MovementPoints}이동력{/g}을 증가시킵니다.\n<b>저주</b>는 후광에 닿은 적에게만 영향을 줍니다. 화염, 직접, 정신 또는 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 주거나, {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:BlindedEffect}실명{/g}, 당혹, 비틀거림 상태가 되거나 기적술사에게서 도망치게 합니다.
 167	기적술사의 능력
 168	{g|f:08082ac19aad440e846d629c2e05bc92}기적술사{/g}는 특별한 배경입니다. 신황제의 뜻을 전하는 살아 있는 매개체로, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 커질수록 넓어지는 사이킥 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}에 둘러싸여 있습니다.\n아군이든 적이든 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 후광의 형태와 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 바뀝니다. {g|f:c00ac521d3804e03b9e97c108e572c79}후광 분출{/g}은 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 대가로 그 힘을 아군을 위한 축복이나 주변 {g|Encyclopedia:SoulMarkCorruption}이단자{/g}를 향한 징벌로 {g|Encyclopedia:Turn}바꿉니다{/g}.\n기적술사의 많은 {g|Encyclopedia:Ability}능력{/g}은 {g|Encyclopedia:PsyRating}사이 등급{/g}과 핵심 {g|Encyclopedia:Characteristic}능력치{/g}인 {g|Encyclopedia:WarhammerWillpower}의지력{/g}에 비례하여 강화됩니다.\n이 은사에는 위험도 따릅니다. 사이킥 능력을 사용할 때마다 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}가 발생할 수 있습니다.
 169	기적술사의 배경
@@ -174,7 +174,7 @@
 174	광신도는 둔기로 싸우며 여러 적에게 동시에 피해를 줍니다.\n{g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}는 광신도의 지속 {g|Encyclopedia:Ability}능력{/g}입니다. 광신도가 둔기로 근접 공격을 할 때마다, 공격한 칸의 상하좌우로 인접한 칸에 있는 모든 대상이 아군을 포함하여 피해를 받습니다. 공격한 칸이 비어 있어도 적용됩니다. {g|Encyclopedia:ProneEffect}넘어진{/g} 대상은 이 효과로 두 배의 피해를 받습니다.\n{g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}은 근력 {g|Encyclopedia:Bonus}보너스{/g}와 같은 사거리 내의 칸에 무기를 던지는 광신도 능력입니다. 경로상의 첫 대상은 무기 피해를 받고, 그 주위에 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 발동합니다. 이후 무기는 광신도에게 돌아오며, 광신도는 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}에 맞은 대상을 포함하여 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상 하나당 {g|Encyclopedia:MovementPoints}이동력{/g}을 <b>1</b> 회복합니다.\n{g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}은 <b>1</b>라운드 동안 광신도가 피해를 준 모든 적의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 되게 하는 능력입니다. 해당 적 하나당 광신도가 받는 피해가 감소합니다.\n{g|f:4bf7221574a34794ba30f3e816b5ec1e}사슬 풀린 징벌{/g}은 광신도의 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}입니다. 사용하면 즉시 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}을 하여 인접한 모든 대상에게 무기 피해를 주고 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 발동시킵니다. 턴 종료 시까지 광신도는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않으며, 적과 인접한 칸에 들어갈 때마다 같은 범위 공격을 추가로 합니다. 의지력 보너스가 높을수록 범위 공격을 더 많이 할 수 있습니다. 단일 대상 무기 공격은 항상 명중하고 남은 범위 공격 횟수를 모두 소모하며, 소모한 횟수마다 피해가 증가합니다. 양손 무기를 쓰면 각 범위 공격이 추가 피해를 주고, 무기 세트에 무기를 두 개 장비했다면 각 범위 공격을 두 번씩 합니다.\n근력은 {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}과 {g|f:1de6126f0cfc404691f49f43d19cc22f}충격파{/g}의 사거리를 결정하고, 근접술은 여러 광신도 능력의 피해를 증가시키며, 의지력은 {g|f:83ba6c3c742242889a5e7e466f0fe5d5}와서 심판받아라!{/g}의 반경과 영웅적 행동 중 가능한 범위 공격 횟수를 결정하고, 강인함은 생존력을 높입니다. 광신도의 {g|Encyclopedia:Talent}재능{/g}은 지식(제국), 지식(워프), 지식(제노스) 기술을 활용하여 각각 인간, 데몬, 제노스에게 주는 피해를 증가시킵니다.
 175	광신도 아키타입
 176	"이미 너무 많은 이를 잃었습니다. 더는 누구도 쓰러지게 두지 않겠습니다!"
-177	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 반경 <b>3칸</b> 내 아군이 공격받을 때마다 아벨라드가 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않고 해당 아군에게 이동하여 {g|Encyclopedia:DamageGlossary}피해{/g}를 대신 받습니다. 범위 공격 또는 {g|Encyclopedia:BurstAttacksGlossary}연사{/g} 공격당 한 번만 발동합니다. 이 효과가 활성화된 동안 관통 사격이 아벨라드를 뚫고 지나가지 못합니다.
+177	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 반경 <b>3칸</b> 내 아군이 공격받을 때마다 아벨라드가 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않고 해당 아군에게 이동하여 {g|Encyclopedia:DamageGlossary}피해{/g}를 대신 받습니다. 범위 공격 또는 {g|Encyclopedia:BurstAttacksGlossary}연사{/g} 공격당 한 번만 발동합니다. 이 효과가 활성화된 동안 아벨라드는 과관통되지 않습니다.
 178	대신 나를 쳐라
 179	"이단자를 불태워라! 돌연변이를 죽여라! 불경한 자를 정화하라!"
 180	<u>(시스터 아젠타의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 12%)</u>
@@ -201,7 +201,7 @@
 201	"운명의 설계자의 이름으로, 존재의 틀을 뒤바꾸어라!"
 202	"동료들이여, 저들의 피로 목욕하세!"
 203	"더는 참지 않겠다. 자업자득이다!"
-204	헤인릭스가 지팡이 위력 수준 {uip|PowerLevel|4cdbc85f5fe64881b7c4db22e4e4caaf}의 {g|f:fb5efed90c6442acb6f9c756905072eb}생명 흡수{/g}를 사용하듯 반경 <b>3칸</b> 내 모든 대상의 생명력을 흡수합니다.\n전투가 끝날 때까지 헤인릭스의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 절반으로 감소합니다.
+204	헤인릭스가 지팡이 위력 수준 {uip|PowerLevel|4cdbc85f5fe64881b7c4db22e4e4caaf}의 {g|f:fb5efed90c6442acb6f9c756905072eb}생명력 흡수{/g}를 사용하듯 반경 <b>3칸</b> 내 모든 대상의 생명력을 흡수합니다.\n전투가 끝날 때까지 헤인릭스의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 절반으로 감소합니다.
 205	고삐를 풀다
 206	<u>(헤인릭스의 {g|Encyclopedia:CharacterLevel}캐릭터 레벨{/g} / 2)</u>
 207	이디라 자신을 포함하여 이디라 주위의 모든 대상에게 {g|f:fa305ba4e2aa48f394608d1ccfc6d385}사이킥 비명{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.\n이 {g|Encyclopedia:Ability}능력{/g}은 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않으며, {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다.
@@ -236,9 +236,9 @@
 236	"어떻게 이런 일이? 어째서 렉스 임페리알리스가... 무력하단 말인가?"
 237	솔로몬은 더 이상 아르비테스 {g|Encyclopedia:Ability}능력{/g}을 사용할 수 없습니다.
 238	법의 실패
-239	파멸의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}은 {g|f:07f64a43df76401e96773ec5a6941a14}왜곡{/g}입니다.\n소유자의 {g|Encyclopedia:Turn}턴{/g} 종료 시 작열 또는 예언으로 바뀝니다.
+239	파멸적인 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}은 {g|f:07f64a43df76401e96773ec5a6941a14}왜곡{/g}입니다.\n소유자의 {g|Encyclopedia:Turn}턴{/g} 종료 시 작열 또는 예언으로 바뀝니다.
 240	타고난 후광: 왜곡
-241	이 상태에서는 스텔라의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +<b>1</b> 증가하고, {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을 사용할 수 없으며, {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}가 주요 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}으로 취급됩니다.\n또한 {g|f:f308cd0764774f91bbb3fda1aefbe217}번갈아 쓰는 두 손{/g}이 보조 손으로 전환되고, 더 이상 {g|f:2953865e786c4044b96de885bc8cc418}환상통{/g}의 영향을 받지 않습니다.
+241	이 상태에서는 스텔라의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +<b>1</b> 증가하고, {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을 사용할 수 없으며, {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}가 상위 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}으로 취급됩니다.\n또한 {g|f:f308cd0764774f91bbb3fda1aefbe217}번갈아 쓰는 두 손{/g}이 보조 손으로 전환되고, 더 이상 {g|f:2953865e786c4044b96de885bc8cc418}환상통{/g}의 영향을 받지 않습니다.
 242	어둠 상태
 243	스텔라가 둔기나 광신도 {g|Encyclopedia:Ability}능력{/g}으로 {g|Encyclopedia:DamageGlossary}피해{/g}를 주면, 대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿음{/g} 상태가 됩니다.\n{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 아군은 스텔라의 광신도 능력이나 둔기 공격으로 피해를 받지 않습니다.
 244	악인을 벌하고 신도를 살려라
@@ -252,7 +252,7 @@
 252	<u>(스텔라의 {g|Encyclopedia:CharacterLevel}캐릭터 레벨{/g} / 5)</u>
 253	스텔라가 주 손의 무기로 공격하면 제노스, 데몬, 사이커에게 {uip|Pen|f308cd0764774f91bbb3fda1aefbe217}% {g|Encyclopedia:ArmourPenetration}방어 관통{/g}으로 +{uip|DamageAndDC|f308cd0764774f91bbb3fda1aefbe217}의 추가 {g|Encyclopedia:FireDamage}화염 피해{/g}를 줍니다.\n{g|f:53da287e9101424fa65b564370b6ea44}어둠 상태{/g}에서는 주 손의 무기가 이 효과를 잃습니다. 대신 보조 손의 무기로 공격할 때마다 대상은 −{uip|DamageAndDC|f308cd0764774f91bbb3fda1aefbe217} {g|Encyclopedia:Penalty}불이익{/g}이 적용된 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 무작위 일반 {g|Encyclopedia:NegativeEffectTypesGlossary}해로운 효과{/g}를 받습니다.
 254	번갈아 쓰는 두 손
-255	캐릭터가 사용하는 모든 {g|Encyclopedia:Ability}능력{/g} 중 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}가 데몬의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.
+255	캐릭터가 사용하는 모든 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g} {g|Encyclopedia:Ability}능력{/g}이 데몬의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.
 256	환시의 은사
 257	"오, 신황제시여, 제가 당신의 진노를 전하게 하소서! 당신의 불꽃으로 이 타락을 정화하소서!"
 258	울파르가 반경 <b>9칸</b> 내에서 아군과 적군을 가리지 않고 무작위 대상에게 {g|f:9395d6c10694470f8c8ea3c74c7e09c7}목을 노려라{/g}를 사용한 뒤, 이를 <b>4</b>회 더 반복합니다.\n대상이 부족하면 울파르의 다음 {g|f:9395d6c10694470f8c8ea3c74c7e09c7}목을 노려라{/g} 사용은 비용을 소모하지 않습니다.

@@ -1,4 +1,4 @@
-1	이 대상에게 적용된 효과의 중첩 수에 따라 서비터가 실시하는 처치가 달라집니다.
+1	이 대상에게 적용된 효과의 중첩 수에 따라 서비터가 실시하는 시술이 달라집니다.
 2	위험 등급
 3	<u>효과 발동 기준이 되는 {g|Encyclopedia:HitPoints}체력{/g} 하한값</u>
 4	이 대상의 {g|Encyclopedia:HitPoints}체력{/g}이 최대 체력의 {uip|hp_threshold|8dedc921f1454282bf5d56dd3b7bc2fd}%만큼 감소할 때마다, 메타외과의를 공격한 대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:Stun}기절{/g}하고 <b>30</b>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다. 또한 파티의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −<b>50</b> 감소하며, 메타외과의는 다른 플랫폼으로 이동합니다. 지속 {g|Encyclopedia:DamageGlossary}피해{/g} 효과로도 이 효과가 발동합니다.\n이 대상의 체력이 {uip|hp_value|8dedc921f1454282bf5d56dd3b7bc2fd} 미만으로 떨어지면 이 효과가 다시 발동합니다.
@@ -174,7 +174,7 @@
 174	양손잡이
 175	이 대상은 인접한 무작위 적에게 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 {uip|Attacks|cae7bd12058144e5bd276a558d0a34ce}회 합니다. 각 공격은 일반 피해의 <b>50</b>%를 줍니다.\n검을 두 자루 장비한 경우 각 검으로 {uip|DualAttack|cae7bd12058144e5bd276a558d0a34ce}회씩 공격합니다.
 176	칼날 바람
-177	이 대상의 {g|Encyclopedia:Characteristic}능력치{/g}가 증가하며, 원거리 공격을 {g|Encyclopedia:Parry}막기{/g}로 저지할 수 있습니다.\n이렇게 막은 공격은 적 한 명에게 되돌릴 수 있습니다. 되돌릴 확률은 해당 공격에 대한 이 대상의 막기 확률의 절반입니다.
+177	이 대상의 {g|Encyclopedia:Characteristic}능력치{/g}가 증가하며, 원거리 공격을 {g|Encyclopedia:Parry}막기{/g}로 저지할 수 있습니다.\n이렇게 막은 공격은 적 한 명에게 굴절시킬 수 있습니다. 굴절시킬 확률은 해당 공격에 대한 이 대상의 막기 확률의 절반입니다.
 178	제인 자르의 은총
 179	레이스가드 잔해
 180	이 대상의 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −{uip|Penalty|e0246f687bab4fe48aec592079495be6}% 감소하고, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 −{uip|Penalty|e0246f687bab4fe48aec592079495be6}% 감소합니다.
@@ -200,7 +200,7 @@
 200	사이킥 억제기
 201	<b>7</b>칸 이상 떨어진 공격자에 대한 집행관의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +<b>50</b>% 증가합니다.
 202	단련된 반사신경
-203	사이 억제탄
+203	사이킥 억제탄
 204	집행관의 원거리 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}은 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}을 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 −<b>1</b> 감소시킵니다.
 205	집행관의 {g|Encyclopedia:OverpenetrationFullGlossary}관통 사격{/g}이 +<b>50</b>% 증가하고, 원거리 공격이 관통 사격 확률과 같은 확률로 {g|Encyclopedia:RicochetFullGlossary}도탄{/g}됩니다.
 206	묘기 사격
@@ -224,7 +224,7 @@
 224	완벽한 기적
 225	루시우스의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}으로 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿음{/g} 상태가 된 대상은 스텔라의 후광에도 닿은 것으로 간주하며, 그 반대도 마찬가지입니다.
 226	후광 공명
-227	루시우스의 이동은 기회 공격을 유발하지 않으며 위협 구역 내에서도 추가 이동력을 소모하지 않습니다.
+227	루시우스의 이동은 기회 공격을 유발하지 않으며 위협 범위 안에서도 추가 이동력을 소모하지 않습니다.
 228	신성불가침
 229	이 공격의 대상은 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} <b>70</b>%가 적용된 <u>(<b>5</b>~<b>8</b>)</u>의 {g|Encyclopedia:ToxicDamage}독성 피해{/g}를 받고 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −<b>30</b> 감소합니다.
 230	전투 종료 시까지 범위 내 모든 대상은 {g|Encyclopedia:WarhammerStrength}근력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}에 −{uip|StatPenalty|bbffe65005914a0ea57488760da9c12f} {g|Encyclopedia:Penalty}불이익{/g}을 받으며, 받는 모든 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|DamageBonus|bbffe65005914a0ea57488760da9c12f}% 증가합니다.
@@ -398,7 +398,7 @@
 398	<u>(2 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
 399	사용자가 적을 처치할 때마다 전투 종료 시까지 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 +{uip|BonusWS|4638b9112ea241a5a600d31729e4456f} 증가합니다. 중첩됩니다.
 400	타오르는 분노
-401	다른 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} 무기와 함께 장비하면 사용자의 근접 {g|Encyclopedia:BlockChance}방패 막기 확률{/g}이 +<b>10</b>% 증가합니다. 다른 무기가 타격 무기라면 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배가 됩니다.\n이 효과에서 방패는 근접 무기로 간주하지 않습니다.
+401	다른 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} 무기와 함께 장비하면 사용자의 근접 {g|Encyclopedia:BlockChance}방패 막기 확률{/g}이 +<b>10</b>% 증가합니다. 다른 무기가 둔기라면 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배가 됩니다.\n이 효과에서 방패는 근접 무기로 간주하지 않습니다.
 402	왼주먹
 403	<u>({g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} {g|Encyclopedia:Bonus}보너스{/g} + {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스)</u>
 404	이 무기의 단일 대상 공격에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 적은 전투 종료 시까지 사용자를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼습니다. 이 무기는 사용자를 우선 표적으로 삼는 적에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|fe8d5a65d2fa4742b7e6d81848c8b54a}% 증가합니다.
