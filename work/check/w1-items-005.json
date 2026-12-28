@@ -26,6 +26,7 @@
  {"n": 214, "code": "length", "detail": "ratio 0.15 (ko 3 / en 20 chars, allowed 0.25-1.60)"},
  {"n": 223, "code": "glossary", "detail": "Range -> 사거리 not found"},
  {"n": 226, "code": "glossary", "detail": "Range -> 사거리 not found"},
+ {"n": 233, "code": "glossary", "detail": "Blood Barrier Emitter -> 혈액 장벽 방출기 not found"},
  {"n": 245, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 292, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 295, "code": "glossary", "detail": "Power -> 파워/위력/파워/위력 not found"},

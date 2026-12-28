@@ -821,7 +821,7 @@ Blighted Immortal	역병에 걸린 이모탈	name|w1
 Blinding Blades	눈부신 칼날	name|w1
 Blinding Grenade	실명 수류탄	name|w1
 Blinding Strike — Soaring	실명 타격 — 비상	name|w1
-Blood Barrier Emitter	혈액 장벽 방출기	name|w1
+Blood Barrier Emitter	피의 장벽 방출기	name|w1
 Blood Fury Cloak	피의 격노 망토	name|w1
 Blood Ice Gauntlets	핏빛 얼음 건틀릿	name|w1
 Blood and Nephium	피와 네피움	name|w1
@@ -975,7 +975,7 @@ Deadly Precision	치명적인 정밀함	name|w1
 Deadly Repeater	치명적인 연발총	name|w1
 Deadly Stimulants	치명적인 자극제	name|w1
 Deadly Talons	치명적인 발톱	name|w1
-Death Cult of the Reaper Emperor	수확자 황제의 죽음 교단	name|w1
+Death Cult of the Reaper Emperor	수확자 황제의 데스 컬트	name|w1
 Decision consequences:	결정의 결과:	name|w1
 Deck Enforcer	갑판 집행관	name|w1
 Defensive Aggression	방어적 공격성	name|w1
@@ -3202,7 +3202,7 @@ Litanies of Faith	신앙의 기도문	name|w1
 Litany of Empyrean Fury	엠피리언 격노의 기도문	name|w1
 Liturgy of Insulation	절연의 기도	name|w1
 Live, Fiends!	살아남아라, 괴물들아!	name|w1
-Living Metal Specimens	생체 금속 표본	name|w1
+Living Metal Specimens	리빙 메탈 표본	name|w1
 Logistical Superiority	보급 우위	name|w1
 Lone Killer	고독한 살인자	name|w1
 Long-Range Aim Lens	장거리 조준 렌즈	name|w1
@@ -3238,7 +3238,7 @@ Malfunctioning Servitor	오작동하는 서비터	name|w1
 Malice's Servant	말리스의 하인	name|w1
 Malicious Lash	악의의 후려치기	name|w1
 Malign Influence	악의적인 영향력	name|w1
-Malpian Shroud	말피아파의 수의	name|w1
+Malpian Shroud	말피아인의 수의	name|w1
 Mantle of Agony	고통의 망토	name|w1
 Mantle of Extermination	섬멸의 외투	name|w1
 Mantle of Heroism	영웅의 외투	name|w1
@@ -3333,7 +3333,7 @@ Motive Force Conductor	동력 전도체	name|w1
 Motive Force Reservoir	동력 저장 장치	name|w1
 Motive-Force Overload	원동력 과부하	name|w1
 Mourning Choir	애도의 합창단	name|w1
-Multi-Threaded Telemetric Logis-Analyser	다중 스레드 원격 측정 로지스 분석기	name|w1
+Multi-Threaded Telemetric Logis-Analyser	다중 스레드 원격 계측 로지스 분석기	name|w1
 Multicomponent Alloys	다성분 합금	name|w1
 Murder-Class Cruiser	머더급 순양함	name|w1
 Murderous Demise	살육의 최후	name|w1
@@ -3602,7 +3602,7 @@ Psyker's Footwear	사이커의 신발	name|w1
 Public Sentencing	공개 선고	name|w1
 Pulsar Lance	펄사 랜스	name|w1
 Pulse of Life	생명의 맥동	name|w1
-Pungent Smoke Grenade	자극성 연막탄	name|w1
+Pungent Smoke Grenade	자극성 연막 수류탄	name|w1
 Punishment of the Outsiders.	외부인 처벌.	name|w1
 Punishment of the Thinkers	사상가 처벌	name|w1
 Pure-Voiced Blessing	맑은 목소리의 축복	name|w1
@@ -4473,7 +4473,7 @@ Zealous Thug	광적인 깡패	name|w1
 Zero-Sum Lens	영점 렌즈	name|w1
 [Armoury World Origin] Malleus Bodyglove	[무기고 행성 출신] 말레우스 밀착복	name|w1
 [Black Heart Kabal Origin] Kabalite Armour	[블랙 하트 카발 출신] 카발라이트 아머	name|w1
-[C-Delphim Pattern] Omnissian Axe	[C-델핌 패턴] 옴니시아의 도끼	name|w1
+[C-Delphim Pattern] Omnissian Axe	[C-델핌 패턴] 옴니시안 액스	name|w1
 [Civitas Pattern] Autogun	[시비타스 패턴] 오토건	name|w1
 [Daemon World Origin] Chaos Enforcer Carapace	[데몬 월드 출신] 카오스 인포서 카라페이스 아머	name|w1
 [Death World Origin] Enforcer Light Carapace	[데스 월드 출신] 인포서 경량 카라페이스 아머	name|w1

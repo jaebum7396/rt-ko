@@ -72,7 +72,7 @@
 72	항독제
 73	2라운드 동안 {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerAgility}민첩{/g}에 +10 {g|Encyclopedia:Bonus}보너스{/g}를 얻고, {g|Encyclopedia:WarhammerIntelligence}지능{/g}, {g|Encyclopedia:WarhammerPerception}지각{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g}에 −10의 불이익을 받습니다.
 74	사용자는 {g|Encyclopedia:ActionPoints}행동력{/g}을 1 얻고 모든 공격과 공격 {g|Encyclopedia:Ability}능력{/g}의 재사용 대기시간을 즉시 초기화합니다. 사용자의 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시 전투 종료 시까지 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 됩니다.
-75	요구 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신봉자\n사용자는 {g|Encyclopedia:BleedingEffect}출혈{/g}(6)을 받습니다. 출혈 상태인 동안 사용자의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 100% 증가합니다.
+75	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신봉자\n사용자는 {g|Encyclopedia:BleedingEffect}출혈{/g}(6)을 받습니다. 출혈 상태인 동안 사용자의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 100% 증가합니다.
 76	사용자의 {g|Encyclopedia:WarhammerPerception}지각{/g}이 15 증가하고, {g|Encyclopedia:DamageGlossary}피해{/g}를 주거나 받을 때마다 {g|Encyclopedia:HitSequenceGlossary}치명타 확률{/g}이 10% 증가합니다. 이 효과는 2{g|Encyclopedia:Turn}턴{/g} 동안 지속되며, 이후 사용자는 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 됩니다.
 77	전투 쾌락 자극제
 78	사용자는 임시 체력을 모두 잃고 1라운드 동안 잃은 임시 체력만큼 근접 피해가 증가합니다.
@@ -147,7 +147,7 @@
 147	1{g|Encyclopedia:Round}라운드{/g} 동안 끈적한 인화성 물질로 덮인 지대를 생성합니다. 이 지대에 진입하거나 생성 시 지대 안에 있는 생명체는 {g|f:55f46da5facc4a7cb6a19166d7f2bd44}기름 범벅{/g}을 {uip|INTB+5|c738632d62bd40d2ae1fdf8a79ee6d2f}중첩 받습니다. 지대가 사라질 때 그 안에 있는 생명체는 {g|f:55f46da5facc4a7cb6a19166d7f2bd44}기름 범벅{/g}을 {uip|INTB|c738632d62bd40d2ae1fdf8a79ee6d2f}중첩 받습니다. 이 효과는 중첩당 대상이 받는 모든 화염 및 {g|Encyclopedia:BurningEffect}화상{/g} 피해를 1 증가시킵니다.
 148	기름 수류탄
 149	4라운드 동안 지속되는 짙은 독성 연막 지대를 생성합니다. 지대 안에서는 {g|Encyclopedia:RangeAreaAttacksGlossary}원거리 무기{/g}로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키거나 명중당할 확률이 50% 감소합니다.\n지대 안의 대상이 −{uip|DC|b4badfcae32246c28ccecdef5f5ae9ef}의 불이익을 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:ToxinEffect}중독{/g}(20)을 받습니다.
-150	자극성 연막탄
+150	자극성 연막 수류탄
 151	<u>(2 × 대상의 {g|Encyclopedia:Deflection}피해 감소{/g} + 대상의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g} / 2)</u>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.
 152	공명 수류탄
 153	효과 범위 내 대상은 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 1라운드 동안 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 상태가 됩니다. 판정에 성공하면 {g|Encyclopedia:SlowedEffect}감속{/g} 효과를 받습니다.
@@ -160,7 +160,7 @@
 160	전투 종료 시까지 지속되는 독성 지대를 생성합니다.\n지대 내 모든 생명체에게 50의 {g|Encyclopedia:ToxicDamage}독성 피해{/g}를 줍니다.
 161	독소 수류탄
 162	{g|Encyclopedia:ArmourPenetration}방어 관통{/g} 30%로 <u>(50~100)</u>의 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 줍니다.\n또한 전투 종료 시까지 {g|Encyclopedia:PerplexedEffect}당혹{/g}을 2중첩 부여합니다.\n대상의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 당혹을 1중첩 추가로 부여합니다.
-163	요구 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n<u>(30~40)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+163	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n<u>(30~40)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
 164	워프 수류탄
 165	<u>(8~10)</u>의 정신 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고 {g|Encyclopedia:DisturbedEffect}동요{/g} 효과를 6중첩 부여합니다. 다음 {g|Encyclopedia:Round}라운드{/g}부터 매 라운드 동요가 1중첩씩 제거됩니다.\n추가로 전투 종료 시까지 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}을 1 감소시킵니다. 이 효과는 중첩되지 않습니다.
 166	레이스본 수류탄
@@ -383,7 +383,7 @@
 383	<u>({g|Encyclopedia:SkillPersuasion}설득{/g} / 10)</u>
 384	착용자의 {g|Encyclopedia:Turn}턴{/g} 시작 시 체력이 최대인 아군 한 명당 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}을 {uip|THP|4ebf0daf3a5d4b53b4d9323e3d3869a2} 얻습니다.\n<b>방어구 기본 속성</b>: 방어도가 {uip|Armour|4ebf0daf3a5d4b53b4d9323e3d3869a2}% 증가합니다.
 385	개조 돌파병 갑옷
-386	요구 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신도\n착용자는 전투 중 모든 {g|Encyclopedia:WarhammerWillpower}의지력{/g} 및 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:Test}판정{/g}에 실패하지 않습니다.\n<b>방어구 기본 속성</b>: 착용자의 강인함이 70보다 높으면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.
+386	필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신도\n착용자는 전투 중 모든 {g|Encyclopedia:WarhammerWillpower}의지력{/g} 및 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:Test}판정{/g}에 실패하지 않습니다.\n<b>방어구 기본 속성</b>: 착용자의 강인함이 70보다 높으면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.
 387	카디안 카스텔란 카라페이스 아머
 388	모든 사이커 및 내비게이터 능력으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 15% 증가합니다.\n<b>방어구 기본 속성</b>: 데몬이 아닌 대상에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.
 389	카오스 밀착복
@@ -391,7 +391,7 @@
 391	[포트리스 월드 출신] 카오스 인포서 경량 카라페이스 아머
 392	<b>방어구 기본 속성</b>: {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}과 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}이 {unit_stat|WarhammerIntelligence|bonus} 증가합니다.\n착용자의 지능이 65보다 높으면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.
 393	커미사르 플랙 흉갑
-394	요구 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도.\n착용자를 공격하는 대상은 −20의 불이익을 받는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. 실패하면 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}해도 피해가 절반으로 줄어들며, 공격자는 1라운드 동안 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 됩니다.\n<b>방어구 기본 속성</b>: 착용자의 의지력이 70보다 높으면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.
+394	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n착용자를 공격하는 대상은 −20의 불이익을 받는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. 실패하면 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}해도 피해가 절반으로 줄어들며, 공격자는 1라운드 동안 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 됩니다.\n<b>방어구 기본 속성</b>: 착용자의 의지력이 70보다 높으면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.
 395	광신도 판갑
 396	<b>방어구 기본 속성</b>: 착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이 아니면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.\n<b>추가 속성</b>: {g|Encyclopedia:HitPoints}체력{/g}이 {unit_stat|WarhammerStrength|bonus} 증가합니다.
 397	<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 {unit_stat|WarhammerAgility|bonus}% 증가합니다.\n<b>추가 속성</b>: 민첩이 5 증가합니다.
@@ -454,7 +454,7 @@
 454	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어새신{/g}의 {g|f:DeathCultAssassin_Bloodstained_AllyBuff}피의 축복{/g}이 8중첩 이상이면 행동력이 1, {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수{/g}가 1 증가합니다.\n<b>방어구 기본 속성</b>: 착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이 아니면 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 10% 증가합니다.
 455	착용자가 자신의 {g|Encyclopedia:Turn}턴{/g}에 이동했다면 이 카라페이스 아머가 {g|Encyclopedia:Deflection}피해 감소{/g}를 1, {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 10% 증가시킵니다.\n<b>방어구 기본 속성</b>: 인간 적에 대한 피해 감소가 2 증가합니다.
 456	강화 공허 선원 갑옷
-457	요구 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도.\n전투 내내 파티원 누구도 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 된 적이 없다면 이 {g|Encyclopedia:WarhammerArmourGlossary}갑옷{/g}의 착용자는 {g|Encyclopedia:HitSequenceGlossary}치명타{/g}에 면역이 됩니다.\n<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 방어도가 15% 증가합니다.
+457	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도\n전투 내내 파티원 누구도 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 된 적이 없다면 이 {g|Encyclopedia:WarhammerArmourGlossary}갑옷{/g}의 착용자는 {g|Encyclopedia:HitSequenceGlossary}치명타{/g}에 면역이 됩니다.\n<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 방어도가 15% 증가합니다.
 458	<u>({g|Encyclopedia:SkillMedicae}의술{/g} / 4)</u>
 459	착용자가 전투 중 중상을 입을 때마다 체력이 0보다 높으면 즉시 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|3e54949b6a89465fa52cd37fb7fa7889} 회복합니다.\n<b>방어구 기본 속성</b>: 착용자의 근접술이 55보다 높으면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.
 460	소리 없는 죽음

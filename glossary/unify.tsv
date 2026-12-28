@@ -217,3 +217,14 @@
 진압대원	집행관	[Ee]nforcer	enforcer(사람 · 직책) · 무리를 부르는 진압대는 손으로 집행관들로 고쳤다
 군의관|의무 장교|의료 장교	의무관	[Mm]edicae [Oo]fficer|(?:venerable|experienced) medicae|a medicae ready	medicae officer. 이름표(의무관 · 의무관 마리우스 · 보조 의무관)와 수석 의무관에 맞춘다. 군의관은 chirurgeon · surgeon(군의관 루하)
 (?:핵심|주요) (?:분야|역할)(?=:)	주요 특화	Core focus	아키타입 설명의 Core focus, 용어집
+스키(?:즈마|스마)티컬	스키즈매티컬	[Ss]chismatical	소리 갈림: schismatical = 스키즈매티컬(세 꼴 가운데 많은 쪽)
+카에 ?모라그|케이 ?모라그|케[ -]모라그	케모라그	[Kk]ae-morag	소리 갈림: 엘다리 욕설 Kae-morag = 케모라그(여섯 꼴 가운데 많은 쪽)
+데이터 (?:납골당|저장소|보관소)	데이터 크립트	[Dd]ata-?[Cc]rypt	이름 갈림: data-crypt = 데이터 크립트(다른 이름표 여섯과 맞춤)
+(?<![가-힣])인증관	인증 담당관	[Cc]ertification officer	이름 갈림: 같은 관청의 인증 담당관(다른 10줄과 맞춤)
+청원자|청원인	민원인	[Pp]etitioner(?! is Cardinal| for failing)	이름 갈림: petitioner = 민원인(용어집 · 같은 관청 줄에 선 사람들)
+죽음(?:의)? 교단원	데스 컬트 신도	[Dd]eath [Cc]ult	이름 갈림: death cultist = 데스 컬트 신도(용어집 · 다른 31줄)
+죽음(?: 숭배|의)? 교단	데스 컬트	[Dd]eath [Cc]ult	이름 갈림: death cult = 데스 컬트(다른 29줄 · 어새신 이름과 맞춤)
+증강장치	증강 장치	-	augmetic · 띄어쓰기
+마술사|주술사|마법사	소서러	\b[Ss]orcerers?\b	sorcerer · 용어집 소서러
+이교도	사교도	\b[Cc]ultists?\b	cultist · 이교도는 다른 종교를 믿는 사람이라 뜻이 다름
+셔틀	왕복선	[Ss]huttle|SHUTTLE	shuttle · names.tsv의 "왕복선 파괴"와 맞춤

@@ -89,7 +89,7 @@
 89	대차량 리볼버
 90	이 무기에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 대상은 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}에 −5% {g|Encyclopedia:Penalty}불이익{/g}을 받습니다. 중첩됩니다.
 91	앤버 체인소드
-92	[C-델핌 패턴] 옴니시아의 도끼
+92	[C-델핌 패턴] 옴니시안 액스
 93	이 도끼는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}에 <b>잔혹한 타격</b>을 사용합니다.
 94	고급 아뎁투스 아르비테스 적쇄추
 95	이 무기에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 적은 3{g|Encyclopedia:Turn}턴{/g} 동안 방사선 피폭 효과를 받아 받는 모든 치유량이 50% 감소합니다. 또한 3{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:5617027d4ab7419092156bfadd0fff05}리애니메이션 프로토콜{/g}을 사용할 수 없습니다.
@@ -233,7 +233,7 @@
 233	<u>({g|Encyclopedia:WarhammerAgility}민첩{/g} 보너스 / 2)</u>
 234	이 칼날은 대상에게 걸린 일반 {g|Encyclopedia:NegativeEffectTypesGlossary}해로운 효과{/g} 하나당 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{uip|Damage|0e45284b27f74feb9993195c1ab8933a} 줍니다.
 235	피의 갈증 헤카타리 칼날
-236	{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 신봉자가 필요합니다.\n적을 처치할 때마다 사용자는 전투 종료 시까지 {g|Encyclopedia:Resolve}결의{/g} +1을 얻습니다.
+236	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 신봉자\n적을 처치할 때마다 사용자는 전투 종료 시까지 {g|Encyclopedia:Resolve}결의{/g} +1을 얻습니다.
 237	맹세한 수호자
 238	<u>(4 × {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} 보너스)</u>
 239	이 라스건은 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 60%를 초과하는 적에게 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{uip|Damage|71d06b927ac34b68810cdfcac273c221} 줍니다.
@@ -261,7 +261,7 @@
 261	비애의 파멸
 262	드루카리와 엘다리에 대한 {g|Encyclopedia:DodgeReduction}<b>회피 감소</b>{/g}가 +40% 증가합니다.
 263	인니알리스
-264	{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도가 필요합니다.\n이 볼트 피스톨은 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+264	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n이 볼트 피스톨은 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
 265	타고난 신성모독
 266	사용자의 {g|Encyclopedia:HitPoints}체력{/g}이 50% 미만이면 이 파워 액스는 {g|Encyclopedia:DamageGlossary}피해{/g}를 +50% 더 줍니다.
 267	타르반나의 최후의 저항

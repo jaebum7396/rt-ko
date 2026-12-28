@@ -16,7 +16,7 @@
 16	순교자의 뼈 부적
 17	이 부적의 착용자는 결속된 영혼 효과 중첩당 {g|Encyclopedia:DamageGlossary}피해{/g}에 +2% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.
 18	결속된 영혼
-19	{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 헌신자 필요\n착용자의 아군이 {g|Encyclopedia:DamageGlossary}피해{/g}를 받을 때마다 착용자는 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 결속된 영혼 효과를 +1중첩 얻습니다.\n<i>결속된 영혼</i>: 착용자는 결속된 영혼 중첩당 피해에 +2% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.
+19	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 헌신자\n착용자의 아군이 {g|Encyclopedia:DamageGlossary}피해{/g}를 받을 때마다 착용자는 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 결속된 영혼 효과를 +1중첩 얻습니다.\n<i>결속된 영혼</i>: 착용자는 결속된 영혼 중첩당 피해에 +2% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.
 20	결속된 영혼의 부적
 21	<u>{g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급</u>
 22	{g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkFaith}교조적{/g} 필요\n<indent=5%>제노스와 데몬에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g} +1</indent>\n<indent=5%>제노스와 데몬에게 주는 {g|Encyclopedia:FireDamage}화염 피해{/g} +{uip|Damage|82ed9f9b00104f9fb5be7241211065cb}</indent>
@@ -230,7 +230,7 @@
 230	힘의 구슬
 231	벼랑을 걷는 자의 펜던트
 232	착용자의 남은 {g|Encyclopedia:HitPoints}체력{/g}이 50% 미만이면 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않고 이동할 수 있습니다.
-233	혈액 장벽 방출기
+233	피의 장벽 방출기
 234	착용자의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:BleedingEffect}출혈{/g} 상태인 생명체 수만큼 {g|Encyclopedia:HitPoints}체력{/g}을 회복합니다. 이 방식으로 체력을 1 이상 회복하면 착용자의 {g|Encyclopedia:Injury}새 부상{/g}도 1개 제거됩니다.
 235	지배의 사슬
 236	착용자가 적을 처치할 때마다 전투 종료 시까지 {g|Encyclopedia:WarhammerWillpower}의지력{/g}에 중첩 가능한 +5 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.

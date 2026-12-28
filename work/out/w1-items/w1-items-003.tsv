@@ -78,15 +78,15 @@
 78	{g|f:c3d6e29e74e440a79cb243e4e93e0501}죽음의 강하{/g}가 정신 피해를 +{uip|Damage|f08821bffc3b4437953bbb6aeb86cff5} 추가로 줍니다.
 79	블레이드 댄서의 외투
 80	심판의 망토
-81	{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 헌신자 필요\n적이 착용자에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 착용자가 해당 적에게 주는 원거리 공격 {g|Encyclopedia:DamageGlossary}피해{/g}에 +5% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 데몬이나 제노스를 상대로는 이 보너스에 착용자의 <u>교조적 등급</u>을 곱합니다.
+81	필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 헌신자\n적이 착용자에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 착용자가 해당 적에게 주는 원거리 공격 {g|Encyclopedia:DamageGlossary}피해{/g}에 +5% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 데몬이나 제노스를 상대로는 이 보너스에 착용자의 <u>교조적 등급</u>을 곱합니다.
 82	착용자의 대상이 {g|Encyclopedia:BleedingEffect}출혈{/g} 상태라면 대상의 민첩 보너스 1당 착용자의 근접 공격 피해가 +2% 증가합니다.
 83	피의 갈증 망토
-84	{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 헌신자 필요\n이 망토의 착용자는 {g|Encyclopedia:HitPoints}체력{/g}을 <u>(3~9)</u> 희생하여 반경 4칸 내의 원하는 칸으로 즉시 순간이동하는 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 얻습니다.
+84	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 헌신자\n이 망토의 착용자는 {g|Encyclopedia:HitPoints}체력{/g}을 <u>(3~9)</u> 희생하여 반경 4칸 내의 원하는 칸으로 즉시 순간이동하는 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 얻습니다.
 85	차원 여행자의 망토
 86	증오의 망토
 87	착용자가 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}으로 적을 처치할 때마다 전투 종료 시까지 착용자의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +3% 증가합니다.
 88	영웅의 외투
-89	{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 추종자 필요\n전투 중 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 때마다 전투 종료 시까지 착용자의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +20% 증가합니다(최대 60%).
+89	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 추종자\n전투 중 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 때마다 전투 종료 시까지 착용자의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +20% 증가합니다(최대 60%).
 90	{g|Encyclopedia:CareerLeaderGlossary}오피서{/g} {g|Encyclopedia:Career}아키타입{/g} {g|Encyclopedia:Ability}능력{/g}의 {g|Encyclopedia:Range}사거리{/g}가 +1칸 증가합니다.
 91	지휘관의 망토
 92	교란의 망토
@@ -129,7 +129,7 @@
 129	환영 망토
 130	착용자의 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} {g|Encyclopedia:AreaOfEffect}범위 공격{/g}에 {g|Encyclopedia:DodgeReduction}회피 감소{/g} +12%를 부여합니다.
 131	수확자의 망토
-132	{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 헌신자 필요\n착용자나 아군에게 적의 치명타가 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하면 해당 적이 사거리 안에 있을 경우 착용자가 현재 무기로 즉시 공격합니다. 이 공격이 명중하면 {g|Encyclopedia:BurningEffect}화상{/g}(10)을 부여합니다.
+132	필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 헌신자\n착용자나 아군에게 적의 치명타가 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하면 해당 적이 사거리 안에 있을 경우 착용자가 현재 무기로 즉시 공격합니다. 이 공격이 명중하면 {g|Encyclopedia:BurningEffect}화상{/g}(10)을 부여합니다.
 133	불타는 복수
 134	정의의 분노 망토
 135	착용자가 적을 처치할 때마다 전투 종료 시까지 {g|Encyclopedia:HitSequenceGlossary}치명타 확률{/g}이 +5% 증가합니다.
@@ -275,7 +275,7 @@
 275	{g|f:197b8a8a12b0442db7ffee1067cf3d97}약점 노출{/g} 효과를 받는 적을 상대로 착용자의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +{uip|Dodge|ab83495228d0477dbbbb20c2c390cc58}% 증가합니다.
 276	제자의 장화
 277	<u>(5 × {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급)</u>
-278	{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 헌신자 필요\n착용자는 항상 감속 상태지만 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 효과에 면역이 됩니다.\n착용자의 근접 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상은 −{uip|Check|c9279ededcda42f58f38dda7b6a16946} 불이익을 받는 강인함 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 1턴 동안 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 됩니다. 성공하면 대신 1턴 동안 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 됩니다.
+278	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 헌신자\n착용자는 항상 감속 상태지만 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 효과에 면역이 됩니다.\n착용자의 근접 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상은 −{uip|Check|c9279ededcda42f58f38dda7b6a16946} 불이익을 받는 강인함 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 1턴 동안 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 됩니다. 성공하면 대신 1턴 동안 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 됩니다.
 279	타락한 인포서 장화
 280	적이 착용자에게 기회 공격을 시도할 때마다 공격이 명중하기 전에 해당 적이 1칸 뒤로 밀려납니다.
 281	전술 장화

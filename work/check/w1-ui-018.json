@@ -23,6 +23,7 @@
  {"n": 71, "code": "glossary", "detail": "this creature -> 이 대상/이 개체/이 생명체 not found"},
  {"n": 97, "code": "glossary", "detail": "blocked -> 차단 not found"},
  {"n": 97, "code": "glossary", "detail": "blocks -> 방어 not found"},
+ {"n": 98, "code": "glossary", "detail": "Multi-Threaded Telemetric Logis-Analyser -> 다중 스레드 원격 측정 로지스 분석기 not found"},
  {"n": 102, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 114, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 128, "code": "glossary", "detail": "this creature -> 이 대상/이 개체/이 생명체 not found"},

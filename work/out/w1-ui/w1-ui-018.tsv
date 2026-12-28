@@ -95,7 +95,7 @@
 95	유선 신경 증폭기
 96	<u>(사용자의 {g|f:780497b04a0944e59cb57e68bb9775c4}페룸 상크툼{/g} 중첩 수)</u>
 97	적이 사용자의 공격을 {g|Encyclopedia:DodgeGlossary}회피{/g}하거나 {g|Encyclopedia:Parry}막기{/g} 또는 {g|Encyclopedia:BlockChance}방패 막기{/g}에 성공하면, 사용자가 해당 적에게 가하는 다음 공격은 회피, 막기, 방패 막기가 불가능해지고 기본 피해가 +{uip|Damage|d631acbb9e10424c88f2974f7c075207} 증가합니다.
-98	다중 스레드 원격 측정 로지스 분석기
+98	다중 스레드 원격 계측 로지스 분석기
 99	사용자는 공격할 때마다 −{uip|DC|9240ed9f123d4fa69f44e9c24d6e1b35} 불이익을 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:ToxinEffect}중독{/g} 수준이 +{uip|Toxin|9240ed9f123d4fa69f44e9c24d6e1b35} 증가하고 즉시 해당 중독 피해를 한 번 더 받습니다.
 100	{g|Encyclopedia:CharacterLevel}<u>캐릭터 레벨</u>{/g}
 101	<u>(5 × {g|Encyclopedia:WarhammerPerception}지각{/g} 보너스)</u>
@@ -341,7 +341,7 @@
 341	착용자가 선택한 물체나 칸을 향해 몸을 돌립니다.\n{g|Encyclopedia:Turn}턴{/g}마다 여러 번 사용할 수 있습니다.
 342	방패를 들어라!
 343	<u>(15 × {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급)</u>
-344	요구 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 추종자\n착용자가 {g|Encyclopedia:BlockChance}방패 막기{/g}에 성공할 때마다 가능한 경우 해당 적에게 반격하며, 이 반격은 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +{uip|Crit|bd8e102e7b9344079ccd7ee7b2afb8cc}% 증가합니다.
+344	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 추종자\n착용자가 {g|Encyclopedia:BlockChance}방패 막기{/g}에 성공할 때마다 가능한 경우 해당 적에게 반격하며, 이 반격은 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +{uip|Crit|bd8e102e7b9344079ccd7ee7b2afb8cc}% 증가합니다.
 345	위협의 으르렁거림
 346	<u>(2 × {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} 보너스)</u>
 347	착용자가 {g|Encyclopedia:Deflection}피해 감소{/g} +1과 {g|Encyclopedia:Parry}막기{/g} +{uip|Parry|6c70b429eea84371b8efa579bcc1297c}%를 얻습니다. 받는 에너지, 화염, {g|Encyclopedia:ShockDamage}감전 피해{/g}가 −35% 감소합니다.
