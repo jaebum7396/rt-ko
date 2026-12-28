@@ -53,7 +53,6 @@
 
 - 한글 글꼴 모드 FontKorean: [geungogma/RogueTrader-KoreanPatch](https://github.com/geungogma/RogueTrader-KoreanPatch)
 - 용어 표기: [나무위키](https://namu.wiki/w/Warhammer%2040,000:%20Rogue%20Trader) 등 국내 워해머 커뮤니티
-- 경상하이고딕: 유튜버 층가님의 워해머 영상에 나오는 경상도 말투를 팬들이 부르는 이름입니다. 말투만 따랐고 영상 속 대사를 옮겨 쓰지는 않았습니다.
 - 원작: Owlcat Games / Games Workshop. 비공식 한글패치이며 상업적 목적이 없습니다.
 
 개발 문서: [docs/DEV.md](docs/DEV.md)
