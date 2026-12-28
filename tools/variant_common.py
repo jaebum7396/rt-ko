@@ -13,20 +13,27 @@ UNNAMED = os.path.join(W, 'variants', 'speakers', 'lines.tsv')  # GUID, group, p
 
 HIERONYMUS = {'FootfallZandorDrusian', 'FootfallZandorDrusian_Hieronimus_Ch04', 'Bishop'}  # Bishop = 대관식의 히에로니무스
 CHAPLAIN = {'SideQuestChaplain', 'Footfall_Chaplain_Ch04'}
+STELLA = {'StellaCompanion', 'StellaCompanion_AZ_Spikes', 'StellaCompanion_AZ_DoorAppear', 'Sisterling'}  # DLC 4 동료 스텔라, 한 몸의 이지스
+LUCIUS = {'Lucius_Neutral_BloodAngelsShip', 'Lucius_Neutral_AnomalyZone', 'Lucius_Support_NPC', 'Lucius_Neutral_BAT',
+          'Lucius_MeleeRanged_Teleportarium'}                                                # DLC 4 청종자를 이끄는 루시우스
+BERNART = {'DLC4_Bernart', 'ST_Bernart'}                                                     # DLC 4 고해사제
+CLAUDIUS = {'BA_Claudius'}                                                                   # DLC 4 늙은 고해사제
+PRIESTS = {'hieronymus': HIERONYMUS, 'chaplain': CHAPLAIN, 'stella': STELLA, 'lucius': LUCIUS, 'bernart': BERNART, 'claudius': CLAUDIUS}
 GROUPS = {
     'astartes': {'UlfarCompanion', 'UlfarInPrison', 'UlfarNPC_Naked', 'Torbald_WarCouncil', 'Uralon_Companion', 'Blood_Raven',
                  'DarkApostleVision', 'DarkApostleMob', 'RegindSpacewolfMarine_Ranged', 'RegindSpacewolfMarine_Melee',
                  'HalbrandtSpacewolfMarine_WarCouncilKTC', 'HalbrandtSpacewolfMarine', 'ChaosSpacemarine_Preacher_Ranged',
-                 'HellBrute_UlfarQuest'},
+                 'HellBrute_UlfarQuest', 'UlfarCompanion_Level47_ExportedPregen'},
     'sororitas': {'ArgentaCompanion', 'ArgentaCompanion_2lvl', 'SororitasCompanion'},
-    'ecclesiarchy': HIERONYMUS | CHAPLAIN | {
+    'ecclesiarchy': set().union(*PRIESTS.values()) | {
         'ShipConfessorPeaceful', 'HumanPreacher_Ranged_VoidshipTempleAmbush', 'Priest',       # 고해신부 아달베르트
         'HumanZeke_MeleeRanged_VoidshipTempleAmbush', 'TheAlly_MeleeRanged_VoidshipTempleAmbush',  # 성소 수련자 지크 · 흐로트코
         'FW_HideAndSeek3_TruePriest_Male', 'FW_HideAndSeek3_FakePriest_Male',                 # 봉건 세계 사제 둘
         'SoulMark_Faith_Cardinal', 'VC_CardinalWitness_male', 'APA_ServoSkullScriptor',       # 추기경들
-        'VC_ZealotWitness_female', 'Confessor_Chaos', 'Confessor_Death',                      # 시스터 주쓰 · 고해사제들
-        'StellaCompanion', 'StellaCompanion_AZ_Spikes', 'StellaCompanion_AZ_DoorAppear',      # DLC 4 동료 스텔라
-        'DLC4_Bernart', 'ST_Bernart'},                                                        # DLC 4 고해신부 Bernart
+        'VC_ZealotWitness_female', 'Confessor_Chaos', 'Confessor_Death'},                     # 시스터 주쓰 · 고해사제들
+}
+MISLABELLED = {  # GUID -> who really speaks: the file says Stella, the game shows Bernart's portrait
+    '787e56a8-9823-4fe7-9f4c-9ad3c2a3bb77': 'DLC4_Bernart', 'bc240dd1-be92-4a6f-85dd-36e950a9a6fd': 'DLC4_Bernart',
 }
 
 FIRST_SCENES = ('Ch3/Chasm/UlfarPrison', 'Ch3/CommorraghStreets/UlfarWhatTheHell')
@@ -50,15 +57,15 @@ def stage(speaker, path, english):
 
 
 def role(group, speaker, path, english):
-    """`stage` for every group: Sisters and priests have one manner each, whoever they talk to."""
+    """`stage` for every group: Sisters and each named priest have one manner, whoever they talk to."""
     if group == 'astartes':
         return stage(speaker, path, english) if speaker in GROUPS['astartes'] else 'other'  # RTKO-50 line of a nameless marine
     if group == 'sororitas':
         return 'sister'
-    return 'hieronymus' if speaker in HIERONYMUS else 'chaplain' if speaker in CHAPLAIN else 'priest'
+    return next((k for k, names in PRIESTS.items() if speaker in names), 'priest')
 
 
-Line = collections.namedtuple('Line', 'id group speaker stage scope person scene english korean')
+Line = collections.namedtuple('Line', 'id group speaker stage scope person scene english korean source')  # source = chunk group
 
 
 def unnamed():
@@ -100,11 +107,12 @@ def lines(groups, with_unnamed=False):
             if len(p) != 2 or p[0] not in src or p[0] not in keys:
                 continue
             (speaker, english), gid, path = src[p[0]], keys[p[0]], paths.get(p[0], '')
+            speaker = MISLABELLED.get(gid, speaker)
             group, person, same, scope = extra.get(gid, ('', '', '', 'solo'))
             if speaker in group_of:
                 group, same = group_of[speaker], speaker
             if group in groups:
-                found[gid] = Line(gid, group, speaker, role(group, same, path, english), scope, person, path, english, p[1])
+                found[gid] = Line(gid, group, speaker, role(group, same, path, english), scope, person, path, english, p[1], g)
     return list(found.values())
 
 
