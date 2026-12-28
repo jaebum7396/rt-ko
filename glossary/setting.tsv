@@ -204,6 +204,8 @@ Daemon Engine	데몬 엔진	setting|community|high
 Tisiphone Orsellio	티시포네 오셀리오	setting|translit|mid
 Phton IV	프톤 IV	setting|translit|low
 Confessor Adalbert	고해사제 아달베르트	setting|translit|mid
+Confessor	고해사제	setting|meaning|high|고해신부 · "고해 사제"로 쓰지 않음(2026-12-28 전체 통일)
+Confessors	고해사제	setting|meaning|high|위와 같음
 Cinerus Maleficum	시네루스 말레피쿰	setting|translit|low
 Chaos Space Marine	카오스 스페이스 마린	setting|community|high
 Bloodstained Proselytes	피로 물든 개종자들	setting|translated|mid
