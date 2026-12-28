@@ -10,6 +10,7 @@ A share is never written twice: new lines get the next number, and a later share
 review.tsv (lines fixed by hand or in review) wins over every share.
 stages.tsv: GUID, stage, note. Who the line is spoken to, read from its scene; without a row the rule in variant_common decides.
 run/ holds the English text: never commit it.
+When the standard text changes later, tools/variant_sync.py lists the lines to look at again (seen.tsv).
 """
 from __future__ import annotations
 import collections, concurrent.futures as cf, os, re, signal, subprocess, sys, time
@@ -17,6 +18,7 @@ import collections, concurrent.futures as cf, os, re, signal, subprocess, sys, t
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import variant_common  # noqa: E402
 from variant_common import ROOT, W, tags  # noqa: E402
+from variant_sync import record  # noqa: E402
 
 V = os.path.join(W, 'variants', 'haebyeong')
 BRIEF = os.path.join(ROOT, 'tools', 'variant_brief_haebyeong.md')
@@ -84,6 +86,7 @@ def new_shares(rows, again=None):
         with open(os.path.join(d, 'brief.md'), 'w', encoding='utf-8') as f:
             f.write(brief)
         print(name, len(part), collections.Counter(r.stage for r, _ in part).most_common())
+    record('haebyeong', {r.id: r.korean for r, _ in rows})
     print('lines', len(rows), 'shares', n)
 
 
@@ -145,6 +148,8 @@ OLD = r'자네|[가-힣](?:(?<!자기)네|걸세|일세|나니|노라|느니라|
 NEVER = (r'쌔끼|똥(?!구멍)|오줌|배설|대변|소변|항문|사정하|정액|성교|섹스|좆|자지|보지(?=[는를가에])|포신|삽입|'
          r'황근출|무모칠|박철곤|마철두|톤톤정|변왕추|김평걸|손수잘|조조팔|대갈똘빡|쾌흥태|견쌍섭|곽말풍|진떡팔|이육구|하사날')
 POLITE = ('superior', 'ally', 'reverent')   # 다나까 to the Rogue Trader (or the daemon); every other stage speaks down
+B = ''.join(chr(c) for c in range(0xAC00, 0xD7A4) if (c - 0xAC00) % 28 == 17)   # syllables that end in ㅂ: 합니다, not 아니다 or 하니까
+HIGH = r'[%s]니[다까](?=[.!?…,"\s]|$)|십시오|[아어여해지네데세에까래게돼와워봐줘]요(?=[.!?…,"\s]|$)' % B
 
 
 def check(names):
@@ -160,7 +165,7 @@ def check(names):
         say, was = next(variants(speech(t))), next(variants(speech(r.korean)))
         plain = lambda s: re.sub(r'[^가-힣A-Za-z0-9 ]', ' ', s).split()  # noqa: E731
         kept = sum(w in plain(new) for w in plain(old)) / max(len(plain(old)), 1)
-        high = bool(re.search(r'[가-힣]니[다까](?=[.!?…,"\s]|$)|십시오|[아어여해지네데세에까래게돼와워봐줘]요(?=[.!?…,"\s]|$)', say))
+        high = bool(re.search(HIGH, say))
         found = [('태그', '')] * (tags(t) != tags(r.korean))
         found += [('이름', x) for x in lost_terms(t, r.korean, r.english, terms) if x.replace(' 형제', ' 해병') not in new]
         found += [('숫자', x) for x in sorted(set(re.findall(r'\d+', old)) - set(re.findall(r'\d+', new)))]

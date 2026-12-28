@@ -94,3 +94,7 @@
    - 번역은 `run_astra.py --jobs 4`로 돌린다. 한 계정에서 한꺼번에 응답을 받는 것은 8개 안팎이고, 더 띄우면 `429 Too Many Requests`로 10분씩 함께 멈춘다(다른 작업의 codex도 같이 멈춘다).
    - 묶음마다 줄거리 · 호칭 · 낱말 메모를 `glossary/<묶음 앞머리>.notes.md`(예: `u172.notes.md`)에 적으면 지시서에 붙는다. 번역하는 동안 고치면 그 뒤에 시작하는 청크부터 반영된다.
    - check.py는 상태를 바꾸므로 run_astra.py가 끝난 뒤에 돌린다.
+7. 옵션판을 일반판에 맞춘다. 업데이트가 아니라 검수로 일반판 문장을 고쳤을 때도 같다.
+   - `variant_sync.py haebyeong` → 이 판을 쓴 뒤 일반판이 달라진 줄(바뀐 곳 · 영어 · 일반판 · 이 판의 글)과 아직 이 판에 없는 줄 수. 볼 줄이 있으면 종료 코드가 1이라 릴리스 전 확인으로 쓴다.
+   - 고칠 줄은 `work/variants/haebyeong/review.tsv`에 적고 `variant_haebyeong.py --collect`. 목록을 다 보았으면 `variant_sync.py haebyeong --accept`로 지금 일반판을 기준(`seen.tsv`)으로 적는다.
+   - 새 줄은 `variant_haebyeong.py`(몫 나누기) → `--run` → `--check` → `--collect`. 누구에게 하는 말인지는 장면을 읽고 `stages.tsv`에 적는다. `overlay.tsv`는 `--collect`가 다시 쓰므로 손으로 고치지 않는다.
