@@ -11,12 +11,12 @@ Galvanic Therapy	갈바닉 요법	dlc4|메타외과의 기술 · 뜻으로 정�
 Risk Category	위험 등급	dlc4|메타외과의 효과 · 뜻으로 정함
 Risk Assessment	위험 평가	dlc4|메타외과의 기술 · 뜻으로 정함
 Sedative Discharge	진정 방전	dlc4|메타외과의 기술 · 뜻으로 정함
-Neural Misfire	신경 오발	dlc4|메타외과의 효과 · 뜻으로 정함
+Neural Misfire	신경 오작동	dlc4|메타외과의 효과 · 뜻으로 정함
 Neuromuscular Block	신경근 차단	dlc4|메타외과의 효과 · 뜻으로 정함
 Tissue Harvest	조직 채취	dlc4|메타외과의 기술 · 뜻으로 정함
 Unscheduled Surgery	예정에 없던 수술	dlc4|메타외과의 기술 · 뜻으로 정함
 Riot in the Ward	병동의 폭동	dlc4|메타외과의 효과 · 뜻으로 정함
-Case History	병력	dlc4|메타외과의 효과 · 뜻으로 정함
+Case History	진료 기록	dlc4|메타외과의 효과 · 뜻으로 정함
 Frail Vessel	연약한 그릇	dlc4|헬드레이크 효과 · 뜻으로 정함
 Eye of the Storm	폭풍의 눈	dlc4|헬드레이크 효과 · 뜻으로 정함
 Ruinous Presence	파멸의 존재감	dlc4|헬드레이크 효과 · 뜻으로 정함
@@ -94,7 +94,7 @@ Gift of the Imperium	제국의 선물	dlc4|검 이름 · 뜻으로 정함
 Might of the Imperium	제국의 위세	dlc4|검 이름 · 뜻으로 정함
 Condemning Shot	단죄의 사격	dlc4|콘뎀너 볼트건 기술 · 뜻으로 정함
 Sigil of Condemnation	단죄의 인장	dlc4|콘뎀너 볼트건 효과 · 뜻으로 정함
-Projectile Redirection	투사체 전향	dlc4|용어집 항목 · 뜻으로 정함
+Projectile Redirection	투사체 굴절	dlc4|용어집 항목 · 뜻으로 정함
 Familiar	사역마	dlc4|지금 패치 표기 · 뜻으로 정함
 Overloaded Servos	과부하 서보	dlc4|함선 기술 · 뜻으로 정함
 Reverberation	잔향	dlc4|함선 기술 · 뜻으로 정함
@@ -117,7 +117,7 @@ Generator Damage	발전기 손상	dlc4|우주전 상태 · 지금 패치 Warp Dr
 Hymn of Wrath	분노의 찬가	dlc4|아젠타 효과 · 지금 패치 War Hymn = 전쟁 찬가와 맞춤
 Quagmire of Despair	절망의 수렁	dlc4|효과 이름 · 뜻으로 정함
 Undying	불멸	dlc4|키벨라 광기 효과 · 지금 패치 Undying One = 불멸자와 맞춤
-Unliving	비생	dlc4|키벨라 광기 효과 · 불멸과 짝 · 뜻으로 정함
+Unliving	망자	dlc4|키벨라가 노리는 적에게 붙는 표식("죽은 목숨"이라는 뜻) · 뜻으로 정함
 Core focus	주요 특화	dlc4|지금 패치 아키타입 설명 표기
 Hospitalant	구호 수도사	dlc4|지금 패치 표기
 Holo-Field Projector	홀로 필드 투사기	dlc4|지금 패치 Holo-Field = 홀로 필드

@@ -1,0 +1,445 @@
+1	<u>(에오건의 {g|Encyclopedia:CharacterLevel}캐릭터 레벨{/g} / 10)</u>
+2	<u>(에오건의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 10%)</u>
+3	에오건이 즉시 {g|f:ad5bda1047bf4e4dafa278f87d07c5ad}위치 에너지{/g} +{uip|Stacks|43b9835a66b34ecb9741aac1f13fc96c}중첩을 얻지만, {g|Encyclopedia:HitPoints}체력{/g}을 −{uip|Cost|43b9835a66b34ecb9741aac1f13fc96c} 잃습니다.
+4	이 손에 든 둔기가 주는 피해가 +30% 증가합니다.
+5	마누스 콘툰덴스
+6	이 효과가 제거될 때까지 왼쪽 삽입부의 {g|Encyclopedia:AugmentsFullGlossary}신체 보강물{/g}이 비활성화됩니다.
+7	환상통
+8	스텔라가 {g|Encyclopedia:FireDamage}화염 피해{/g}를 입을 때마다, {g|f:53da287e9101424fa65b564370b6ea44}어둠 상태{/g}가 아니라면 1{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:2953865e786c4044b96de885bc8cc418}환상통{/g}에 시달려 이 {g|Encyclopedia:AugmentsFullGlossary}신체 보강물{/g}이 오작동합니다.
+9	이 캐릭터는 전장의 호러를 모두 볼 수 있습니다. 일부 호러는 다른 캐릭터에게 보이지 않으며, 다른 캐릭터는 이들과 상호작용할 수도 없습니다.\n숨겨진 호러를 하나 처치할 때마다 이 캐릭터는 원동력 +{uip|Momentum|be14fe58992746fc985f3cad55ce02e0}, 행동력 +<b>1</b>을 얻고 이번 턴에 추가로 한 번 공격할 수 있습니다. 캐릭터의 턴 종료 시 이 호러들은 사라지며, 처치하지 못한 호러 하나당 전투 종료 시까지 {g|f:050a7f5518c94d918d0b937d1a3dcf30}가시지 않는 두려움{/g}에 시달립니다.
+10	계시
+11	이 데몬들과 상호작용하는 대상은 {name}뿐입니다.
+12	"보이오? 그대도 보이오? 내 머릿속에서 나가! 나가라고!"
+13	<u>(모든 능력치 보너스 중 가장 높은 값)</u>
+14	"저, 저것들이 실재하는 것이오?"
+15	중첩마다 결의가 −<b>1</b>, 모든 능력치가 −<b>5</b> 감소합니다.
+16	가시지 않는 두려움
+17	나만의 악몽
+18	"나약함은 용납하지 않겠소. 패배도 받아들이지 않겠소..."
+19	<u>(캐릭터 레벨 / 10)</u> (최소 1)
+20	캐릭터가 전투 종료 시까지 {g|f:6ee2594fc5d2437689e49d9683221bd3}두 번 재어라{/g} +{uip|Stacks|a6e0e8e281754eaca516bb95e6a9933c}중첩을 얻습니다.
+21	실수는 없다
+22	<u>(최대 체력의 3%)</u> (최소 1)
+23	캐릭터가 판정에 실패하면 다시 굴립니다. 이 효과의 중첩이 −<b>1</b> 제거되며, 직접 피해를 {uip|Damage|6ee2594fc5d2437689e49d9683221bd3} 입습니다. 각 판정은 한 번만 다시 굴릴 수 있습니다.
+24	두 번 재어라
+25	"안 돼... 그 고통은... 다시는 안 돼."
+26	<u>(잃은 체력 15%당 1)</u>
+27	<b>1</b>라운드 동안 {name}에게 들어오는 모든 피해가 절반으로 감소합니다. 이 효과가 끝나면 중상을 {uip|Traumas|10c621946e0f42c28207cf2c3425a2c6}개 입습니다.
+28	고통을 뚫고
+29	기적술사는 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 통해 힘을 발휘합니다. 각 {g|f:25ad946b76504c7c9636bf090604b013}후광 성향{/g}마다 발휘할 수 있는 효과가 다르며, {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 분출할 때마다 그중 하나가 무작위로 선택됩니다.\n{g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}으로 아군에게 영향을 주거나, {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}로 적에게 영향을 줄 수 있습니다. 둘 중 하나를 사용하면 두 능력 모두 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 적용됩니다.
+30	후광 분출
+31	<i>이 {g|Encyclopedia:Ability}능력{/g}은 추가로 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Cost|0a082390814b4300b9478b8d05ebc933} 소모하며, 기적술사의 체력이 부족하면 사용할 수 없습니다.</i>\n기적술사가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 방출하여 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안의 적에게 {g|f:25ad946b76504c7c9636bf090604b013}후광 성향{/g}에 따른 효과 중 하나를 무작위로 적용합니다.\n기적술사의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 높을수록 이 능력의 효과가 강해집니다.
+32	후광 분출: 저주
+33	기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 <b>4</b>가지 성향 중 하나를 띠며, 성향에 따라 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g} 시 발휘하는 효과가 결정됩니다.\n-<indent=5%>{g|f:a295984819cf4810941db2a426d06c78}작열{/g}</indent>\n-<indent=5%>{g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}</indent>\n-<indent=5%>{g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}</indent>\n-<indent=5%>{g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}</indent>\n{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용하면, {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향이 해당 능력의 계통에 맞는 성향으로 바뀝니다. 해당 계통에 맞는 성향이 없으면 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향은 {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}이 됩니다.
+34	후광 성향
+35	기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 항상 기적술사를 둘러싸며, {g|f:25ad946b76504c7c9636bf090604b013}후광 성향{/g}에 따라 아군과 적 모두에게 영향을 줍니다.\n{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 기본 반경은 <b>1</b>칸이며, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 <b>1</b>, <b>5</b>, <b>15</b>에 도달할 때마다 +<b>1</b>칸 증가합니다.
+36	후광
+37	<u>({g|Encyclopedia:MaxWounds}최대 체력{/g}의 5%)</u>
+38	<i>이 {g|Encyclopedia:Ability}능력{/g}은 추가로 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Cost|0a082390814b4300b9478b8d05ebc933} 소모하며, 기적술사의 체력이 부족하면 사용할 수 없습니다.</i>\n기적술사가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 방출하여 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안의 아군에게 {g|f:25ad946b76504c7c9636bf090604b013}후광 성향{/g}에 따른 효과를 무작위로 적용합니다.\n기적술사의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 높을수록 이 효과가 강해집니다.
+39	후광 분출: 축복
+40	파멸적인 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 <b>3</b>가지 성향 중 하나를 띱니다.\n-<indent=5%>{g|f:a295984819cf4810941db2a426d06c78}작열{/g}</indent>\n-<indent=5%>{g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}</indent>\n-<indent=5%>{g|f:07f64a43df76401e96773ec5a6941a14}왜곡{/g}</indent>
+41	기적술사는 신황제께서 내리시는 희귀한 축복입니다. 이들은 신황제의 힘이 육신을 타고 흐르는 살아 있는 통로입니다. 그분의 빛이 이들을 통해 뿜어져 나와 찬란한 후광으로 기적술사를 감쌉니다. 신황제께서는 이들을 통해 신성한 불길로 제국의 적을 징벌하고, 충복들에게 찰나의 미래를 보여 주십니다. 하지만 필멸자의 육신은 그토록 강대한 힘을 감당하기 어려워, 이들은 선물의 대가로 극심한 고통을 치릅니다. 에클레시아키에게 모든 기적술사는 값을 매길 수 없는 성유물입니다.
+42	이 캐릭터가 사용하는 모든 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}은 <b>10</b>% 확률로 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으키며, 캐릭터의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +1 높은 것으로 계산됩니다.
+43	기적술사
+44	스텔라의 타고난 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}은 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}입니다.
+45	타고난 후광: 작열
+46	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 3)</u>
+47	착용자가 {g|Encyclopedia:WarhammerStrength}근력{/g} +{uip|Bonus|416ad21144b64bf3aa23f813ac5ce97a}을 얻습니다.
+48	내면의 힘
+49	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}을 바꿀 수 없습니다.
+50	내면의 안정
+51	{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}을 제외한 다른 성향으로 무작위로 바뀝니다. {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향을 바꿀 수 없는 상태에서는 사용할 수 없습니다.
+52	내면의 동요
+53	{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}으로 바뀝니다. {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향을 바꿀 수 없는 상태에서는 사용할 수 없습니다.
+54	기적술사가 {g|f:3be049992fac40748be5f5874e3baf09}내면의 동요{/g}를 잃고 대신 {g|f:ae714c344cfc4b8bbeb9d1b5c498d10b}내면의 예지{/g}를 얻습니다.
+55	내면의 예지
+56	{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}로 바뀝니다. {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향을 바꿀 수 없는 상태에서는 사용할 수 없습니다.
+57	기적술사가 {g|f:3be049992fac40748be5f5874e3baf09}내면의 동요{/g}를 잃고 대신 {g|f:2232e9f2b49943efbc8037c1578ed2ea}내면의 격노{/g}를 얻습니다.
+58	내면의 격노
+59	{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}로 바뀝니다. {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향을 바꿀 수 없는 상태에서는 사용할 수 없습니다.
+60	기적술사가 {g|f:3be049992fac40748be5f5874e3baf09}내면의 동요{/g}를 잃고 대신 {g|f:a0828a620fcb4ed3977d77e7f2fc77c4}내면의 열의{/g}를 얻습니다.
+61	내면의 열의
+62	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 3)</u>
+63	<u>(2 × {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
+64	{g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}가 데몬, 제노스, 사이커, 내비게이터에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|861d54d2692d40659389d706a277e492}% 증가하며, 이들이 이 능력에 맞서 수행하는 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 −{uip|DC|861d54d2692d40659389d706a277e492} {g|Encyclopedia:Penalty}불이익{/g}이 적용됩니다.
+65	흉물을 살려 두지 말라
+66	기적술사가 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태여도 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 유지됩니다. 매 {g|Encyclopedia:Round}라운드{/g} 종료 시 자동으로 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을 사용합니다.
+67	신성한 개입
+68	{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 반경을 정할 때 {g|Encyclopedia:VeilThickness}베일 손상{/g}을 실제보다 <b>3</b> 높게 계산합니다.
+69	그분의 빛이 비치게 하소서
+70	<u>(8 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+71	기적술사는 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 반경에 따라 다음 {g|Encyclopedia:Characteristic}능력치{/g}가 +{uip|Stat|c1165fb06760416685b67b09fb60056b} 증가합니다.\n-<indent=5%>반경이 <b>2</b>이면 {g|Encyclopedia:WarhammerToughness}강인함{/g}</indent>\n-<indent=5%>반경이 <b>3</b>이면 {g|Encyclopedia:WarhammerPerception}지각{/g}</indent>\n-<indent=5%>반경이 <b>4</b>이면 {g|Encyclopedia:WarhammerWillpower}의지력{/g}</indent>
+72	등불
+73	<u>(1 + {g|Encyclopedia:PsyRating}사이 등급{/g} / 2)</u>
+74	사이커가 공격형 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때, 해당 능력의 계통과 일치하는 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에 있으면 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +{uip|PR|c39c2620d35e4632afdf9b998ee8ca89} 높은 것으로 효과를 계산합니다. {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g} 성향의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서는 이 {g|Encyclopedia:Bonus}보너스{/g}가 −<b>1</b> 감소합니다.
+75	공명하는 후광
+76	기적술사 자신을 제외한 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 대상이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다, 그 대상이 아군이면 기적술사가 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을, 적이면 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}를 사용합니다.
+77	메아리
+78	이 대상은 기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 영향을 받습니다.
+79	후광에 닿음
+80	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
+81	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 처음 실패한 {g|Encyclopedia:Test}판정{/g} {uip|Rerolls|4195eb3a67ca46539d3076c21e293cd7}개를 한 번씩 다시 시도합니다. 중첩되지 않습니다.
+82	그분의 섭리에 이끌려
+83	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
+84	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 {g|Encyclopedia:Lethality}치명적인{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 입어도 {uip|Chance|92e384ecd0494750b8cfe40ad4a3f1fe}% 확률로 {g|Encyclopedia:HitPoints}체력{/g} <b>1</b>을 남기고 전투를 계속합니다. 중첩되지 않습니다.
+85	믿는 자는 멸망하지 않으리라
+86	이 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g}하면 다음 {g|Encyclopedia:Ability}능력{/g} 중 하나가 발동합니다.\n-<indent=5%>{g|f:fa7112688c8042f08902e8472a0a9630}부정한 자를 정화하라{/g}: 적에게 {g|Encyclopedia:MentalDamage}정신 피해{/g}를 줍니다.</indent>\n-<indent=5%>{g|f:15907e00a6e6414e81390323368a2272}보고 경외하라{/g}: 적에게 {g|Encyclopedia:PerplexedEffect}당혹{/g}을 부여합니다.</indent>\n-<indent=5%>{g|f:4195eb3a67ca46539d3076c21e293cd7}그분의 섭리에 이끌려{/g}: 아군이 실패한 {g|Encyclopedia:Test}판정{/g}을 다시 시도할 수 있습니다.</indent>\n-<indent=5%>{g|f:92e384ecd0494750b8cfe40ad4a3f1fe}믿는 자는 멸망하지 않으리라{/g}: 아군이 {g|Encyclopedia:Lethality}치명적인{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 입어도 일정 확률로 {g|Encyclopedia:HitPoints}체력{/g} <b>1</b>을 남기고 생존합니다.</indent>
+87	예언의 후광
+88	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+89	<u>(15 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+90	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적에게 <u>({uip|Min|fa7112688c8042f08902e8472a0a9630}~{uip|Max|fa7112688c8042f08902e8472a0a9630})</u>의 {g|Encyclopedia:MentalDamage}정신 피해{/g}를 줍니다.
+91	부정한 자를 정화하라
+92	{g|Encyclopedia:CharacterLevel}<u>캐릭터 레벨</u>{/g}
+93	<u>({g|Encyclopedia:PsyRating}사이 등급{/g} / 2)</u> (최소 1)
+94	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적은 −{uip|DC|15907e00a6e6414e81390323368a2272} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 <b>2</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:PerplexedEffect}당혹{/g} +{uip|Stacks|15907e00a6e6414e81390323368a2272}중첩을 받습니다.
+95	보고 경외하라
+96	소유자의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 다음 효과 중 하나가 무작위로 발동합니다.\n-<indent=5%>적에게 {g|Encyclopedia:MentalDamage}정신 피해{/g}를 줍니다.</indent>\n-<indent=5%>적에게 {g|Encyclopedia:PerplexedEffect}당혹{/g}을 부여합니다.</indent>\n-<indent=5%>아군이 실패한 {g|Encyclopedia:Test}판정{/g}을 다시 시도할 수 있습니다.</indent>
+97	파멸적인 예언의 후광
+98	소유자의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 다음 효과 중 하나가 무작위로 발동합니다.\n-<indent=5%>적에게 {g|Encyclopedia:FireDamage}화염 피해{/g}를 줍니다.</indent>\n-<indent=5%>적에게 {g|Encyclopedia:BlindedEffect}실명{/g}을 부여합니다.</indent>\n-<indent=5%>아군에게 추가 화염 {g|Encyclopedia:DamageGlossary}피해{/g}를 부여합니다.</indent>
+99	파멸적인 작열의 후광
+100	소유자의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 다음 효과 중 하나가 무작위로 발동합니다.\n-<indent=5%>적에게 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.</indent>\n-<indent=5%>적에게 {g|Encyclopedia:StaggeredEffect}비틀거림{/g}을 부여합니다.</indent>\n-<indent=5%>아군에게 {g|Encyclopedia:Characteristic}능력치{/g} {g|Encyclopedia:Bonus}보너스{/g}를 부여합니다.</indent>
+101	파멸적인 왜곡의 후광
+102	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+103	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 무기 공격 시 {g|Encyclopedia:DamageGlossary}피해{/g}의 +{uip|Damage|15170f5425d24dd6831c0fc32ea57f17}%만큼 추가 {g|Encyclopedia:FireDamage}화염 피해{/g}를 줍니다. 중첩되지 않습니다.
+104	분노를 불태우라
+105	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+106	<u>(15 + 5 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+107	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 {g|Encyclopedia:FireDamage}화염 피해{/g}를 입을 때마다 {g|Encyclopedia:TemporaryWounds}임시 체력{/g} +{uip|THP|d5048e6201384a48b022edff19ce7f4d}을 얻고, 받는 화염 {g|Encyclopedia:DamageGlossary}피해{/g}가 −{uip|DamageResist|d5048e6201384a48b022edff19ce7f4d}% 감소합니다. 중첩되지 않습니다.
+108	불로 정화될지어다!
+109	이 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g}하면 다음 {g|Encyclopedia:Ability}능력{/g} 중 하나가 발동합니다.\n-<indent=5%>{g|f:2fecc9af9ecd4aaa84509e4cf86bf7f7}이단자를 불태워라{/g}: 적에게 {g|Encyclopedia:FireDamage}화염 피해{/g}를 줍니다.</indent>\n-<indent=5%>{g|f:a99470b1e10d4e35bda12cc998aeb05d}신앙에 눈멀다{/g}: 적에게 {g|Encyclopedia:BlindedEffect}실명{/g}을 부여합니다.</indent>\n-<indent=5%>{g|f:15170f5425d24dd6831c0fc32ea57f17}분노를 불태우라{/g}: 아군의 무기 공격에 추가 화염 {g|Encyclopedia:DamageGlossary}피해{/g}를 부여합니다.</indent>\n-<indent=5%>{g|f:d5048e6201384a48b022edff19ce7f4d}불로 정화될지어다!{/g}: 아군이 받는 화염 피해를 줄이고, 화염 피해를 입을 때마다 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}을 부여합니다.</indent>
+110	작열의 후광
+111	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 5)</u>
+112	<u>(15 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+113	<u>(25 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+114	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적에게 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} {uip|Pen|2fecc9af9ecd4aaa84509e4cf86bf7f7}%로 <u>({uip|Min|2fecc9af9ecd4aaa84509e4cf86bf7f7}~{uip|Max|2fecc9af9ecd4aaa84509e4cf86bf7f7})</u>의 {g|Encyclopedia:FireDamage}화염 피해{/g}를 줍니다.
+115	이단자를 불태워라
+116	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적은 −{uip|DC|a99470b1e10d4e35bda12cc998aeb05d} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerPerception}지각{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 {uip|Range|a99470b1e10d4e35bda12cc998aeb05d}{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:BlindedEffect}실명{/g} 상태가 됩니다.
+117	신앙에 눈멀다
+118	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
+119	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 다른 아군을 대상으로 {g|Encyclopedia:Ability}능력{/g}, 소모품 또는 공격을 사용할 때마다 <b>1</b>라운드 동안 {g|Encyclopedia:Deflection}피해 감소{/g} +{uip|THP|976cf783a04e485cbe54256c8cf1a23a}을 얻습니다. 중첩됩니다.
+120	섬김 속에 기뻐할지어다
+121	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
+122	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 최대 {uip|Count|6c801ba1e96240e781e951f53b1b7ec4}회 반격할 수 있습니다({g|Encyclopedia:MeleeAttacksGlossary}근접 사거리{/g}에서도 원거리 무기로 반격할 수 있습니다). 중첩되지 않습니다.
+123	복수는 그분의 것
+124	이 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g}하면 다음 {g|Encyclopedia:Ability}능력{/g} 중 하나가 발동합니다.\n-<indent=5%>{g|f:458cfde549d74c24a962e355c8fc87b4}돌연변이를 죽여라{/g}: 적에게 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.</indent>\n-<indent=5%>{g|f:7c4692a4409c4feeacf1fa38212dd15d}물러가라!{/g}: 적을 멀리 이동시킵니다.</indent>\n-<indent=5%>{g|f:976cf783a04e485cbe54256c8cf1a23a}섬김 속에 기뻐할지어다{/g}: 아군이 다른 아군을 대상으로 행동하면 {g|Encyclopedia:Deflection}피해 감소{/g}를 부여합니다.</indent>\n-<indent=5%>{g|f:6c801ba1e96240e781e951f53b1b7ec4}복수는 그분의 것{/g}: 아군에게 반격을 부여합니다.</indent>
+125	정화의 후광
+126	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+127	<u>(15 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+128	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적에게 <u>({uip|Min|458cfde549d74c24a962e355c8fc87b4}~{uip|Max|458cfde549d74c24a962e355c8fc87b4})</u>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.
+129	돌연변이를 죽여라
+130	{g|Encyclopedia:CharacterLevel}<u>캐릭터 레벨</u>{/g}
+131	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
+132	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적은 −{uip|DC|7c4692a4409c4feeacf1fa38212dd15d} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 기적술사에게서 {uip|Range|7c4692a4409c4feeacf1fa38212dd15d}칸 멀어지도록 강제 이동하며, 이동 중 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발합니다.
+133	물러가라!
+134	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+135	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군의 각 {g|Encyclopedia:Characteristic}능력치{/g}가 +<u>(<b>1</b>~{uip|Max|6f73b37ad56a477c921158a941d0ead3})</u> 증가합니다. 중첩되지 않습니다.
+136	신황제의 은총
+137	{g|Encyclopedia:PsyRating}<u>사이 등급</u>{/g}
+138	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 아군은 {g|Encyclopedia:MovementPoints}이동력{/g} +{uip|MP|828bc46b0e7d4637a5f52d098bf7c44e}을 얻으며, 위협받는 구역에서 이동해도 추가 이동력을 소모하지 않습니다. 중첩되지 않습니다.
+139	그분의 뜻에 실려
+140	이 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}을 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g}하면 다음 {g|Encyclopedia:Ability}능력{/g} 중 하나가 발동합니다.\n-<indent=5%>{g|f:bb1194ced73d4fbba7ce4e71cd9f113a}감당할 수 없는 계시{/g}: 적에게 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.</indent>\n-<indent=5%>{g|f:ffe38138016f40ddacba3210f5090946}그분 앞에 전율하라!{/g}: 적에게 {g|Encyclopedia:StaggeredEffect}비틀거림{/g}을 부여합니다.</indent>\n-<indent=5%>{g|f:6f73b37ad56a477c921158a941d0ead3}신황제의 은총{/g}: 아군에게 {g|Encyclopedia:Characteristic}능력치{/g} {g|Encyclopedia:Bonus}보너스{/g}를 부여합니다.</indent>\n-<indent=5%>{g|f:828bc46b0e7d4637a5f52d098bf7c44e}그분의 뜻에 실려{/g}: 아군에게 추가 {g|Encyclopedia:MovementPoints}이동력{/g}을 부여하고, 위협받는 구역에서 이동해도 추가 이동력을 소모하지 않게 합니다.</indent>
+141	왜곡의 후광
+142	<u>(10 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+143	<u>(15 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+144	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적에게 <u>({uip|Min|bb1194ced73d4fbba7ce4e71cd9f113a}~{uip|Max|bb1194ced73d4fbba7ce4e71cd9f113a})</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+145	감당할 수 없는 계시
+146	{g|Encyclopedia:CharacterLevel}<u>캐릭터 레벨</u>{/g}
+147	<u>({g|Encyclopedia:PsyRating}사이 등급{/g} / 2)</u> (최소 1)
+148	{g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 모든 적은 −{uip|DC|ffe38138016f40ddacba3210f5090946} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 {uip|Stacks|ffe38138016f40ddacba3210f5090946}{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 됩니다.
+149	그분 앞에 전율하라!
+150	이 대상이 받는 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 −<b>15</b>% 감소합니다.
+151	이 대상이 받는 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 +<b>25</b>% 증가합니다.
+152	이 대상이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>10</b>% 증가합니다.
+153	이 대상의 {g|Encyclopedia:WarhammerPerception}지각{/g}이 +<b>5</b> 증가합니다.
+154	이 대상이 {g|Encyclopedia:Resolve}결의{/g} +<b>2</b>를 얻습니다.
+155	이 대상의 {g|Encyclopedia:WarhammerToughness}강인함{/g}이 −<b>10</b> 감소합니다.
+156	스텔라가 받을 {g|Encyclopedia:DamageGlossary}피해{/g}의 <b>10</b>%가 {name}에게 대신 들어갑니다.
+157	이 대상의 {g|Encyclopedia:WarhammerToughness}강인함{/g}이 −<b>40</b>, {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>3</b> 감소합니다.\n이 효과는 외과의가 제거할 수 있습니다.
+158	집행관 홀트의 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 −<b>15</b> 감소합니다.
+159	{name}에게 배후자에게서 받는 {g|Encyclopedia:DamageGlossary}피해{/g} −<b>10</b>% 감소, 배후자에게 주는 피해 +<b>10</b>% 증가 효과가 적용됩니다.
+160	{name}에게 배후자에게서 받는 {g|Encyclopedia:DamageGlossary}피해{/g} +<b>10</b>% 증가, 배후자에게 주는 피해 −<b>10</b>% 감소 효과가 적용됩니다.
+161	이 대상은 배후자가 부여하는 강제 이동 효과에 면역이 됩니다.
+162	이 대상이 내비게이터 능력으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>10</b>% 증가합니다.
+163	이 대상의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}이 +<b>5</b> 증가합니다.
+164	{g|f:36ba72c4e65641d8b41b81ae6c3104ec}거부된 죽음{/g}을 사용하면 에오건은 전투 종료 시까지 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태인 아군 한 명당 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 +<b>10</b> 증가합니다.
+165	{g|f:eee557ad43424730967029f9b661ef1e}오만의 목소리{/g}를 사용한 후, 자이가 받는 {g|f:1203ee29bd66493c9d1eee6f4ee1c989}광란의 목소리{/g}의 지속 시간이 전투 종료 시까지에서 <b>2</b>{g|Encyclopedia:Round}라운드{/g}로 바뀝니다.
+166	{g|f:1203ee29bd66493c9d1eee6f4ee1c989}광란의 목소리{/g}가 추가로 자이의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}을 −<b>50</b>% 감소시킵니다.
+167	이 효과의 중첩마다 대상의 {g|Encyclopedia:WarhammerToughness}강인함{/g}이 −<b>10</b>, {g|Encyclopedia:MovementPoints}이동력{/g}이 −<b>1</b> 감소합니다. 최대 <b>3</b>회 중첩됩니다.\n<b>2</b>중첩 이하일 때는 아무 구급상자로나 제거할 수 있습니다.\n<b>3</b>중첩일 때는 {g|f:5cb792047d8945f8beba608d6f8a828e}외과의 구급상자{/g}, {g|f:a676f7b14cf445159680c73184e2aaea}피부 패치{/g}, {g|f:a1ef13863d0245c6956f84c46f105dcb}해몬쿨루스의 주사기{/g}, {g|f:4158054f16214c129f2bca3167f892f6}구호 수도사 구급상자{/g} 같은 특수 의료 장비로만 제거할 수 있습니다.
+168	잔류 신경 가스
+169	이 대상이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −<b>10</b>% 감소합니다.
+170	이 대상이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>10</b>% 증가합니다.
+171	데몬이 힘을 완전히 되찾으면, 이 대상은 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 강제로 광기 {g|Encyclopedia:Ability}능력{/g}을 사용합니다.
+172	스텔라의 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}가 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하면 대부분의 데몬은 즉사합니다.\n특별히 강력한 대상은 영향을 받지 않습니다.
+173	사이버 마스티프는 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}로 {g|Encyclopedia:DamageGlossary}피해{/g}를 받지 않습니다.
+174	천둥 사냥개
+175	광신도가 대상에게 {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}을 사용하면, 사이버 마스티프는 {g|Encyclopedia:CareerOverseerGlossary}오버시어{/g}가 해당 대상에게 {g|f:3311f1213a1e452c874ce2cde5c03f59}체포해!{/g}를 사용한 것처럼 행동합니다. 사이버 마스티프의 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하면 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}도 발동합니다.
+176	천둥 추격
+177	<u>(5 × 사이커의 {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+178	이 대상이 원거리 공격으로 받는 피해가 −{uip|damage|33d15c5d884f40699fda6656d56973c4}% 감소합니다.
+179	<u>({g|Encyclopedia:CareerMarksmanGlossary}솔져{/g}에게 {g|f:8a4b29ac74844767b20a236f44ac02ee}신속한 학살{/g} {g|Encyclopedia:Talent}재능{/g}이 있으면 2, 없으면 3)</u>
+180	중첩마다 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} +<b>10</b>, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g} +<b>5</b>%, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g} +<b>1</b>%를 얻습니다.
+181	광신도가 사슬을 휘둘러 사거리 <b>3칸</b>, <b>90도</b> 부채꼴 범위를 휩씁니다. 범위 안의 모든 대상은 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} {uip|ArmorPenetration|5ecf1025b34a426ba73422683ae0331d}%로 <u>({uip|MinDamage|5ecf1025b34a426ba73422683ae0331d}~{uip|MaxDamage|5ecf1025b34a426ba73422683ae0331d})</u>의 {g|Encyclopedia:ImpactDamage}충돌 피해{/g}를 받으며, −{uip|TestDifficulty|5ecf1025b34a426ba73422683ae0331d} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerAgility}민첩{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 됩니다. 이 공격은 {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다.
+182	사슬 휩쓸기
+183	<u>({g|Encyclopedia:SkillAthletics}운동{/g} / 10)</u>
+184	<u>({g|Encyclopedia:SkillAthletics}운동{/g} / 5)</u>
+185	<u>(10 + {g|Encyclopedia:WarhammerStrength}근력{/g} / 2)</u>
+186	<u>광신도의 {g|Encyclopedia:CharacterLevel}캐릭터 레벨{/g}</u>
+187	다음 {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{unit_stat|WarhammerWeaponSkill}% 증가하고, 경로상의 첫 대상을 관통하며 피해를 주고 그 주위에 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 발동시킵니다.
+188	집중 투척
+189	광신도 주위 {unit_stat|WarhammerWillpower|bonus}칸 이내의 적은 −{uip|CharacterLevel|bd0a5ba0e44d42858361ad9ee384d12a} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 모든 {g|Encyclopedia:MovementPoints}이동력{/g}을 소모해 광신도에게 다가갑니다.\n데몬은 이 {g|Encyclopedia:Test}판정{/g}에 항상 실패합니다.
+190	와서 심판받아라!
+191	<u>광신도의 {g|Encyclopedia:CharacterLevel}캐릭터 레벨{/g}</u>
+192	광신도가 주위 반경 <b>1칸</b> 안의 모든 대상을 향해 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 사용합니다.\n이후 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 각 대상 주위에서도 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 발동하여 반경 <b>1칸</b> 안의 모든 대상을 공격하며, 새로운 대상에게 명중할 때마다 같은 과정이 반복됩니다. 각 대상에게는 한 번만 명중할 수 있습니다.
+193	분쇄
+194	광신도가 인접한 칸을 지정해 그 칸에 대상이 있으면 무기 {g|Encyclopedia:DamageGlossary}피해{/g}의 <b>50</b>%를 주고, 해당 방향으로 뻗는 폭 <b>1칸</b>, 길이 {unit_stat|WarhammerStrength|bonus}칸의 직선 안에 있는 모든 대상에게 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g} 피해를 줍니다.\n이 공격은 {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다.
+195	충격파
+196	<u>({g|Encyclopedia:SkillAthletics}운동{/g} / 3)</u>
+197	광신도는 사슬에 매단 둔기로 이단자와 제노스에게 신황제의 심판을 내리는 열렬한 투사입니다. 이 무기로 근접 공격을 가할 때마다 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 터져 나와 적과 아군을 가리지 않고 대상에 인접한 모두를 타격하며, {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태인 대상에게는 두 배의 피해를 줍니다.\n광신도는 적을 한데 모아 넘어뜨린 뒤 한꺼번에 짓뭉갭니다. {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}으로 무기를 던져 명중한 대상마다 이동력을 회복하고, {g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}으로 피해를 준 모든 적이 자신을 노리게 하며, 그 적의 수에 따라 받는 피해가 감소합니다.\n주요 특화: 둔기, 범위 피해, 적 모으기와 넘어뜨리기, 도발과 받는 피해 감소, 이동력 회복, {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g}.
+198	광신도
+199	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 광신도는 자신이 {g|Encyclopedia:DamageGlossary}피해를 준{/g} 모든 적의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 됩니다. 이 적 하나당 광신도가 받는 피해가 −{uip|ReducedDamage|21e2339722d642f2b1d8a6ffa23f78ee}% 감소합니다.
+200	열정
+201	<u>({g|Encyclopedia:SkillCarouse}해독력{/g} / 10)</u>
+202	광신도가 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 할 때마다, 공격한 칸의 상하좌우로 인접한 칸에 있는 모든 대상은 주 표적이 받은 피해의 {uip|TwoHandedDamage|4ca34993d30e42589dd6a49fc33ff253}%에 +{uip|BonusDamage|4ca34993d30e42589dd6a49fc33ff253}을 더한 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다.\n둔기가 필요합니다. {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태인 대상은 이 {g|Encyclopedia:Ability}능력{/g}으로 두 배의 피해를 받습니다.
+203	천둥의 메아리
+204	<u>(한손 무기는 ({g|Encyclopedia:WarhammerStrength}근력{/g} / 5), 양손 무기는 (근력 / 3))</u>
+205	<u>(한손 무기는 5, 양손 무기는 10)</u>
+206	광신도가 {unit_stat|WarhammerStrength|bonus}칸 이내의 지정한 칸으로 무기를 던집니다. 경로상의 첫 대상은 무기 {g|Encyclopedia:DamageGlossary}피해{/g}를 받으며, 그 주위에 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 발동합니다.\n이후 무기가 광신도의 손으로 돌아오고, {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 포함해 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상 하나당 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>1</b> 회복합니다.\n둔기가 필요합니다.
+207	광신의 투척
+208	{g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 광신도의 아군에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −{uip|DamageReduction|ec5367b993f34f4089108600cf1de06f}% 감소합니다.
+209	단련된 천둥
+210	<u>(광신도의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} / 2)</u>
+211	{g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 대각선으로 인접한 칸에도 영향을 줍니다.\n{g|Encyclopedia:Ability}능력{/g}이 직선 범위에 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 주는 경우에는 적용되지 않습니다.
+212	퍼지는 메아리
+213	{g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 사용한 후, 광신도는 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 이 능력이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 모든 적을 통과해 이동할 수 있습니다.
+214	대열을 꿰뚫고
+215	광신도 자신도 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}로 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다. 이때마다 전투 종료 시까지 무기 피해가 +<b>3</b>% 증가하며, 최대 +<b>30</b>%까지 증가합니다.
+216	필요한 희생
+217	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}가 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 적을 향한 모든 공격의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +{uip|CritChanceBonus|dc820d01b02447549d14cf0d7ae70376}% 증가합니다.
+218	벼락 맞은 자
+219	<u>(광신도의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} {g|Encyclopedia:Bonus}보너스{/g} + {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스)</u>
+220	지식 {g|Encyclopedia:Skills}기술{/g}에 따라 {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 증가합니다.\n-<indent=5%>인간에게 +{uip|HumansDamage|c9933653ad7f4631a7b4b72d234b002c}%</indent>\n-<indent=5%>데몬에게 +{uip|DaemonsDamage|c9933653ad7f4631a7b4b72d234b002c}%</indent>\n-<indent=5%>제노스에게 +{uip|XenosDamage|c9933653ad7f4631a7b4b72d234b002c}%</indent>\n{g|f:b570db66450c48538b079e32a3049a58}이단을 모르는 자{/g}가 있으면 데몬과 제노스를 상대로 받는 {g|Encyclopedia:Bonus}보너스{/g}는 최소 +<b>50</b>%입니다.
+221	지식은 빗나가지 않는다
+222	<u>(지식(제국) / 3)</u>
+223	<u>(지식(워프) / 3)</u>
+224	<u>(지식(제노스) / 3)</u>
+225	광신도가 양손에 각각 둔기를 들고 있으면, {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}으로 두 무기를 동시에 던지며 각 무기는 각자의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
+226	두 배의 열성
+227	광신도는 {g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}의 영향을 받는 적 하나당 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g} +<b>3</b>%를 얻습니다.
+228	덤비게 두어라
+229	{g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}의 영향을 받는 적 하나당 광신도가 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −{uip|OldBonus|3e335d75ebd4493c82b7455a446859ff}% 대신 −{uip|NewBonus|3e335d75ebd4493c82b7455a446859ff}% 감소합니다.
+230	축복받은 열정
+231	<u>(5 + {g|Encyclopedia:SkillCarouse}해독력{/g} / 5)</u>
+232	<u>({g|Encyclopedia:SkillCarouse}해독력{/g} / 10)</u>
+233	둔기를 장착한 광신도는 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:BlockChance}방패 막기{/g} +{unit_stat|WarhammerWeaponSkill|bonus}%를 얻습니다. 양손에 각각 둔기를 들면 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배가 됩니다.
+234	해머가 보우하신다
+235	양손 둔기를 장착하면, 광신도가 {g|Encyclopedia:HitPoints}체력{/g}이 가득 찬 대상에게 주는 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +{uip|CritDamageBonus|78664783f73c424280e3cc59a98fff43}% 증가합니다.
+236	꺾이지 않는 자를 부숴라
+237	<u>({g|Encyclopedia:SkillAthletics}운동{/g} / 2)</u>
+238	{g|f:9fd4fbefb64d41e194245fd940cc13d9}집중 투척{/g}이 추가로 전투 종료 시까지 대상의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 −{uip|ArmorLowered|c1f94b8ecdc84416ab6125eb2f4b9f2d}% 감소시킵니다.
+239	분쇄 투척
+240	<u>({g|Encyclopedia:WarhammerStrength}근력{/g} / 3)</u>
+241	{g|f:9fd4fbefb64d41e194245fd940cc13d9}집중 투척{/g}이 {g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}의 사거리를 +<b>2</b>칸 증가시킵니다.
+242	긴 사슬
+243	{g|f:1de6126f0cfc404691f49f43d19cc22f}충격파{/g}의 주 표적이 앞으로 최대 <b>5</b>칸 {g|Encyclopedia:PushGlossary}밀려납니다{/g}. 대상이 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태라면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|DamageIncrease|423ce21358c9445ba998160ec030fb0b}% 증가합니다.
+244	완력
+245	<u>(광신도의 {g|Encyclopedia:WarhammerStrength}근력{/g} / 3)</u>
+246	{g|f:1de6126f0cfc404691f49f43d19cc22f}충격파{/g}가 대상의 좌우로 같은 간격만큼 떨어진 직선 <b>2</b>개의 칸에도 영향을 줍니다.
+247	삼중 천둥
+248	{g|f:0994bb2bd5a942de8df25e8476ecf73e}분쇄{/g}가 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 적은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:Deflection}피해 감소{/g}가 −<b>1</b>, {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 −{uip|ArmorDecrease|9420f57718684bbbbeac556847bb157b}% 감소합니다.
+249	무너진 방어
+250	<u>광신도의 {g|Encyclopedia:WarhammerStrength}근력{/g} {g|Encyclopedia:Bonus}보너스{/g}</u>
+251	{g|f:0994bb2bd5a942de8df25e8476ecf73e}분쇄{/g}가 {g|Encyclopedia:SlowedEffect}감속{/g}, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 또는 {g|Encyclopedia:Stun}기절{/g} 상태인 모든 대상에게 추가로 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:StaggeredEffect}비틀거림{/g}을 부여합니다.
+252	짓누르는 무게
+253	{g|f:bf7ae08a8fdf4132ada27388339fcf89}사슬 휩쓸기{/g}의 부채꼴 범위가 <b>90도</b>에서 <b>180도</b>로 넓어집니다.
+254	대휩쓸기
+255	{g|f:bf7ae08a8fdf4132ada27388339fcf89}사슬 휩쓸기{/g}에 대한 {g|Encyclopedia:WarhammerAgility}민첩{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공한 대상은 전투 종료 시까지 {g|Encyclopedia:FatiguedEffect}피로{/g} +<b>1</b>중첩을 받습니다.
+256	서서히 무너뜨려라
+257	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안, {g|f:83ba6c3c742242889a5e7e466f0fe5d5}와서 심판받아라!{/g}에 대한 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패한 적을 향한 광신도의 다음 공격은 반드시 {g|Encyclopedia:HitSequenceGlossary}명중{/g}합니다.
+258	심판을 피할 자 없다
+259	{g|f:83ba6c3c742242889a5e7e466f0fe5d5}와서 심판받아라!{/g}에 대한 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패한 적은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 광신도를 향한 무기 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}할 때마다 반드시 한 번 다시 굴려야 합니다.
+260	흔들리는 손
+261	광신도의 지식 {g|Encyclopedia:Skills}기술{/g}은 {g|Encyclopedia:WarhammerIntelligence}지능{/g} 대신 {g|Encyclopedia:WarhammerWillpower}의지력{/g}을 기반으로 합니다.
+262	이성보다 신앙
+263	깨달은 분노
+264	지식 {g|Encyclopedia:Skills}기술{/g}에 따라 광신도의 무기 공격이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 증가합니다.\n-<indent=5%>인간에게 +{uip|HumanDamage|1fd772792c1745efbf8fa32d822b1c12}%</indent>\n-<indent=5%>데몬에게 +{uip|DaemonDamage|1fd772792c1745efbf8fa32d822b1c12}%</indent>\n-<indent=5%>제노스에게 +{uip|XenosDamage|1fd772792c1745efbf8fa32d822b1c12}%</indent>\n{g|f:b570db66450c48538b079e32a3049a58}이단을 모르는 자{/g}가 있으면 데몬과 제노스를 상대로 받는 {g|Encyclopedia:Bonus}보너스{/g}는 최소 +<b>20</b>%입니다.
+265	<u>(지식(제국) / 5)</u>
+266	<u>(지식(워프) / 5)</u>
+267	<u>(지식(제노스) / 5)</u>
+268	{g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상 하나당 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>1</b> 대신 +<b>3</b> 회복합니다.
+269	이단자를 사냥하라
+270	<b>사슬 풀린 징벌</b>이 활성화된 동안 광신도는 한 칸 이동할 때마다 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 5%만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다. 자신의 {g|Encyclopedia:Turn}턴{/g}이 끝나면 광신도의 최대 {g|Encyclopedia:MovementPoints}이동력{/g}이 {unit_stat|WarhammerWillpower|bonus}으로 감소합니다.
+271	이 {g|Encyclopedia:Ability}능력{/g}을 사용하면 광신도는 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 <b>사슬 풀린 징벌</b> +{unit_stat|WarhammerWillpower|bonus}중첩을 얻고, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}가 제거됩니다.\n광신도가 즉시 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}으로 인접한 모든 대상에게 무기 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고 {g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}를 발동시킵니다. 이 공격은 중첩을 소모하지 않습니다.\n자신의 턴 종료 시까지 광신도는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다. 적과 인접한 칸에 진입할 때마다 중첩을 −<b>1</b> 소모하고 다시 범위 공격을 합니다.\n양손 무기는 범위 공격마다 추가 피해를 +{unit_stat|WarhammerWeaponSkill|bonus} 주며, 무기 세트에 무기가 두 개 있으면 각 범위 공격을 두 번 수행합니다. 광신도는 모든 중첩을 소모할 때까지 무기 세트를 바꿀 수 없습니다.\n광신도의 단일 대상 무기 공격은 반드시 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하며, 남은 중첩을 전부 소모하고 소모한 중첩마다 주는 피해가 +<b>50</b>% 증가합니다.
+272	사슬 풀린 징벌
+273	{g|f:4bf7221574a34794ba30f3e816b5ec1e}사슬 풀린 징벌{/g} 도중 {g|Encyclopedia:MovementPoints}이동력{/g}을 1 소모할 때마다, 광신도는 전투 종료 시까지 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:BlockChance}방패 막기{/g} +<b>2</b>%를 얻습니다.
+274	사슬 풀린 징벌 (강화 I)
+275	{g|Encyclopedia:AreaOfEffect}범위 공격{/g}의 최대 {g|Encyclopedia:DamageGlossary}피해{/g}가 한손 무기는 +<b>25</b>%, 양손 무기는 +<b>50</b>% 증가합니다.
+276	사슬 풀린 징벌 (강화 II)
+277	{g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{unit_stat|WarhammerStrength|bonus} 줍니다. 또한 대형 대상(크기가 <b>2×2</b>칸 이상)을 제외한 적을 <b>1</b>칸 {g|Encyclopedia:PushGlossary}밀쳐냅니다{/g}.
+278	사슬 풀린 징벌 (강화 III)
+279	{g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 광신도의 아군에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주지 않습니다.
+280	사슬 풀린 징벌 (강화 IV)
+281	사용자가 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g} +<b>30</b>을 얻습니다. 대상의 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|61998fd36b714968b58b4af0b8a9ac03} 회복시키고, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}을 제거합니다.
+282	청종자의 연고
+283	청종자의 의식에 따라 축성한 붕대와 기름입니다. 붕대를 감기 전에 상처에 기름을 바르고 신황제께 바치는 기도문을 읊으십시오.
+284	<u>(12 + {g|Encyclopedia:SkillMedicae}의술{/g} / 5)</u>
+285	{g|f:02bbec6a7773452290ef100df8b4e74b}설계자의 길{/g}이 활성화되어 있으면 우랄론은 {g|f:2bc161a3ab8f4377acfb7b317cc790d2}길의 변화{/g} +<b>9</b>중첩을 추가로 얻습니다.\n그렇지 않으면 파티가 모든 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 잃고, 우랄론이 잃은 원동력만큼 {g|Encyclopedia:HitPoints}체력{/g}을 회복합니다.\n! 전투당 1회만 사용할 수 있습니다.
+286	변화하는 색채의 약병
+287	"오, 주인이시여. 제 손을 이끄시고 불경한 자들에게 더 큰 파멸을 내리소서."
+288	착용자가 끈의 매듭을 세며 황제께 기도합니다. 이 능력에는 다른 효과가 없습니다.\n현재 개수: {uip|Knots|a596a5856b234f299bc450eff4f57b51}.
+289	매듭 세기
+290	착용자가 끈을 착용한 이후 처치한 적의 수
+291	끈의 매듭
+292	착용자가 적을 처치할 때마다 개수가 +<b>1</b> 증가합니다.\n현재 개수: {uip|Knots|a596a5856b234f299bc450eff4f57b51}.\n착용을 해제하면 개수가 <b>0</b>으로 초기화됩니다.
+293	진혼의 끈
+294	애도해 줄 이 없는 영혼 하나마다 매듭 하나를 묶습니다. 청종자들은 이런 끈을 손가락에 감고 다니며, 그 끈은 짧은 법이 거의 없습니다.
+295	신성한 육신 심문을 받았습니다.
+296	당신은 베르나르트 바티스를 제네토르 함선에서 죽도록 내버려 두었습니다.
+297	당신은 베르나르트 바티스를 살려 주었습니다.
+298	당신의 행동으로 스텔라는 기적술사의 길이 어떤 것인지 혼란스러워졌습니다.
+299	당신은 스텔라와 함께 안전하게 건널 방법을 찾지 못했습니다.
+300	당신은 살아남아 자유로워지려는 의지가 희미하게 남아 있던 스텔라의 형상을 파괴했습니다.
+301	당신은 스텔라와 함께 불타는 빛을 통과하지 않았습니다.
+302	당신은 스텔라가 홀로 시련에 맞서도록 내버려 두지 않았습니다.
+303	당신은 스텔라가 걷는 길이 신황제를 섬기는 길이라고 설득하려 했습니다.
+304	당신은 스텔라가 신황제께서 혐오하시는 괴물이라고 설득하려 했습니다.
+305	당신은 스텔라의 운명이 오직 스텔라 자신의 것이라고 설득하려 했습니다.
+306	당신은 스텔라에게 연민을 보이지 않았습니다.
+307	당신은 신황제의 이름으로 고통을 겪는 일이 필요하다는 생각을 스텔라에게 심어 주지 않았습니다.
+308	당신은 스텔라에게 힘을 과시하지 않았습니다.
+309	당신은 안드리스를 영창자로 선택했습니다.
+310	당신은 루스를 영창자로 선택했습니다.
+311	당신의 명으로 의심을 품은 이들은 신앙의 사슬 형벌을 면했습니다.
+312	당신은 믿음 없는 자들에게 신앙의 사슬 대신 홀 천장에 매다는 형벌을 내리도록 명령했습니다.
+313	당신은 테프를 영창자로 선택했습니다.
+314	당신은 그로울을 살려 주었습니다.
+315	당신은 타락한 기적술사의 뛰는 심장을 먹어 루시우스의 불경한 의식을 완성했습니다.
+316	당신은 타락한 기적술사 루시우스를 죽였습니다.
+317	당신은 홀트의 의지를 꺾었습니다.
+318	생사와 관계없이 병사 그렐은 보이드 하운드를 떠났습니다.
+319	당신은 병사 그렐을 보이드 하운드에 남겨 두었습니다.
+320	당신은 금서에서 데몬의 칭호를 읽었습니다.
+321	태피스트리의 직조자의 진명 일부가 당신의 의식에 영원히 새겨졌습니다.
+322	당신은 사슬에 묶인 낭독자를 풀어 주었습니다.
+323	당신은 사슬에 묶인 낭독자를 죽였습니다.
+324	당신은 교도 송곳을 죽였습니다.
+325	당신은 낭독자가 사슬에 묶인 채 썩어 가도록 내버려 두었습니다.
+326	당신은 교도 송곳을 살려 두었습니다.
+327	당신은 붙잡혀 있던 낭독자들을 기함으로 데려갔습니다.
+328	스피릿 스톤은 당신의 손에 파괴되었습니다.
+329	당신은 엔진시어 자그레우스-91을 설득해 길을 비키게 했습니다.
+330	행렬에서 길을 잃은 엘다리의 고통받는 영혼들은 당신이 어둠의 군주에게 바친 선물이 되었습니다.
+331	당신은 행렬에서 길을 잃은 엘다리가 이얀덴으로 돌아가도록 도왔습니다.
+332	당신은 행렬에서 길을 잃은 엘다리에게 파멸을 안겼습니다.
+333	당신은 스텔라가 자신의 운명을 더욱 굳게 믿도록 했고, 스텔라는 기적술사의 의로운 불꽃으로 태피스트리의 직조자를 불살랐습니다.
+334	테스트
+335	사역마
+336	투사체 굴절은 시머실드 착용자가 일정 확률로 원거리 공격({g|Encyclopedia:AreaOfEffect}범위 공격{/g} 제외)을 자신에게서 반경 5칸 이내의 무작위 대상에게 굴절시키는 효과입니다. 대상이 없으면 빈 칸으로 굴절시킵니다. 착용자는 굴절시킨 공격으로 피해를 받지 않습니다. {g|Encyclopedia:BurstAttacksGlossary}연사{/g} 공격 중 한 발을 굴절시키면 나머지 탄환도 모두 굴절됩니다.\n굴절된 탄환은 {g|Encyclopedia:DodgeGlossary}회피{/g}하거나 방패로 막을 수 없습니다.
+337	투사체 굴절
+338	스텔라가 장착하면 {g|f:53da287e9101424fa65b564370b6ea44}어둠 상태{/g}일 때 {g|Encyclopedia:PsyRating}사이 등급{/g} +<b>3</b>을 얻고, {g|f:c00ac521d3804e03b9e97c108e572c79}후광 분출{/g} 능력으로 주는 피해가 +<b>30</b>% 증가합니다.
+339	{g|f:2da1103b4cc74dcd8c681a65b988c202}대신 나를 쳐라{/g}가 활성화된 동안 아벨라드에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킨 적을 상대로, 아벨라드가 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 <b>15</b>% 증가하고 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} +<b>25</b>%를 얻으며 {g|Encyclopedia:Deflection}피해 감소{/g}를 <b>2</b> 무시합니다.
+340	집사장의 본분
+341	<u>(2 × ({g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g} + {g|Encyclopedia:WarhammerFellowship}친화력{/g} 보너스))</u>
+342	내비게이터 지팡이의 {g|Encyclopedia:Devastating}파괴적{/g} 속성이 더는 착용자에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주지 않습니다.\n착용자의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +{uip|Armour|b8a1646d04a2400597e49796da5b3fcb}% 증가합니다.
+343	길 잃은 내비게이터의 누더기
+344	<u>({g|Encyclopedia:WarhammerAgility}민첩{/g} / 5)</u>
+345	<u>(15 + 5 × 교조적 등급)</u>
+346	착용자가 {g|Encyclopedia:SkillLoreImperium}지식(제국){/g} +{uip|Bonus|f9664d45079f4862af06c41b8ce21c43}을 얻습니다.\n착용자가 {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 헌신자이면 데몬의 {g|f:9f073e3858ab46dc90e16957a3081e78}현현{/g}으로 인한 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g} 손실과 해로운 효과를 받지 않습니다.\n착용자가 교조적 — 광신자이고 현재 파티에 기적술사가 있으면, 전투 중에는 항상 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 상태로도 취급됩니다.
+347	착용자가 적에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 받을 때마다 {g|Encyclopedia:MovementPoints}이동력{/g} +<b>1</b>을 얻습니다.\n착용자를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼은 적이라면 대신 이동력 +<b>2</b>를 얻습니다.
+348	두꺼운 가죽
+349	착용자는 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 되지 않으며, 아군이 유발하는 모든 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 자동으로 성공합니다.
+350	등 뒤의 눈
+351	착용자가 한 칸 이동할 때마다 다음 둔기 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>1</b> 증가합니다.
+352	뼈 분쇄자
+353	착용자가 한 칸 이동할 때마다 다음 둔기 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>1</b> 증가하고, 해당 공격의 {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 +<b>5</b>% 증가합니다.
+354	순례자의 발걸음
+355	헤카타리 칼날 공격의 치명타 피해가 50% 증가합니다.
+356	착용자가 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g} +<b>35</b>%와 투사체 굴절 +<b>35</b>%를 얻습니다.\n착용자의 무기 세트 중 하나라도 방패가 있으면 장착할 수 없습니다.
+357	시머실드
+358	착용자가 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g} +<b>45</b>%와 투사체 굴절 +<b>45</b>%를 얻습니다.\n착용자의 무기 세트 중 하나라도 방패가 있으면 장착할 수 없습니다.
+359	개량형 시머실드
+360	착용자가 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g} +<b>40</b>%와 투사체 굴절 +<b>40</b>%를 얻습니다.\n이 시머실드는 투사체를 적에게만 굴절시킵니다.\n착용자의 무기 세트 중 하나라도 방패가 있으면 장착할 수 없습니다.
+361	아우터크의 시머실드
+362	<u>(전투 중 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태인 아군 수 × {g|f:780497b04a0944e59cb57e68bb9775c4}페룸 상크툼{/g} 중첩 수)</u>
+363	<u>(10 × 전투 중 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태인 아군 수 × {g|f:780497b04a0944e59cb57e68bb9775c4}페룸 상크툼{/g} 중첩 수)</u>
+364	에오건이 {g|f:36ba72c4e65641d8b41b81ae6c3104ec}거부된 죽음{/g}을 사용할 때마다 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g} +{uip|armor_bonus|4f44fafb10bb4de5a09da1e279391f1f}과 {g|Encyclopedia:Deflection}피해 감소{/g} +{uip|deflection_bonus|4f44fafb10bb4de5a09da1e279391f1f}을 얻습니다.
+365	꺼지지 않는 불씨의 건틀릿
+366	<u>(8 × 남은 {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+367	{g|f:ea13ef3f36c24a36aac92315ced57a4e}고삐를 풀다{/g} 효과를 받는 동안 헤인릭스의 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}이 추가 사이킥 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{uip|dmg|8912341a352b42119f7f6d14b56201be} 줍니다.
+368	심문관의 손아귀
+369	{g|f:d2a9aff84fdf4a1690079ee8e5c47d6f}더없이 절묘한 고통{/g}으로 공격하면 마라자이 자신에게는 항상 {g|Encyclopedia:ToxinEffect}중독{/g} +<b>3</b>단계를 부여하며, 공격 대상에게는 {g|Encyclopedia:DamageGlossary}피해{/g}를 준 경우에만 부여합니다.
+370	절묘한 맹독의 장갑
+371	이제 {g|f:9c78e44bf8ff44a9afff8370c673c9ad}지휘의 목소리{/g}가 적에게도 영향을 주며, 전투 종료 시까지 적의 {g|Encyclopedia:Characteristic}능력치{/g}를 같은 양만큼 감소시킵니다.\n이 효과는 중첩되지 않습니다.
+372	고발의 장갑
+373	{g|f:41068f9b76fc4339a563ffb93755727e}법의 화신{/g}이 활성화된 동안 솔로몬이 적을 처치할 때마다, 모든 아르비테이터 {g|Encyclopedia:Ability}능력{/g}의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 초기화되고 {g|Encyclopedia:ActionPoints}행동력{/g} +<b>1</b>을 얻습니다.
+374	즉결 심판의 건틀릿
+375	<u>({g|Encyclopedia:WarhammerPerception}지각{/g} {g|Encyclopedia:Bonus}보너스{/g} + {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} 보너스)</u>
+376	{g|f:d88b8b337b4e459eb4c052e183c75d68}더는 달아나지 않으리{/g}가 활성화된 동안 이를리엣의 사격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}한 대상은 −{uip|penalty|df70904f1ea44383b835cd9429ccb7a5} {g|Encyclopedia:Penalty}불이익{/g}이 적용되는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 상태가 됩니다. {g|Encyclopedia:Test}판정{/g}에 성공하면 대신 <b>1</b>라운드 동안 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 됩니다.
+377	잠복 사냥의 장갑
+378	{g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}이 아군에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주지 않으며, 대상을 <b>1</b>명 더 관통합니다.
+379	신중한 손
+380	{g|f:e68ac4d106ab4202bcc9f518cbb3b4f2}광신의 투척{/g}이 항상 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g}를 가하며, 대상을 <b>1</b>명 더 관통합니다.
+381	확고한 손
+382	<u>{g|f:64483c496e6d4b02be9bec09895cb706}주인의 축복{/g} 중첩 수</u>
+383	<u>(9 × {g|f:64483c496e6d4b02be9bec09895cb706}주인의 축복{/g} 중첩 수)</u>
+384	이 효과가 중첩될 때마다 대상에게 다음 중 하나가 무작위로 적용되어 기존 효과를 대체합니다.\n-<indent=5%>모든 {g|Encyclopedia:Characteristic}능력치{/g}가 +{uip|9Stacks|64483c496e6d4b02be9bec09895cb706} 증가합니다.</indent>\n-<indent=5%>모든 능력치가 −{uip|9Stacks|64483c496e6d4b02be9bec09895cb706} 감소합니다.</indent>\n-<indent=5%>{g|Encyclopedia:DodgeGlossary}회피{/g}, {g|Encyclopedia:Parry}막기{/g}, 방어도가 +{uip|9Stacks|64483c496e6d4b02be9bec09895cb706}% 증가합니다.</indent>\n-<indent=5%>회피, 막기, 방어도가 −{uip|9Stacks|64483c496e6d4b02be9bec09895cb706}% 감소합니다.</indent>\n-<indent=5%>주는 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 +{uip|9Stacks|64483c496e6d4b02be9bec09895cb706}% 증가합니다.</indent>\n-<indent=5%>받는 워프 피해가 +{uip|9Stacks|64483c496e6d4b02be9bec09895cb706}% 증가합니다.</indent>\n-<indent=5%>{g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:MovementPoints}이동력{/g}이 +{uip|Stacks|64483c496e6d4b02be9bec09895cb706} 증가합니다.</indent>\n-<indent=5%>턴 시작 시 이동력이 −{uip|Stacks|64483c496e6d4b02be9bec09895cb706} 감소합니다.</indent>\n-<indent=5%>아무 효과도 없습니다.</indent>
+385	주인의 축복
+386	착용자가 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 주거나 받을 때마다 {g|f:64483c496e6d4b02be9bec09895cb706}주인의 축복{/g} +<b>1</b>중첩을 얻습니다. 적용될 때마다 효과가 바뀝니다.
+387	착용자의 수류탄 및 유탄 발사기 공격을 적은 {g|Encyclopedia:DodgeGlossary}회피{/g}할 수 없으며, 아군은 항상 회피합니다.
+388	척탄병의 의안
+389	착용자는 {g|f:8e484fd8f43245c9907f84722f8390d6}옴니시아의 시련{/g}의 해로운 효과를 받지 않으며, 이 능력을 사용한 뒤 전투 종료 시까지 {g|Encyclopedia:Stun}기절{/g} 상태인 대상에게 두 배의 피해를 줍니다.
+390	추방자의 두건
+391	주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|res|e8c39b5f9d9441faa1b41799f50b76c6}% 증가합니다.
+392	보스트로야의 격노
+393	<b>기본 방어구 속성</b>: {g|Encyclopedia:Resolve}결의{/g} +<b>3</b>, {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐 효율{/g} −<b>20</b>%.
+394	{g|Encyclopedia:Parry}막기{/g} 또는 {g|Encyclopedia:BlockChance}방패 막기{/g}에 성공하면 착용자가 {g|f:e5dbc7365859487ab4743cc95bcbe8c1}보스트로야의 격노{/g} 중첩을 얻어 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 증가합니다. 최대 <b>5</b>회 중첩됩니다.
+395	보스트로야 모자
+396	적이 착용자 주위 반경 <b>3칸</b> 안에 진입하면 적의 이동이 중단됩니다. 이어서 착용자가 {g|f:4955b43454f6488f82892e166c76c995}돌진{/g}으로 적을 공격하고 그 적의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 됩니다.\n이 효과는 다른 유닛의 {g|Encyclopedia:Turn}턴{/g}에만 작동하며 {g|Encyclopedia:Round}라운드{/g}당 한 번만 발동합니다.
+397	퍼스트본 보초
+398	이 대상은 {g|Encyclopedia:WarhammerAgility}민첩{/g}, {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}, {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}에 +{uip|bonus|b875d877a77b454e9224cbfe15534a17} {g|Encyclopedia:Bonus}보너스{/g}를 받습니다.
+399	솔선수범
+400	<u>(2 × 착용자의 {g|Encyclopedia:Resolve}결의{/g})</u>
+401	착용자가 한 {g|Encyclopedia:Turn}턴{/g}에 첫 적을 처치하면, 반경 <b>3칸</b> 안의 모든 아군이 {g|f:b875d877a77b454e9224cbfe15534a17}솔선수범{/g}을 얻어 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:WarhammerAgility}민첩{/g}, {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}, {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}에 +{uip|bonus|5304f720386d4618b9ba012e5c74b106} {g|Encyclopedia:Bonus}보너스{/g}를 받습니다. 중첩되지 않습니다.
+402	보스트로야 장교 모자
+403	<u>(3 × {g|Encyclopedia:WarhammerFellowship}친화력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
+404	{g|f:4ca34993d30e42589dd6a49fc33ff253}천둥의 메아리{/g}에 맞은 아군은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|f2eab4ec9eca4f8999ea5c535405842c}% 증가합니다. 이 효과는 중첩되지 않습니다.
+405	결집의 메아리
+406	축성된 베일
+407	착용자의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}으로 고정되며 바꿀 수 없습니다.
+408	성 코그나티우스의 예지
+409	착용자의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}로 고정되며 바꿀 수 없습니다.
+410	성 코그나티우스의 격노
+411	착용자의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}로 고정되며 바꿀 수 없습니다.
+412	성 코그나티우스의 열의
+413	착용자의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}으로 고정되며 바꿀 수 없습니다.
+414	성 코그나티우스의 공포
+415	<u>4 + {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급</u>
+416	<u>15 + (3 × {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급)</u>
+417	착용자가 부여하는 {g|Encyclopedia:BurningEffect}화상{/g} 단계가 +{uip|Burning|7399c4f9ce9b4a5d8e5e7fd5395e9f1c} 증가합니다. 착용자의 플레이머 공격과 부여한 모든 화상의 {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 +{uip|Pen|7399c4f9ce9b4a5d8e5e7fd5395e9f1c}% 증가합니다.
+418	<u>({g|Encyclopedia:SkillLoreWarp}지식(워프){/g} / 3)</u>
+419	<u>착용자가 보유한 바이오맨시 계통의 {g|Encyclopedia:Talent}재능{/g}과 능력 수</u>
+420	착용자가 데몬에게 주는 피해가 +{uip|Base|3ea576fc362643c6bad2aa2cfe575b64}% 증가하고, 데몬에게 받는 피해가 −{uip|Base|3ea576fc362643c6bad2aa2cfe575b64}% 감소합니다.\n착용자가 이단심문소의 수행원이면 데몬을 상대로 공격의 기본 피해와 {g|Encyclopedia:Deflection}피해 감소{/g}가 추가로 +{uip|Heinrix|3ea576fc362643c6bad2aa2cfe575b64} 증가합니다.
+421	<u>(9 + {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급)</u>
+422	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신자\n아군의 {g|Encyclopedia:HitPoints}체력{/g}이 회복될 때마다 착용자가 체력을 {uip|Heal|def5bfa5b1a947f6a1764029f06b58f1} 회복합니다.\n착용자의 체력이 회복될 때마다 전투 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 +9 증가합니다.
+423	엘다리가 착용하면, 적이 착용자 주위 반경 <b>2칸</b> 안에 진입할 때마다 그 적은 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 착용자에게서 <b>1</b>칸 {g|Encyclopedia:PushGlossary}밀려납니다{/g}.\n드루카리가 착용하면, 적이 착용자 주위 반경 <b>2칸</b> 안에 진입할 때마다 그 적은 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 착용자 쪽으로 <b>1</b>칸 끌려옵니다.\n이 효과는 다른 유닛의 {g|Encyclopedia:Turn}턴{/g}에만 작동합니다.
+424	갈라진 동족의 부적
+425	<u>(<b>3</b> × {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} {g|Encyclopedia:Bonus}보너스{/g} × {g|f:d20992b37b454b069f093a8c88585e14}분노의 찬가{/g} 중첩 수)</u>
+426	이 대상이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|dmg|d20992b37b454b069f093a8c88585e14}% 증가합니다.
+427	분노의 찬가
+428	{g|f:c451b4a6bc5240128e13bac99ef101fb}피와 신앙으로{/g}가 활성화된 동안 적을 처치하면 {g|f:d20992b37b454b069f093a8c88585e14}분노의 찬가{/g} +<b>1</b>중첩을 얻습니다.\n{g|f:c451b4a6bc5240128e13bac99ef101fb}피와 신앙으로{/g}가 끝나면 {g|f:d20992b37b454b069f093a8c88585e14}분노의 찬가{/g}의 모든 중첩이 제거됩니다.
+429	순교자의 성유물함
+430	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g} × 착용자의 {g|Encyclopedia:BleedingEffect}출혈{/g} 단계 / <b>3</b>)</u>
+431	{g|f:be5daea42edd4452a7e306ef3bcdc116}그저 내비게이터일 뿐{/g}이 활성화된 동안 내비게이터 {g|Encyclopedia:Ability}능력{/g}의 대상이 된 모든 적은 추가 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 {uip|buff|9375a01c698d4a62abcbab7d736fefda} 받습니다. 내비게이터 능력의 대상이 된 모든 아군은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:WarhammerToughness}강인함{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}에 +{uip|buff|9375a01c698d4a62abcbab7d736fefda} {g|Encyclopedia:Bonus}보너스{/g}를 받습니다.
+432	내비게이터의 눈물
+433	착용자가 {g|Encyclopedia:PsyRating}사이 등급{/g} +<b>1</b>을 얻습니다. {g|Encyclopedia:VeilThickness}베일 손상{/g}이 <b>20</b>이면 착용자가 추가로 {g|Encyclopedia:PsyRating}사이 등급{/g} +<b>1</b>을 얻습니다.\n착용자가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 베일 손상이 +<b>1</b> 증가합니다.
+434	오염된 부적
+435	<u>{g|f:7f7d109653f24774939f758d094b8812}다재다능{/g} 중첩 수</u>
+436	{g|f:61ec1e422e7d44c19bdddc90be8c7e94}고삐 풀린 흉포함{/g}의 효과가 <b>2</b>회 더 반복됩니다. {g|f:9395d6c10694470f8c8ea3c74c7e09c7}목을 노려라{/g}로 공격할 때마다 다음 {g|f:9395d6c10694470f8c8ea3c74c7e09c7}목을 노려라{/g} 공격의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|dmg|74115f1432194473b0403b3efddbfe9a} 증가합니다.
+437	늑대의 송곳니
+438	<u>(3 × 착용자의 {g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}에 영향을 받는 적의 수)</u>
+439	착용자의 {g|Encyclopedia:Turn}턴{/g} 종료 시 {g|Encyclopedia:TemporaryWounds}임시 체력{/g} +{uip|THP|f71335f66a784b5cbd37663e772de848}을 얻습니다. 자신의 다음 턴 시작 시 이 {g|Encyclopedia:Bonus}보너스{/g}가 제거됩니다.
+440	의지의 힘
+441	착용자는 {g|f:bde9511b428c4cd9bae433520ee74848}열정{/g}의 영향을 받는 적을 상대로 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g} 굴림에 실패하면 다시 굴립니다.
+442	강자의 의지
+443	착용자가 {g|Encyclopedia:WarhammerWillpower}의지력{/g} +<b>5</b>를 얻습니다.
+444	청종자의 백랍 메달
+445	조잡하게 찍어 낸 주석 장식입니다. 한쪽에는 삐뚤어진 아퀼라가, 다른 쪽에는 죽음을 물리치는 기도문이 겨우 알아볼 수 있을 정도로 새겨져 있습니다. 청종자들은 매일 이 기도문을 되뇌지만, 그 애원에 응답은 없습니다.

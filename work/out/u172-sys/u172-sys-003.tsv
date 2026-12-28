@@ -1,0 +1,451 @@
+1	이 대상에게 적용된 효과의 중첩 수에 따라 서비터가 실시하는 처치가 달라집니다.
+2	위험 등급
+3	<u>효과 발동 기준이 되는 {g|Encyclopedia:HitPoints}체력{/g} 하한값</u>
+4	이 대상의 {g|Encyclopedia:HitPoints}체력{/g}이 최대 체력의 {uip|hp_threshold|8dedc921f1454282bf5d56dd3b7bc2fd}%만큼 감소할 때마다, 메타외과의를 공격한 대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:Stun}기절{/g}하고 <b>30</b>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다. 또한 파티의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −<b>50</b> 감소하며, 메타외과의는 다른 플랫폼으로 이동합니다. 지속 {g|Encyclopedia:DamageGlossary}피해{/g} 효과로도 이 효과가 발동합니다.\n이 대상의 체력이 {uip|hp_value|8dedc921f1454282bf5d56dd3b7bc2fd} 미만으로 떨어지면 이 효과가 다시 발동합니다.
+5	진정 방전
+6	이 대상의 {g|Encyclopedia:HitPoints}체력{/g}이 이 값 미만으로 떨어지면 효과가 발동합니다.
+7	이 대상은 스스로 이동할 수 없으며 강제 이동에 면역입니다. 레일을 따라 다른 플랫폼으로 이동할 때만 위치가 바뀝니다.
+8	레일 위에서
+9	메타외과의가 쓰러진 서비터 <b>2</b>기를 {g|Encyclopedia:HitPoints}체력{/g} {uip|hp|03d55ee9697f4d398e09e2dfd3841b4c}% 상태로 되살립니다.
+10	갈바닉 자극
+11	이 대상은 이 효과를 <b>2</b>중첩 소모하여 {g|f:03d55ee9697f4d398e09e2dfd3841b4c}갈바닉 자극{/g}을 사용할 수 있습니다.
+12	갈바닉 충전
+13	이 대상은 매 {g|Encyclopedia:Turn}턴{/g} 시작 시와 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 받을 때마다 {g|f:457b87afe46a4e1c9903a617f94bdba9}갈바닉 충전{/g}을 +<b>1</b>중첩 얻습니다. {g|f:457b87afe46a4e1c9903a617f94bdba9}갈바닉 충전{/g}을 <b>2</b>중첩 소모하여 {g|f:03d55ee9697f4d398e09e2dfd3841b4c}갈바닉 자극{/g}을 사용할 수 있습니다.
+14	물러서!
+15	이 대상의 {g|Encyclopedia:MovementPoints}이동력{/g}이 +<b>3</b>, {g|Encyclopedia:HitSequenceGlossary}명중률{/g}이 +<b>50</b>%, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 +<b>20</b>% 증가합니다.
+16	전투 시작 시, 이 대상은 모든 적에게 {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}을 +<b>1</b>중첩 부여하고 적의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 −<b>200</b> 감소시킵니다.\n매 {g|Encyclopedia:Round}라운드{/g}에 이 대상에게 처음으로 {g|Encyclopedia:DamageGlossary}피해{/g}를 준 적은 위험 등급을 +<b>1</b>중첩 얻습니다. 매 라운드 종료 시, 이 대상에게서 가장 멀리 있는 적은 위험 등급을 +<b>1</b>중첩 얻습니다.
+17	위험 평가
+18	{g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g} 효과를 받는 대상에게 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 {uip|pct_min|4eff59299977464db2dcf7f2d507d358}%만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다. {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}이 <b>2</b>중첩이면 {g|Encyclopedia:DamageGlossary}피해{/g}가 {uip|pct_mid|4eff59299977464db2dcf7f2d507d358}%로, <b>3</b>중첩이면 {uip|pct_max|4eff59299977464db2dcf7f2d507d358}%로 증가합니다.\n이 {g|Encyclopedia:Ability}능력{/g}은 거리에 관계없이 항상 {g|Encyclopedia:HitSequenceGlossary}명중{/g}합니다.
+19	갈바닉 요법
+20	모든 환자의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>50</b>%, {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +<b>50</b>%, {g|Encyclopedia:HitSequenceGlossary}명중률{/g}이 +<b>50</b>% 증가합니다. <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 지속됩니다.
+21	병동의 폭동
+22	전투 시작 시, 이 대상에게 {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}이 +<b>2</b>중첩 부여됩니다.
+23	진료 기록
+24	이 대상은 <b>15</b>% 확률로 자신의 {g|Encyclopedia:Turn}턴{/g}을 건너뜁니다. 불공정 난이도에서는 이 효과가 적용되지 않습니다.
+25	신경 오작동
+26	대상은 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:ActionPoints}행동력{/g}을 <b>2</b>보다 많이 보유할 수 없습니다.
+27	신경근 차단
+28	대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 상태가 됩니다.
+29	구속
+30	대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:96ad7240db0446838c58e7869bc5f5ec}마취됨{/g} 상태가 됩니다.
+31	마취
+32	대상은 행동하거나 이동할 수 없습니다. 대상이 {g|Encyclopedia:DamageGlossary}피해{/g}를 받으면 이 효과가 해제됩니다.
+33	마취됨
+34	대상의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 {uip|maxHP|b96100597bd641abaa5f018fa8cfbe6f}%만큼 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
+35	조직 채취
+36	{uip|chance|82123737882648d5b923b74414df8579}% 확률로 무작위 {g|Encyclopedia:Traumas}중상{/g}을 입히고 대상을 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태로 만듭니다.
+37	예정에 없던 수술
+38	메타외과의의 절개도
+39	불타는 블루 호러
+40	불타는 핑크 호러
+41	불타는 스크리머
+42	베일플레임 격류
+43	이 대상은 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이므로 헬드레이크의 베일플레이머로부터 안전합니다.
+44	헬드레이크는 전장을 선회하며 매 {g|Encyclopedia:Round}라운드{/g} 종료 시 새로운 위치로 이동합니다. 베일플레이머 공격은 {g|Encyclopedia:DetailsOfTheCoverGlossary}완전 엄폐{/g}를 관통하지 못하며, 그 뒤에 숨은 대상은 {g|Encyclopedia:DamageGlossary}피해{/g}를 받지 않습니다.
+45	선회하는 포식자
+46	베일플레이머
+47	베일플레임 분사
+48	파멸의 날개
+49	헬드레이크
+50	헬드레이크로부터 <b>2</b>칸 이내에 있는 대상은 헬드레이크에게 받는 {g|Encyclopedia:FireDamage}화염 피해{/g}가 −<b>50</b>% 감소합니다.
+51	폭풍의 눈
+52	위치 변경
+53	헬드레이크는 자신의 {g|Encyclopedia:Turn}턴{/g}에 {g|f:3e7d82e2c9aa4f8cb93e27dc5c945c34}베일플레임 격류{/g} 1회를 포함해 여러 번 공격하며, {g|Encyclopedia:MaxWounds}최대 체력{/g}의 <b>33</b>%를 잃을 때마다 다른 모든 적에게 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 부여합니다.\n이곳은 축성된 장소이므로 {g|f:dae6eee49f724219bc48089d2415326f}베일플레임 분사{/g}는 기본 {g|Encyclopedia:DamageGlossary}피해{/g}의 {uip|StreamDamage|6ad975d6bd484ee4a8bef7cd3a28b16f}%만 줍니다.\n헬드레이크는 모든 워프 피해를 <b>50</b>%만 받으며, {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}에 면역입니다.
+54	이 값은 선택한 게임 난이도 설정에 따라 결정됩니다.
+55	이 대상은 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g}물이 없는 위험 구역에 있습니다!\n현재 헬드레이크의 베일플레이머 {g|Encyclopedia:AreaOfEffect}효과 범위{/g} 안에 있습니다.
+56	이 대상이 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>100</b>% 증가합니다.
+57	연약한 그릇
+58	헬드레이크는 죽을 때까지 전투에 카오스 지원군을 계속 소환합니다.
+59	파멸의 존재감
+60	헬드레이크는 이번 {g|Encyclopedia:Round}라운드{/g}에 {g|f:3e7d82e2c9aa4f8cb93e27dc5c945c34}베일플레임 격류{/g}를 사용할 수 있습니다.
+61	치솟는 베일플레임
+62	태피스트리의 직조자
+63	이 대상은 공격 대상의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}와 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시합니다.
+64	비물질 타격
+65	분신이 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>75</b>% 증가합니다.\n전투에 분신이 하나라도 남아 있으면 태피스트리의 직조자가 받는 피해가 −<b>75</b>% 감소합니다.\n이 대상은 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시 {g|f:e93a7f5fb7e644aab9532a5088189306}반영의 유희{/g}를 사용합니다.\n태피스트리의 직조자에게 공격을 <b>3</b>회 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면 태피스트리의 직조자와 모든 분신의 {g|Encyclopedia:HitPoints}체력{/g}이 드러나고, 본체가 {g|f:e93a7f5fb7e644aab9532a5088189306}반영의 유희{/g}를 사용하며, 각 분신은 다음에 피해를 받으면 죽습니다.\n태피스트리의 직조자의 체력이 처음으로 <b>50</b>% 미만으로 떨어지면 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 얻고, 모든 체력을 다시 숨기며, 분신이 <b>2</b>개가 될 때까지 소환한 뒤 {g|f:e93a7f5fb7e644aab9532a5088189306}반영의 유희{/g}를 사용합니다. 태피스트리의 직조자에게 공격을 <b>3</b>회 더 명중시키면 체력이 다시 드러납니다.
+66	수많은 가면
+67	태피스트리의 직조자가 죽으면 모든 분신도 쓰러집니다.
+68	거짓 가면
+69	파티의 {g|Encyclopedia:MovementPoints}이동력{/g}이 1{g|Encyclopedia:Round}라운드{/g} 동안 −<b>4</b> 감소합니다.
+70	운명의 족쇄
+71	대상으로부터 <b>4</b>칸 이내에 있는 대상의 모든 아군은 −<b>30</b> {g|Encyclopedia:Penalty}불이익{/g}을 받는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:Stun}기절{/g}합니다. 대상 본인은 영향을 받지 않습니다.
+72	광기의 만화경
+73	대상으로부터 <b>8</b>칸 이내에 있는 대상의 모든 아군은 대상을 향해 최대 <b>3</b>칸 강제 이동합니다.
+74	기만의 실
+75	반경 3칸 내의 대상을 최대 4명까지 연쇄 공격하여 각각 {uip|total_damage|f88685c3731f40c080b450dc268855e0}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
+76	이 대상은 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시 분신과 위치를 바꿉니다.
+77	반영의 유희
+78	이 대상의 {g|Encyclopedia:HitSequenceGlossary}명중률{/g}이 −<b>10</b>% 감소합니다.
+79	이 대상이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>15</b>% 증가합니다.
+80	이 대상의 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g} 확률이 −<b>10</b>% 감소합니다.
+81	이 대상의 {g|Encyclopedia:WarhammerIntelligence}지능{/g}이 −<b>10</b> 감소합니다.
+82	{g|f:c451b4a6bc5240128e13bac99ef101fb}피와 신앙으로{/g}가 활성화된 동안, 시스터 아젠타는 자신의 {g|Encyclopedia:Turn}턴{/g}에 처음 <b>2</b>회 공격으로 인한 {g|Encyclopedia:DamageGlossary}피해{/g}를 받지 않습니다. 이 효과는 {g|Encyclopedia:ExtraTurn}추가 턴{/g}에는 발동하지 않습니다. 단, {g|Encyclopedia:HeroicAct}영웅적 행동{/g}이나 {g|Encyclopedia:CareerLeaderGlossary}오피서{/g}의 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g}으로 얻은 추가 턴은 예외입니다.
+83	그분의 은총으로
+84	이 효과의 중첩마다 이 대상의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 +<b>3</b>, 방어도가 +<b>3</b>%, 주는 피해가 +<b>5</b>% 증가합니다. <b>2</b>중첩마다 {g|Encyclopedia:Deflection}피해 감소{/g}도 +<b>1</b> 증가합니다.
+85	피에 취함
+86	이 효과가 활성화된 동안, 데몬은 매 {g|Encyclopedia:Turn}턴{/g}에 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 +<b>1</b>회 추가로 합니다.
+87	강철의 공물
+88	데몬이 부여한 지속 피해 효과가 두 배의 피해를 줍니다.
+89	고통의 공물
+90	데몬은 적을 죽일 때마다 {g|f:a5439107077d4d54ba51dca5e74773d5}피에 취함{/g}을 +<b>1</b>중첩 얻습니다.\n{g|f:a5439107077d4d54ba51dca5e74773d5}피에 취함{/g}이 일정 중첩에 도달하면 데몬은 다음 효과를 얻습니다.\n-<indent=5%><b>2</b>중첩: {g|f:2651db33d60d4662b62cf7298ecd1b5a}불의 공물{/g}</indent>\n-<indent=5%><b>4</b>중첩: {g|f:319a0edce44e4d89a1f92fabc04b38dd}고통의 공물{/g}</indent>\n-<indent=5%><b>6</b>중첩: {g|f:51b91ebb5040401eb089d955768f71be}강철의 공물{/g}</indent>
+91	피의 갈증
+92	이 데몬은 <b>2</b>{g|Encyclopedia:Round}라운드{/g} 동안 지속되는 {g|Encyclopedia:BurningEffect}화상{/g} 구역을 만듭니다. 이 구역에 들어가거나 효과가 적용될 때 구역 안에 있는 대상은 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} <b>20</b>%가 적용된 <u>(14~20)</u>의 {g|Encyclopedia:FireDamage}화염 피해{/g}를 받고, <b>3</b>라운드 동안 화상 (<b>6</b>) 상태가 됩니다.
+93	불의 공물
+94	이 대상은 공격 후에도 {g|Encyclopedia:MovementPoints}이동력{/g}을 사용할 수 있습니다. 한 {g|Encyclopedia:Turn}턴{/g}에 처음으로 함교 {g|Encyclopedia:CareerLeaderGlossary}장교{/g}를 죽이면 추가 공격을 얻고 이동력을 회복합니다.
+95	집요한 사냥
+96	스텔라는 영구적으로 {g|f:53da287e9101424fa65b564370b6ea44}어둠 상태{/g}에 빠져 벗어날 수 없습니다.
+97	완전히 부서진 자
+98	이 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 −<b>3</b> 감소하지만, {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}이 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이나 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으키지 않습니다.\n이 대상이 받는 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 −<b>60</b>% 감소합니다.\n이 대상이 데몬이면 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 −{uip|StatPen|98a5d6ce73594da8bf7c7c4030300d7f}% 감소합니다.
+99	이단심문소 결계
+100	이 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 −<b>1</b> 감소하지만, {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}이 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이나 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으키지 않습니다.\n이 대상이 받는 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 −<b>30</b>% 감소합니다.\n이 대상이 데몬이면 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 −{uip|StatPen|4656b94fc9ea4ebe936c2b7ccd99f6a0}% 감소합니다.
+101	약화된 이단심문소 결계
+102	이 대상은 데몬 지원군을 소환합니다.
+103	워프의 부름
+104	이 대상은 무작위 호러를 최대 <b>3</b>마리 지정합니다. 지정된 호러는 각자 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시 폭발하여 인접한 모든 대상에게 자신의 {g|Encyclopedia:HitPoints}체력{/g}의 {uip|Dmg|faa0331c328d444cb09bd912c3539ff4}%만큼 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+105	폭발하는 호러
+106	"너희 영혼을 고문하고 정신을 광기로 채우러 왔노라!"
+107	"태피스트리의 직조자의 뜻이 우리를 이끄는구나!"
+108	이 대상은 핑크 호러 한 마리를 삼켜 자신의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 {uip|Percent|3cd7ebd336124d46b516e9d4054b660d}%를 회복합니다.\n이번 {g|Encyclopedia:Turn}턴{/g}에 지원군을 소환했다면 이 능력을 사용할 수 없습니다.
+109	나약한 자를 삼켜라
+110	무작위 호러 <b>3</b>마리에게 {g|f:bfd16b48acff48a3a8a5b7b8a7d4df0e}영원한 불꽃{/g}을 부여합니다.
+111	이 대상은 캐릭터를 자신과 인접한 칸으로 끌어당깁니다. 스페이스 마린이 아니라면 강제 이동에 면역이어도 끌려옵니다.
+112	피할 수 없는 운명
+113	전투 종료 시까지 범위 내에서 데몬이 아닌 모든 대상의 {g|Encyclopedia:WarhammerStrength}근력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 −{uip|StatPenalty|0fd6606266b245d19127ff2bf44e0d52} 감소합니다. 이 대상들이 받는 피해도 +{uip|DamageBonus|0fd6606266b245d19127ff2bf44e0d52}% 증가합니다.
+114	데몬이 내린 쇠약
+115	대상은 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시 강제로 광기 기술을 사용합니다.
+116	정신 고문
+117	전장에 있는 다른 모든 대상의 위치를 무작위로 뒤섞습니다.
+118	판 위의 한 수
+119	엔트로피
+120	중첩마다 대상의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 −{uip|Armour|09421f1ddafe498ea93125c39a280972}%, {g|Encyclopedia:Deflection}피해 감소{/g}가 −{uip|Deflection|09421f1ddafe498ea93125c39a280972}, {g|Encyclopedia:Resolve}결의{/g}가 −{uip|Resolve|09421f1ddafe498ea93125c39a280972} 감소합니다.
+121	대상에게 전투 종료 시까지 {g|f:09421f1ddafe498ea93125c39a280972}엔트로피{/g}를 부여합니다. 중첩됩니다.
+122	엔트로피 발톱
+123	반경 <b>3칸</b> 내의 대상을 최대 <b>4</b>명까지 연쇄 공격하여 각각 워프 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
+124	불경한 번개
+125	변모의 지팡이
+126	이 대상은 피해를 받을 때마다 캐릭터의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 방어도와 {g|Encyclopedia:Deflection}피해 감소{/g}에 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 보너스는 {g|Encyclopedia:ExtraTurn}추가 턴{/g}이 끝나도 사라지지 않습니다. 중첩됩니다.
+127	변화하는 본질
+128	이 대상은 권력자를 유독 좋아하며, 항상 로그 트레이더를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼습니다.
+129	권력자 사냥
+130	오랜 세월 갇혀 지낸 데몬은 예전만큼 빠르거나 민첩하지 않습니다.
+131	데몬은 아직 힘을 되찾는 중입니다.
+132	이단심문소 결계나 약화된 이단심문소 결계가 활성화된 동안, 이 대상은 구역을 벗어날 수 없으며 모든 강제 이동 효과에 면역입니다.
+133	이단심문소의 속박
+134	"참으로 앞날이 기대되는 끈기로다! 그 열의가 아주 마음에 드는구나!"
+135	"오, 참으로 즐거운 대결이구나! 자, 너희 잠재력을 남김없이 보여 보아라, 필멸자들아!"
+136	이 대상은 피해를 줄 때마다 대상의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}도 −{uip|Momentum|e62d1192c1ce4a7faecf912b6ee2f33e} 감소시킵니다.\n또한 모든 강제 이동 효과에 면역입니다.
+137	굳건함 붕괴
+138	이 대상의 공격을 {g|Encyclopedia:Parry}막기{/g}, {g|Encyclopedia:DodgeGlossary}회피{/g}, 방패 막기로 저지하면, 다음 공격은 같은 방식으로 피할 수 없습니다.
+139	데몬의 선견지명
+140	매 {g|Encyclopedia:Round}라운드{/g} 시작 시, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 +{uip|Veil|389268594c48490eb89b0788e5f6c9e3} 증가합니다.\n이 대상이 죽으면 모든 데몬이 전장에서 사라집니다.
+141	마테리움이 거부하는 존재
+142	이 효과가 활성화된 동안, 파스칼은 자신의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|f:8e484fd8f43245c9907f84722f8390d6}옴니시아의 시련{/g}을 사용합니다.\n파스칼이 지속 피해 효과 이외의 피해를 받으면 이 효과가 해제됩니다. 자신의 턴 종료 시 다시 부여됩니다.
+143	바이너릭 기도문
+144	이 대상은 {g|f:0b8058ef3f33406faebea94ee7967d66}기계령 추방{/g}에 대항하는 {g|Encyclopedia:WarhammerIntelligence}지능{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 −{uip|Penetration|0b8058ef3f33406faebea94ee7967d66} 불이익을 받습니다.
+145	이온화
+146	서비터의 방어도와 {g|Encyclopedia:Deflection}피해 감소{/g}가 절반으로 감소합니다. 서비터는 {g|f:5b49341ee7ba43d797af426a165fac0c}이온 과충전{/g} 상태가 될 수 없습니다.
+147	이온 소진
+148	이 서비터의 공격은 피해의 {uip|Damage|5b49341ee7ba43d797af426a165fac0c}%만큼 추가 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 주며, 서비터가 받는 다른 모든 유형의 피해는 −{uip|Resist|5b49341ee7ba43d797af426a165fac0c}% 감소합니다.\n자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시 이 효과가 해제됩니다. 반경 <b>3칸</b> 내에 적이 있으면 적에게 전하를 방출합니다. 적이 없으면 서비터는 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:768c4061deff42e9ac0d4a59fedb112b}이온 소진{/g} 상태가 됩니다.
+149	이온 과충전
+150	반경 <b>3칸</b> 내의 대상을 최대 <b>3</b>명까지 연쇄 공격하여 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} {uip|Pen|18485abe8a2f4869b083d17ab4afe046}%가 적용된 {uip|Damage|18485abe8a2f4869b083d17ab4afe046}의 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 줍니다.
+151	파스칼의 {g|f:0b8058ef3f33406faebea94ee7967d66}기계령 추방{/g}이 주는 피해가 두 배가 되고, {g|f:95cdd5f42ef5480d9fadd9e0acee641b}기계령 교감{/g}에 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b> 감소합니다.
+152	파스칼의 {g|Encyclopedia:WarhammerIntelligence}지능{/g}이 두 배가 되지만, {g|Encyclopedia:WarhammerPerception}지각{/g}은 절반으로 감소합니다.
+153	파스칼의 {g|Encyclopedia:WarhammerPerception}지각{/g}이 두 배가 되지만, {g|Encyclopedia:WarhammerIntelligence}지능{/g}은 절반으로 감소합니다.
+154	파스칼의 {g|f:0b8058ef3f33406faebea94ee7967d66}기계령 추방{/g}이 주는 피해가 절반으로 감소하고, {g|f:95cdd5f42ef5480d9fadd9e0acee641b}기계령 교감{/g}에 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 +<b>1</b> 증가합니다.
+155	포지핀드
+156	이 대상의 {g|Encyclopedia:ActionPoints}행동력{/g}이 +<b>2</b> 증가하고 턴마다 <b>1</b>회 추가로 공격할 수 있습니다.\n이 대상을 공격하면 피해가 +<b>5</b> 증가합니다.
+157	이 대상이 부분 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이면 완전 엄폐 중인 것으로 간주합니다. 아군의 모든 공격을 자동으로 {g|Encyclopedia:DodgeGlossary}회피{/g}하며 방패 막기 감소가 증가합니다.
+158	성소 수호
+159	아우터크의 중장 아스펙트 아머
+160	이 대상은 {g|Encyclopedia:HeavyArmour}중갑{/g}을 착용할 수 있으며, 중갑 착용에 따른 {g|Encyclopedia:DodgeGlossary}회피{/g} 불이익을 받지 않습니다. 방어도가 {uip|MinArmour|81e5cbad2448420baa363ba11927de4a}% 미만으로 감소하지 않습니다.
+161	파이어 드래곤의 길
+162	이 대상은 {g|f:5e6ce75043a844d4a375c8677d5a4b1e}밴시의 비상{/g}을 {g|Encyclopedia:Turn}턴{/g}당 두 번 사용할 수 있으며, 원거리 공격을 {g|Encyclopedia:Parry}막기{/g}로 저지할 수 있습니다.
+163	하울링 밴시의 길
+164	이 대상은 데스 스피너를 한 손으로 사용할 수 있습니다.
+165	워프 스파이더의 길
+166	이 대상은 공중으로 도약한 뒤 선택한 칸에 착지합니다. 착지 시 인접한 모든 적에게 {uip|DamageTick|6f1b7cfb48a0450cb85ce8a8879502de}의 피해를 줍니다.\n이 이동은 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다.
+167	밴시의 비상
+168	<u>대상의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}</u>
+169	<u>(5 × 대상의 {g|Encyclopedia:Resolve}결의{/g})</u>
+170	적에게 {uip|Damage|6cee506b46d7409bacd3807717fa5451}의 {g|Encyclopedia:MentalDamage}정신 피해{/g}를 주고 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 −{uip|Momentum|6cee506b46d7409bacd3807717fa5451} 감소시킵니다. 각 적은 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:Stun}기절{/g}합니다.
+171	죽음의 비명
+172	하울링 밴시 아스펙트 아머
+173	{g|f:1b26e486d9974b9ca26d055413fb3e01}쌍수 무기 전투{/g}로 얻는 추가 공격은 불이익을 받지 않으며 비용도 증가하지 않습니다.
+174	양손잡이
+175	이 대상은 인접한 무작위 적에게 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 {uip|Attacks|cae7bd12058144e5bd276a558d0a34ce}회 합니다. 각 공격은 일반 피해의 <b>50</b>%를 줍니다.\n검을 두 자루 장비한 경우 각 검으로 {uip|DualAttack|cae7bd12058144e5bd276a558d0a34ce}회씩 공격합니다.
+176	칼날 바람
+177	이 대상의 {g|Encyclopedia:Characteristic}능력치{/g}가 증가하며, 원거리 공격을 {g|Encyclopedia:Parry}막기{/g}로 저지할 수 있습니다.\n이렇게 막은 공격은 적 한 명에게 되돌릴 수 있습니다. 되돌릴 확률은 해당 공격에 대한 이 대상의 막기 확률의 절반입니다.
+178	제인 자르의 은총
+179	레이스가드 잔해
+180	이 대상의 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −{uip|Penalty|e0246f687bab4fe48aec592079495be6}% 감소하고, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 −{uip|Penalty|e0246f687bab4fe48aec592079495be6}% 감소합니다.
+181	세월의 마모
+182	이 대상의 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 받은 대상은 −{uip|DC|9fd71a2f0c7d4dc19e1d2ca4d4db9459} 불이익을 받는 {g|Encyclopedia:WarhammerAgility}민첩{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 상태가 됩니다.
+183	힘줄 찢기
+184	이 대상은 이동할 수 없으며 모든 형태의 강제 이동에 면역입니다. 적이 너무 가까이 오면 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 얻고 이동하여 공격합니다. 한 번 발동하면 이 효과가 해제되어 자유롭게 이동할 수 있습니다.
+185	경계 태세
+186	아군이 죽을 때마다 이 대상의 피해, {g|Encyclopedia:ParryReduction}막기 감소{/g}, {g|Encyclopedia:DodgeReduction}회피 감소{/g}가 +{uip|Damage|bd73b92abe414bb6ad02a7e6e7c60fb8}% 증가하고, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +{uip|Crit|bd73b92abe414bb6ad02a7e6e7c60fb8}% 증가합니다. 중첩됩니다.
+187	쇠락하는 종족의 격노
+188	이단심문소 척탄병
+189	이단심문소 멜타 사수
+190	집행관 샐
+191	집행관이 {g|Encyclopedia:HitPoints}체력{/g}이 가득 찬 대상에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면, 대상의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 <b>10</b>%만큼 추가 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.
+192	대상이 집행관을 상대로 하는 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 −<b>50</b>% 감소합니다.
+193	냉정한 계산
+194	치명적인 빈틈
+195	집행관이 {g|Encyclopedia:HitPoints}체력{/g}이 가득 찬 대상을 공격할 때 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +<b>20</b>% 증가합니다.
+196	약점 탐지 오스펙스
+197	대상은 소량의 {g|Encyclopedia:RendingDamage}절단 피해{/g}를 받으며, +<b>20</b> {g|Encyclopedia:Bonus}보너스{/g}를 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 수 없습니다.
+198	워프 단절 파동
+199	집행관 주변 반경 <b>2칸</b> 내 모든 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 −<b>2</b> 감소합니다.
+200	사이킥 억제기
+201	<b>7</b>칸 이상 떨어진 공격자에 대한 집행관의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +<b>50</b>% 증가합니다.
+202	단련된 반사신경
+203	사이 억제탄
+204	집행관의 원거리 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}은 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}을 −<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 <b>1</b> 감소시킵니다.
+205	집행관의 {g|Encyclopedia:OverpenetrationFullGlossary}관통 사격{/g}이 +<b>50</b>% 증가하고, 원거리 공격이 관통 사격 확률과 같은 확률로 {g|Encyclopedia:RicochetFullGlossary}도탄{/g}됩니다.
+206	묘기 사격
+207	캐릭터의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}, {g|Encyclopedia:WarhammerAgility}민첩{/g}, {g|Encyclopedia:WarhammerPerception}지각{/g}이 −{uip|debuff|3ea713b3c6fd4bdaa750d282654919aa} 감소합니다. 중첩됩니다.
+208	의심의 씨앗
+209	전투에 남아 있는 교도마다 이 대상의 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}, {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}, {g|Encyclopedia:WarhammerPerception}지각{/g}이 +{uip|stat|f6babdfe9b5f4d5da1b01f5adcf6f387} 증가합니다.
+210	양 떼의 힘
+211	<u>(게임 난이도 수치 × 전투에 남아 있는 교도 수)</u>
+212	이 대상은 {uip|avoid|22ef9e9a4b224e9b9132b7d910874b51}% 확률로 받는 피해를 무시합니다 <u>({uip|chance|22ef9e9a4b224e9b9132b7d910874b51}% × {uip|cultists|22ef9e9a4b224e9b9132b7d910874b51})</u>.
+213	양 떼의 행운
+214	이 대상이 공격으로 피해를 줄 때마다 대상에게 {g|f:3ea713b3c6fd4bdaa750d282654919aa}의심의 씨앗{/g}을 부여합니다.
+215	의심을 뿌리는 자
+216	<u>(전투에 남아 있는 교도 수)</u>
+217	인접한 칸에 핑크 호러를 소환합니다. 죽은 교도 수가 {uip|dead|063fa9615d5643dd9d76e2c2613764cc}명에 도달하면 이 능력을 사용할 수 있습니다. 사용할 때마다 다시 사용 불가 상태가 되며, 죽은 교도 수를 처음부터 다시 셉니다.
+218	희생에서 태어난 자
+219	대상 아군의 체력을 <b>9</b> 회복하고, 최대 체력의 <b>9</b>%를 추가로 회복합니다.
+220	신앙의 향유
+221	루시우스의 타고난 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}은 {g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}이며, 영구적으로 {g|f:389afc994cbb4e12b743b0d8ef56a1eb}내면의 안정{/g} 효과를 받습니다.
+222	타고난 후광: 정화
+223	루시우스는 턴당 두 번 {g|f:a2b844b32d4b42ceb2f4b3d777339e33}후광 분출{/g}을 사용할 수 있으며, 사용해도 체력이 감소하지 않습니다.
+224	완벽한 기적
+225	루시우스의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}으로 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿음{/g} 상태가 된 대상은 스텔라의 후광에도 닿은 것으로 간주하며, 그 반대도 마찬가지입니다.
+226	후광 공명
+227	루시우스의 이동은 기회 공격을 유발하지 않으며 위협 구역 내에서도 추가 이동력을 소모하지 않습니다.
+228	신성불가침
+229	이 공격의 대상은 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} <b>70</b>%가 적용된 <u>(<b>5</b>~<b>8</b>)</u>의 {g|Encyclopedia:ToxicDamage}독성 피해{/g}를 받고 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −<b>30</b> 감소합니다.
+230	전투 종료 시까지 범위 내 모든 대상은 {g|Encyclopedia:WarhammerStrength}근력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}에 −{uip|StatPenalty|bbffe65005914a0ea57488760da9c12f} {g|Encyclopedia:Penalty}불이익{/g}을 받으며, 받는 모든 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|DamageBonus|bbffe65005914a0ea57488760da9c12f}% 증가합니다.
+231	<u>(14 + 3 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+232	<u>(12 + 3 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+233	뒤틀린 팔다리
+234	휘두르는 일격
+235	<u>(10 + 2 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+236	대상이 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. {g|Encyclopedia:Test}판정{/g}에 실패하면 즉시 자신의 아군을 공격합니다. 그 후 {g|f:a9468a45d0064d2b8905c975368ae297}사이킥 비명{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 받고, 전투 종료 시까지 의지력이 −{uip|WillpowerPenalty|a38a9a446f094782a8bc871ce473024b} 감소합니다.\n판정에 성공하면 {g|f:a9468a45d0064d2b8905c975368ae297}사이킥 비명{/g} 피해만 받고, 전투 종료 시까지 의지력이 −{uip|WillpowerReduction|a38a9a446f094782a8bc871ce473024b} 감소합니다.
+237	<u>(1 + {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g} × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+238	<u>(5 + ({g|Encyclopedia:PsyRating}사이 등급{/g} + 1) × {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g}))</u>
+239	대상에게 <u>({uip|MinDamage|a9468a45d0064d2b8905c975368ae297}~{uip|MaxDamage|a9468a45d0064d2b8905c975368ae297})</u>의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
+240	대상이 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:PsyRating}사이 등급{/g}이 −<b>3</b> 감소하고 {g|f:a9468a45d0064d2b8905c975368ae297}사이킥 비명{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다. {g|Encyclopedia:Test}판정{/g}에 성공하면 {g|Encyclopedia:PsyRating}사이 등급{/g}만 −<b>3</b> 감소합니다.
+241	정신의 일식
+242	대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 −<b>3</b> 감소합니다.
+243	캔버스가 전투에 남아 있는 동안 카시아가 의식을 잃으면 전투에서 패배합니다.
+244	운명을 받아들여라
+245	캔버스의 {g|Encyclopedia:Deflection}피해 감소{/g}가 +{uip|def|f0c5131df9cb4f27961805aee232cd51} 증가합니다.
+246	비물질 광택제
+247	카시아는 적 공격의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}입니다.
+248	작품의 중심
+249	이 대상은 자신의 매 {g|Encyclopedia:Turn}턴{/g}에 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>2</b> 추가로 얻습니다. 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|damage|55ed1cd72f13459996a248b01c42ca0b}% 증가합니다.
+250	색채의 폭동
+251	캔버스의 {g|Encyclopedia:HitPoints}체력{/g}이 <b>30</b>% 미만으로 떨어지면 다른 적들에게 {g|f:55ed1cd72f13459996a248b01c42ca0b}색채의 폭동{/g} 효과를 부여합니다.
+252	마지막 손질
+253	이 효과의 중첩마다 이 대상이 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −{uip|modifier|446903e36b11420e8c9b19d8f7c5f226}% 감소합니다.
+254	물감층
+255	이 대상에게 내비게이터 능력이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}할 때마다 다른 모든 적의 {g|f:446903e36b11420e8c9b19d8f7c5f226}물감층{/g} 효과가 −<b>1</b>중첩 제거되고, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 +<b>3</b> 증가합니다.\n이 대상이 죽으면 다른 모든 적의 {g|f:446903e36b11420e8c9b19d8f7c5f226}물감층{/g} 중첩이 전부 제거됩니다.
+256	겹겹이 쌓인 물감
+257	서로 다른 두 공격자가 이 대상에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 다른 모든 적의 {g|f:446903e36b11420e8c9b19d8f7c5f226}물감층{/g} 효과가 −<b>1</b>중첩 제거되고, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 +<b>3</b> 증가합니다.\n효과가 발동하면 공격자 집계가 초기화됩니다.
+258	카시아는 {g|f:be5daea42edd4452a7e306ef3bcdc116}그저 내비게이터일 뿐{/g} 광기 {g|Encyclopedia:Ability}기술{/g}의 효과를 받으며, 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 바라보는 방향으로 {g|f:b932b545f5d8460ab562b0003294e775}눈꺼풀 없는 응시{/g}를 사용합니다.
+259	통제 불능의 시선
+260	{g|Encyclopedia:VeilThickness}베일 손상{/g}이 <b>20</b>일 때 이 대상에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주면 데몬이 소환됩니다.
+261	베일의 균열
+262	{g|f:022207b8df7b46d2a7d3a319514c161e}불경한 연결{/g}은 로그 트레이더에게 영향을 주지 않습니다.
+263	타락한 기적술사가 로그 트레이더의 {g|Encyclopedia:LineOfSight}시야{/g}에 있는 동안, 로그 트레이더는 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 <b>9</b>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 받습니다.
+264	로그 트레이더의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +<b>1</b> 증가합니다.\n다른 모든 대상은 각자 자신의 {g|Encyclopedia:Turn}턴{/g} 시작 시 <u>({g|Encyclopedia:MaxWounds}최대 체력{/g}의 <b>1</b>%~<b>9</b>%)</u>만큼 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 받습니다.\n로그 트레이더의 사역마와 유난히 강력한 대상은 영향을 받지 않습니다.
+265	타락의 발산
+266	로그 트레이더는 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시 <b>9</b>% 확률로 인접한 칸에 데몬 {g|Encyclopedia:Familiar}사역마{/g}를 소환합니다.
+267	{g|Encyclopedia:VeilThickness}베일 손상{/g}이 <b>20</b>이 되면 로그 트레이더가 {g|f:7ce48b92f9cb45b28b971c3b31370101}타락의 발산{/g}을 활성화합니다.
+268	로그 트레이더가 루시우스의 {g|Encyclopedia:LineOfSight}시야{/g}에 있는 동안, 루시우스는 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 로그 트레이더에게 워프 화상을 +<b>9</b>중첩 부여합니다.
+269	로그 트레이더의 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 −<b>15</b> 감소합니다.
+270	로그 트레이더가 받는 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 +<b>90</b>% 증가합니다.
+271	이 대상이 죽으면 모든 영창자가 자신의 {g|Encyclopedia:HitPoints}체력{/g}의 <b>3</b>%만큼 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다. 이 피해로는 체력이 <b>1</b> 미만으로 감소하지 않습니다.
+272	이 대상이 죽으면 모든 영창자가 자신의 {g|Encyclopedia:HitPoints}체력{/g}의 <b>10</b>%만큼 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다. 이 피해로는 체력이 <b>1</b> 미만으로 감소하지 않습니다.
+273	소환의 대가
+274	이 대상은 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시 <b>99</b>의 {g|Encyclopedia:FireDamage}화염 피해{/g}를 받습니다. 모든 공격이 {g|Encyclopedia:BurningEffect}화상{/g} (<b>9</b>)을 부여합니다. {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}과 {g|Encyclopedia:WarhammerPerception}지각{/g}이 +<b>30</b> 증가합니다.
+275	영원한 불꽃
+276	이 대상이 죽으면 모든 영창자가 자신의 {g|Encyclopedia:HitPoints}체력{/g}의 <b>5</b>%만큼 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다. 이 피해로는 체력이 <b>1</b> 미만으로 감소하지 않습니다.
+277	이제 루시우스는 {g|Encyclopedia:Round}라운드{/g}마다 {g|Encyclopedia:Turn}턴{/g}을 여러 번 얻습니다.
+278	신격화
+279	이 대상이 받는 {g|Encyclopedia:FireDamage}화염 피해{/g}가 −<b>90</b>% 감소합니다.
+280	불꽃의 축복
+281	이 데몬의 {g|Encyclopedia:Characteristic}능력치{/g}가 +{uip|StatBonus|dfe11955bcf844ad8e5d7303ddb17abf} 증가합니다.
+282	삼켜진 목소리
+283	<u>(5 × 죽은 영창자 수)</u>
+284	루시우스가 죽으면 {g|f:64a5213457e345f6b079671e7d5f8d1d}영창{/g} 중인 모든 영창자도 죽습니다.
+285	의식의 심장
+286	매 {g|Encyclopedia:Round}라운드{/g} 시작 시, 스텔라는 루시우스의 공격으로부터 자신을 보호하는 {g|f:95606cabe2634006a09c89aaab46643d}수호의 기도{/g}를 +{uip|ShieldStacks|482e4a85b50249fd9457e431d333b592}중첩 얻습니다.\n스텔라의 {g|Encyclopedia:HitPoints}체력{/g}이 <b>0</b>이 되기 전에 루시우스를 처치하십시오.
+287	꺾이지 않는 자
+288	이 값은 선택한 게임 난이도 설정에 따라 결정됩니다.
+289	스텔라가 다음에 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 <b>0</b>으로 감소하고 이 효과가 −<b>1</b>중첩 제거됩니다.
+290	수호의 기도
+291	전장의 무작위 칸에 무작위 젠취 데몬 <b>9</b>마리를 소환합니다.
+292	양 떼를 모아라
+293	전투에 남아 {g|f:64a5213457e345f6b079671e7d5f8d1d}영창{/g} 중인 영창자마다, 스텔라도 루시우스가 받는 {g|Encyclopedia:DamageGlossary}피해{/g}의 <b>9</b>%를 받습니다.
+294	불경한 연결
+295	이 영창자가 받는 모든 {g|Encyclopedia:DamageGlossary}피해{/g}가 −<b>90</b>% 감소하고, {g|Encyclopedia:Deflection}피해 감소{/g}가 +<b>9</b> 증가합니다.\n이 영창자가 죽으면 루시우스의 {g|f:022207b8df7b46d2a7d3a319514c161e}불경한 연결{/g}이 −<b>1</b>중첩 제거됩니다.\n이 효과가 활성화된 동안, 이 영창자는 {g|f:64a5213457e345f6b079671e7d5f8d1d}영창{/g} 효과를 받을 수 없습니다.
+296	침묵
+297	이 영창자는 {g|f:4f4c97e6a5f44325b9eb37197d367ad3}침묵{/g}이나 {g|f:64a5213457e345f6b079671e7d5f8d1d}영창{/g} 중 하나의 효과를 받을 수 있습니다.\n전투 중 소환된 데몬이 죽을 때마다 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다.\n이 영창자가 죽으면 루시우스와 모든 데몬이 전투 종료 시까지 {g|f:dfe11955bcf844ad8e5d7303ddb17abf}삼켜진 목소리{/g}를 +<b>1</b>중첩 얻습니다.
+298	의식의 일부
+299	이 영창자는 이제 {g|Encyclopedia:DamageGlossary}피해{/g}를 정상적으로 받습니다.\n이 영창자가 죽으면 루시우스의 {g|f:022207b8df7b46d2a7d3a319514c161e}불경한 연결{/g}이 −<b>1</b>중첩 제거됩니다.\n이 효과가 활성화된 동안, 이 영창자는 {g|f:4f4c97e6a5f44325b9eb37197d367ad3}침묵{/g} 효과를 받을 수 없습니다.
+300	영창
+301	이 대상의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +<b>50</b>%, {g|Encyclopedia:Deflection}피해 감소{/g}가 +<b>5</b> 증가합니다. 모든 능력치가 +<b>15</b> 증가합니다.
+302	카오스의 투사
+303	이 대상의 공격은 항상 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}를 주고 {g|Encyclopedia:BleedingEffect}출혈{/g} (<b>8</b>)을 부여합니다.
+304	코른의 선물
+305	이 대상은 자신의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 <b>20</b>%를 회복합니다.\n이 대상은 영구적으로 {g|Encyclopedia:SlowedEffect}감속{/g} 상태입니다.
+306	너글의 선물
+307	이 대상의 이동력이 +<b>10</b> 증가하며 기회 공격을 유발하지 않습니다. 공격에 명중당한 대상은 <b>1</b>라운드 동안 {g|Encyclopedia:BlindedEffect}실명{/g} 상태가 됩니다.
+308	슬라네쉬의 선물
+309	젠취의 선물
+310	빙의된 자
+311	출혈 베기
+312	칼날 손
+313	발톱 내려치기
+314	흉측한 발톱
+315	휘감는 채찍
+316	살덩이 철퇴
+317	분쇄 휩쓸기
+318	휘두르는 촉수
+319	그을린 세라마이트
+320	이 대상은 {g|Encyclopedia:BurningEffect}화상{/g}에 면역이며, 받는 {g|Encyclopedia:FireDamage}화염 피해{/g}가 −<b>30</b>% 감소합니다.
+321	이 대상이 전투에 남아 있는 동안, 각 파티원은 자신의 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:ActionPoints}행동력{/g}에 <u>(−<b>2</b>~+<b>2</b>)</u>의 무작위 보정치를 받습니다.
+322	이 대상은 다음 {g|Encyclopedia:Turn}턴{/g}에 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b>, {g|Encyclopedia:MovementPoints}이동력{/g}이 −<b>3</b> 감소합니다.
+323	갈고리에 걸림
+324	이 대상이 피해를 줄 때마다 피해를 받은 대상은 −<b>40</b> 불이익을 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|f:ad40f9cf8bd14ee99011b0e1abff995a}갈고리에 걸림{/g} 효과를 받습니다.
+325	옭아매는 갈고리
+326	[초안]본싱어
+327	[초안]엑사크
+328	[초안]파시어
+329	대상 서비터의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 {uip|Heal|fbd192c45bc34167bdd0c356833363fa}%를 회복하고 {g|f:768c4061deff42e9ac0d4a59fedb112b}이온 소진{/g}을 제거합니다.
+330	야전 정비 의식
+331	이온 절연
+332	서비터의 {g|f:5b49341ee7ba43d797af426a165fac0c}이온 과충전{/g}이 발동할 때 이 대상이 서비터로부터 반경 <b>3칸</b> 내에 있으면 전하가 반드시 방출되지만, 이 대상은 그 피해를 받지 않습니다.
+333	미친 엔진시어
+334	카오스 스페이스 마린이 <b>두 번째</b> 왕복선을 폭파하려 합니다!\n이 대상을 공격하면 효과를 해제할 수 있습니다.
+335	카오스 스페이스 마린이 <b>세 번째</b> 왕복선을 폭파하려 합니다!\n이 대상을 공격하면 효과를 해제할 수 있습니다.
+336	카오스 스페이스 마린은 <b>4</b>{g|Encyclopedia:Turn}턴{/g}에 <b>첫 번째</b> 왕복선, <b>7</b>턴에 <b>두 번째</b> 왕복선, <b>10</b>턴에 <b>세 번째</b> 왕복선을 반드시 파괴합니다.
+337	이 대상의 아군은 이 대상의 공격을 자동으로 {g|Encyclopedia:DodgeGlossary}회피{/g}하며 피해를 받지 않습니다.
+338	전투 결속
+339	이 대상은 {g|Encyclopedia:Lethality}치명적인{/g} 피해를 받아도 죽지 않습니다. 대신 {g|Encyclopedia:HitPoints}체력{/g}이 <b>1</b> 남고 즉시 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 얻습니다. 이 {g|Encyclopedia:Turn}턴{/g} 동안 피해에 면역이 되며, 일반 공격 외에 무기로 무료 공격을 할 수 있습니다. 이 턴이 끝나면 죽습니다. 울파르가 치명적인 피해를 주면 이 효과는 발동하지 않습니다.
+340	검은 분노
+341	이 대상은 <u>(2~9)</u>칸 떨어진 대상에게 이동하여 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 합니다. 이 능력은 {g|Encyclopedia:ActionPoints}행동력{/g} <b>2</b>를 소모하며 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}은 <b>1</b>{g|Encyclopedia:Round}라운드{/g}입니다. 어느 한 손에 근접 무기를 장비해야 합니다.
+342	광란의 돌격
+343	이 대상이 전투에 남은 유일한 데스 컴퍼니 스페이스 마린이면 {g|Encyclopedia:Stun}기절{/g}, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}, {g|Encyclopedia:ProneEffect}넘어짐{/g}, {g|Encyclopedia:CantAttackEffect}공격 불가{/g}, {g|f:0e44d2c723ef4c9295142503888aa5fc}진정{/g} 효과에 면역이 되며, 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 일반 공격 외에 무기로 무료 공격을 합니다.
+344	중대의 마지막 생존자
+345	이 대상은 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시 일반 공격 외에 무기로 무료 공격을 합니다. 그 후 이 효과가 해제됩니다.
+346	붉은 갈증
+347	이 대상은 적에게 피해를 받을 때마다 {g|f:a4c444961aea4c7aabfb2b5bce54c075}붉은 갈증{/g}을 얻습니다. 다른 데스 컴퍼니 스페이스 마린이 준 피해는 {g|f:a4c444961aea4c7aabfb2b5bce54c075}붉은 갈증{/g}을 발동시키지 않습니다.
+348	피 냄새
+349	시험용 추가 능력치
+350	대상에게 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} <b>10</b>%가 적용된 <u>(2~3)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+351	이 대상은 포탑이나 서비터의 체력을 <u>(<b>11</b>~<b>16</b>)</u> 회복합니다.
+352	효과 범위 내의 각 대상에게 {uip|Damage|b7113e32083d4344ad172d296119d40c}의 피해를 줍니다.
+353	방패 휘두르기
+354	이 무기로 하는 {g|f:50483b8b2c3f473e83022a972ae0e28a}피할 수 없는 그분의 정의{/g} 공격은 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시합니다.
+355	정의로운 자
+356	콘뎀너 볼트건
+357	<u>(8 + ({g|Encyclopedia:WarhammerStrength}근력{/g} {g|Encyclopedia:Bonus}보너스{/g} + {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} 보너스) / 8)</u>
+358	이 무기는 {g|f:c11c581e840e4f3488c80fd6fce67b9d}피의 광란{/g}의 반경을 <b>1</b>칸 늘립니다.\n{g|f:0b4579e0b270445a8a693142571bb203}피의 신께 피를!{/g} 효과를 받는 동안, 이 도끼의 기본 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|05bfb8dccbfe46d1a7ef5288a17e4719} 증가합니다.
+359	광란의 날
+360	사용자의 {g|Encyclopedia:ParryReduction}막기 감소{/g}가 +<b>35</b>% 증가합니다.
+361	하울링 밴시 파워 소드
+362	사용자는 이 무기로 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 하거나 여러 적에게 연쇄적으로 적중하는 특수 공격을 할 수 있습니다.
+363	트리스켈레
+364	<u>(3 + 사용자의 {g|Encyclopedia:WarhammerAgility}민첩{/g} / 50)</u>
+365	이 공격은 최대 {uip|Bounces|40253657d23d400698651f72836bf28b}명의 적에게 연쇄적으로 적중하며, {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}으로 간주합니다.
+366	트리스켈레 투척
+367	이 무기는 {g|Encyclopedia:Deflection}피해 감소{/g}를 <b>5</b> 무시하고 {g|Encyclopedia:BleedingEffect}출혈{/g}을 부여하지만, 대상에게 {g|Encyclopedia:PushGlossary}밀치기{/g} 효과를 주지 않습니다.\n이 중화기는 {g|Encyclopedia:WarhammerStrength}근력{/g} 요구치가 없습니다.
+368	데스 스피너
+369	동일한 적에게 연속으로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 이 무기의 기본 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>1</b> 증가합니다. 다른 적이나 아군에게 명중시키면 이 {g|Encyclopedia:Bonus}보너스{/g}가 사라집니다. 중첩됩니다.
+370	끊어지지 않는 실
+371	어벤저 슈리켄 캐터펄트
+372	<u>({g|Encyclopedia:WarhammerPerception}지각{/g} 보너스 / 2)</u>
+373	인접한 아군 중 사이커이거나 대형인 대상마다 이 무기의 기본 피해가 +{unit_stat|Resolve} 증가합니다.
+374	착용자는 {g|Encyclopedia:CareerVeteranGlossary}아크 밀리턴트{/g}의 {g|f:7f7d109653f24774939f758d094b8812}다재다능{/g} 특성을 사용할 수 있습니다. 다만 아크 밀리턴트로 간주하지 않으며, 해당 {g|Encyclopedia:Career}아키타입{/g}의 다른 {g|Encyclopedia:Talent}재능{/g}이나 {g|Encyclopedia:Ability}능력{/g}은 얻지 않습니다.
+375	테크 밀리턴트의 옴니시안 액스
+376	이 무기는 장비한 수류탄을 한꺼번에 모두 발사하지만, 수류탄은 {g|Encyclopedia:AreaOfEffect}효과 범위{/g} 내의 무작위 칸에 떨어집니다.
+377	집속 사격
+378	유탄 발사기는 사용자의 빠른 사용 슬롯에 있는 수류탄을 장비한 순서대로 발사합니다. {g|Encyclopedia:Reload}재장전{/g} 행동을 하면 전투 중 빠른 사용 슬롯에 새 수류탄을 장비할 수 있습니다.
+379	임페리얼 가드 유탄 발사기
+380	<u>(폭파 / 5)</u>
+381	이 무기로 발사한 수류탄이 주는 피해가 +{uip|Damage|6d5e4ca89c83458fb4966ba8efda2012}% 증가합니다.
+382	<u>(폭파 / 5)</u>
+383	이 무기로 발사한 수류탄은 파괴 가능한 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g}물을 반드시 파괴하며, 엄폐 중인 대상에게 주는 피해가 +{uip|Damage|f0157c40ed2d41638e2cf4d645e66759}% 증가합니다.
+384	카디안 유탄 발사기
+385	<u>(폭파 / 3)</u>
+386	이 무기로 발사한 수류탄에 맞은 대상은 −{uip|DC|24c23b1e951d491d89483a2937732ed0} 불이익을 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|f:0e44d2c723ef4c9295142503888aa5fc}진정{/g} 효과를 받습니다. 대상이 이미 {g|f:0e44d2c723ef4c9295142503888aa5fc}진정{/g} 효과를 받고 있으면 수류탄이 두 배의 피해를 줍니다.
+387	공명 유탄 발사기
+388	착용자는 {g|f:21dd10b43e19444ca95969a500d6571a}집속 사격{/g}을 할 때 소지품에서 무작위 수류탄 하나를 같은 구역에 추가로 발사합니다.
+389	덤으로 한 발
+390	{g|f:21dd10b43e19444ca95969a500d6571a}집속 사격{/g}으로 발사한 수류탄이 떨어지는 범위의 반경이 −<b>1</b> 감소합니다.
+391	밀집 탄착
+392	{g|f:21dd10b43e19444ca95969a500d6571a}집속 사격{/g}으로 발사한 수류탄이 떨어지는 범위의 반경이 +<b>1</b> 증가합니다.
+393	넓은 산포
+394	유탄 발사기 {g|Encyclopedia:Reload}재장전{/g}과 {g|f:21dd10b43e19444ca95969a500d6571a}집속 사격{/g}에 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 각각 −<b>1</b> 감소합니다.
+395	탄띠 급탄
+396	유탄 발사기의 사거리가 +<b>4</b> 증가합니다.\n유탄 발사기로 발사한 수류탄의 기본 피해가 +<b>4</b> 증가합니다.
+397	달아오른 탄약
+398	<u>(2 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
+399	사용자가 적을 죽일 때마다 전투 종료 시까지 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 +{uip|BonusWS|4638b9112ea241a5a600d31729e4456f} 증가합니다. 중첩됩니다.
+400	타오르는 분노
+401	다른 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} 무기와 함께 장비하면 사용자의 근접 {g|Encyclopedia:BlockChance}방패 막기 확률{/g}이 +<b>10</b>% 증가합니다. 다른 무기가 타격 무기라면 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배가 됩니다.\n이 효과에서 방패는 근접 무기로 간주하지 않습니다.
+402	왼주먹
+403	<u>({g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} {g|Encyclopedia:Bonus}보너스{/g} + {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스)</u>
+404	이 무기의 단일 대상 공격에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 적은 전투 종료 시까지 사용자를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼습니다. 이 무기는 사용자를 우선 표적으로 삼는 적에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|fe8d5a65d2fa4742b7e6d81848c8b54a}% 증가합니다.
+405	선동가
+406	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 5)</u>
+407	이 무기로 공격하면 {g|Encyclopedia:DodgeReduction}회피 감소{/g}와 {g|Encyclopedia:ParryReduction}막기 감소{/g}가 +{uip|Pen|a16ef83dfab345be8b6eb008ad94c612}% 증가하고, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +{unit_stat|WarhammerWillpower|bonus}% 증가합니다.
+408	분쇄자
+409	{g|Encyclopedia:HitSequenceGlossary}명중{/g} 시 이 무기는 +{unit_stat|Resolve}의 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.\n필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신자:\n전투 중 의식이 있는 아군마다 사용자의 {g|Encyclopedia:Resolve}결의{/g}가 +<b>2</b> 증가합니다.
+410	불굴
+411	이 무기는 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}, {g|Encyclopedia:Stun}기절{/g}, {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태인 대상에게 <b>2</b>배의 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고, {g|Encyclopedia:SlowedEffect}감속{/g}, {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태인 대상에게 <b>1.5</b>배의 피해를 주며, 그 외 모든 대상에게는 <b>0.5</b>배의 피해를 줍니다.
+412	최후의 일격
+413	착용자가 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿음{/g} 상태이며 기적술사가 아니라면, 이 무기의 공격은 {g|Encyclopedia:DodgeGlossary}회피{/g}하거나 {g|Encyclopedia:Parry}막기{/g}로 저지할 수 없습니다.
+414	<u>사용자의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 50%</u>
+415	사용자의 {g|Encyclopedia:HitPoints}체력{/g}이 {uip|Treshold|cde71d9efb2b4cb0bfc58a9b517db7b7} 미만이면 이 무기로 공격할 때 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b> 감소합니다.\n필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자:\n사용자가 제노스나 데몬을 죽이면 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 추가 공격을 얻습니다.
+416	황제의 주먹
+417	<u>전투 중 {g|Encyclopedia:BurningEffect}화상{/g} 상태인 대상 수(사용자 제외)</u>
+418	이 무기의 공격은 대상에게 {g|Encyclopedia:BurningEffect}화상{/g} (<b>9</b>)을 부여합니다.\n필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신자:\n대신 사용자는 전투 시작 시 {g|f:bfd16b48acff48a3a8a5b7b8a7d4df0e}영원한 불꽃{/g} 효과를 얻고, 자신의 매 {g|Encyclopedia:Turn}턴{/g} 종료 시 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|326c8da3c7d54defa0c2782a7df8343e} 회복합니다.
+419	파이어브랜드
+420	사용자가 이 무기로 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 대상 주변 반경 <b>5칸</b> 내의 다른 모든 적은 해당 공격이 준 {g|Encyclopedia:DamageGlossary}피해{/g}만큼 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 받습니다.
+421	번뜩임
+422	이 무기로 하는 {g|f:50483b8b2c3f473e83022a972ae0e28a}피할 수 없는 그분의 정의{/g} 공격은 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.
+423	필연
+424	<u>({g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} {g|Encyclopedia:Bonus}보너스{/g} × 캐릭터의 {g|f:7f7d109653f24774939f758d094b8812}다재다능{/g} 중첩 수)</u>
+425	전투 종료 시까지 유닛의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 −{uip|arm|44dfd9a804ce4d678abc65c69cf40039}% 감소합니다
+426	찢긴 방어구
+427	이 대상이 플라스마 무기로 피해를 받을 때마다 부서진 방어구와 뼛조각이 흩어져, 자신과 <b>1</b>칸 이내의 모든 대상에게 받은 피해의 <b>50</b>%만큼 피해를 줍니다.
+428	강철을 찢고 뼈를 찢어라
+429	이 검에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:3c237609365442a69b18ffb032048c86}강철을 찢고 뼈를 찢어라{/g} 효과를 받습니다.
+430	"바알의 분노" 아스타르테스 체인소드
+431	이 검을 사용하면 {g|f:9395d6c10694470f8c8ea3c74c7e09c7}목을 노려라{/g}에 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 추가됩니다.\n{g|f:9395d6c10694470f8c8ea3c74c7e09c7}목을 노려라{/g}에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 모든 대상은 전투 종료 시까지 {g|f:44dfd9a804ce4d678abc65c69cf40039}찢긴 방어구{/g} 효과를 받습니다.
+432	"천사의 강림" 아스타르테스 체인소드
+433	이 도끼의 공격은 대상의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 5%만큼 추가 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다(최대 150).
+434	이 무기의 사격은 {g|Encyclopedia:AreaOfEffect}효과 범위{/g}가 증가하고 범위 공격 피해가 +15% 증가합니다.\n범위 증가 효과는 {g|f:007c597dda414ff7b731ff71f5bf1818}확장된 확산 범위{/g} {g|Encyclopedia:Talent}재능{/g}으로 얻는 {g|Encyclopedia:Bonus}보너스{/g}와 중첩되지 않습니다.
+435	사용자가 저주받은 자들의 행렬에 있는 동안, 이 무기는 두 배의 피해를 줍니다.
+436	{g|f:89a5e9b5b3474ca983f281080df591fb}플라스마 과충전 (범위 공격){/g}이나 {g|f:82803da5f76946629b952a337b143294}플라스마 과충전 (추가 피해){/g}의 사격마다 {g|f:2a5d173c50af4cfd86eb00b12848b450}플라스마 폭발{/g}이 발동합니다.\n{g|f:2a5d173c50af4cfd86eb00b12848b450}플라스마 폭발{/g}은 사용자 주변 반경 <b>3칸</b> 내 모든 유닛에게 {g|Encyclopedia:HitSequenceGlossary}명중{/g}합니다. 명중당한 다른 모든 유닛은 폭발로 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>50</b>% 증가합니다. 사용자가 받는 폭발 피해는 −<b>50</b>% 감소합니다.
+437	"바알의 태양" 아스타르테스 플라스마 피스톨
+438	<i>{g|Encyclopedia:Devastating}파괴적{/g} (<b>9</b>)</i>: 매 {g|Encyclopedia:Turn}턴{/g}에 처음 사용하는 공격형 내비게이터 능력은 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 발생하지 않으며, {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다. 같은 턴에 해당 능력을 두 번째로 사용하거나 다른 공격형 내비게이터 능력을 사용하면 모든 대상에게 +<b>9</b>의 추가 피해를 주고, 내비게이터에게도 <b>9</b>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.\n<i>{g|Encyclopedia:Infusing}주입{/g} (<b>9</b>)</i>: 내비게이터 능력의 대상이 된 아군은 내비게이터의 다음 턴 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 +<b>9</b> {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 보너스는 중첩되며, 중첩될 때마다 지속 시간이 내비게이터의 다음 턴까지 연장됩니다.\n<i>{g|Encyclopedia:Castigating}징벌{/g} (<b>9</b>)</i>: 내비게이터 능력의 대상이 된 적은 내비게이터의 다음 턴 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −<b>9</b> 불이익을 받습니다. 이 불이익은 중첩되며, 중첩될 때마다 지속 시간이 내비게이터의 다음 턴까지 연장됩니다.
+439	뒤틀린 길의 지팡이
+440	이 지팡이(위력 수준 <b>20</b>)의 사용자는 <b>죽음의 환영</b> 능력을 얻습니다. 이 능력의 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}과 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g} 버전도 사용할 수 있습니다. 위력 수준은 이 능력의 피해에 영향을 줍니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +<b>20</b>.</indent>\n<indent=5%>{g|Encyclopedia:WarhammerFellowship}친화력{/g} +<b>10</b>.</indent>
+441	이 효과의 중첩마다 제국의 위세로 하는 공격의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>2</b>, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +<b>5</b>% 증가합니다.
+442	제국의 선물
+443	이 검으로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 사용자는 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:4c6ab510301f423fa5f19803be5428f3}제국의 선물{/g}을 +<b>1</b>중첩 얻습니다. 새로 중첩될 때마다 모든 중첩의 지속 시간이 갱신됩니다. 최대 <b>5</b>회 중첩됩니다.\n필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자:\n사용자의 {g|f:4c6ab510301f423fa5f19803be5428f3}제국의 선물{/g}이 <b>5</b>중첩인 동안, 이 검의 모든 공격이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>100</b>% 증가하고, 대상 주변 반경 <b>2칸</b> 내의 다른 모든 제노스와 데몬은 대상이 받은 피해의 <b>10</b>%만큼 {g|Encyclopedia:FireDamage}화염 피해{/g}를 받습니다. 이 화염 피해는 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}와 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시합니다.
+444	제국의 위세
+445	<u>((사용자의 {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스 + 사용자의 {g|Encyclopedia:WarhammerToughness}강인함{/g} 보너스) / 3)</u>
+446	무기 피해의 <b>20</b>%를 줍니다. 명중 시 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:20f6e6fd01384a93abc29feb28adb6a9}단죄의 인장{/g}을 부여합니다.
+447	단죄의 사격
+448	이 효과가 적용된 동안, 반경 <b>4</b>칸 내의 대상에게 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}이 영향을 줄 때마다 이 대상이 이 효과로 받을 피해가 증가합니다.\n이 효과가 해제되면 이 대상은 {uip|DamageAmount|20f6e6fd01384a93abc29feb28adb6a9}의 {g|Encyclopedia:ImpactDamage}충돌 피해{/g}를 받습니다.
+449	단죄의 인장
+450	<u>(33 × {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}의 영향을 받은 대상 수)</u>
+451	이 무기는 사용자에게 {g|f:e7f8ffe5a1a3424eaac0a89933d57ea2}단죄의 사격{/g} 능력을 부여합니다.

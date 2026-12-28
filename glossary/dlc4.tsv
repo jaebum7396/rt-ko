@@ -132,7 +132,7 @@ Twofold Zeal	두 배의 열성	dlc4|광신도 재능
 Let Them Come	덤비게 두어라	dlc4|광신도 재능
 Blessed Ardour	축복받은 열정	dlc4|광신도 재능
 The Hammer Protects	해머가 보우하신다	dlc4|광신도 재능 · 지금 패치 The Emperor Protects = 황제께서 보우하신다를 비튼 말
-Shatter the Unbroken	꺾이지 않은 자를 부숴라	dlc4|광신도 재능
+Shatter the Unbroken	꺾이지 않는 자를 부숴라	dlc4|광신도 재능
 Sundering Throw	분쇄 투척	dlc4|광신도 재능
 Long Chain	긴 사슬	dlc4|광신도 재능
 Brute Force	완력	dlc4|광신도 재능
@@ -160,8 +160,8 @@ Off the Leash	고삐를 풀다	dlc4|헤인릭스 광기 기술
 Let the Voices Scream	목소리들이 절규하게 하라	dlc4|이디라 광기 기술
 Voice of Hubris	오만의 목소리	dlc4|자이 광기 기술
 Voice of Hysteria	광란의 목소리	dlc4|자이 광기 기술
-Undying or Unliving	불멸 혹은 비생	dlc4|키벨라 광기 기술
-Spinner's Tread	실잣는 이의 발걸음	dlc4|키벨라 광기 기술
+Undying or Unliving	불멸 혹은 망자	dlc4|키벨라 광기 기술
+Spinner's Tread	실잣는 자의 발걸음	dlc4|키벨라 광기 기술
 Pain Most Exquisite	더없이 절묘한 고통	dlc4|마라자이 광기 기술
 Trial of the Omnissiah	옴니시아의 시련	dlc4|파스칼 광기 기술
 Embodiment of the Law	법의 화신	dlc4|솔로몬 광기 기술
@@ -282,3 +282,8 @@ Calixian Conclave	칼릭시스 평의회	dlc4|위와 같음
 vox-operator	복스 통신병	dlc4|지금 패치 복스 통신병
 interrogation of the flesh	육신 심문	dlc4|아크 엑스트레미스의 의식 · sacred가 붙으면 "신성한 육신 심문"
 Great Devourer	위대한 포식자	dlc4|지금 패치 표기(타이라니드 하이브 함대), 대포식자·거대한 포식자 금지
+Firefly	반딧불이	dlc4|이디라가 스텔라를 부르는 별명
+Sacred Protocol of Purification	신성한 정화 절차	dlc4|보이드 하운드의 보관고를 여는 절차
+Allfather	만물의 아버지	dlc4|울파르가 부르는 황제 · 지금 패치 표기(107줄)
+Dark Prince	어둠의 군주	dlc4|슬라네쉬를 돌려 부르는 말 · 뜻으로 정함
+Prince of Pleasure	쾌락의 군주	dlc4|슬라네쉬를 돌려 부르는 말 · 지금 패치 표기
