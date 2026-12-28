@@ -30,12 +30,14 @@
 
 게임을 끄고 시작합니다.
 
-1. 한글 글꼴 모드가 필요합니다. 아래 폴더에 `FontKorean` 폴더가 있으면 넘어갑니다. 없으면 [geungogma 한글패치 릴리스](https://github.com/geungogma/RogueTrader-KoreanPatch/releases)에서 `FontKorean.zip`만 받아 압축을 풀고, 안에 든 `FontKorean` 폴더를 아래 폴더에 넣습니다. 아래 폴더가 없으면 게임을 한 번 켰다 끄면 생깁니다.
+1. 한글 글꼴 모드가 필요합니다. 아래 폴더에 `FontKorean`이나 `TraderHangul` 폴더가 있으면 넘어갑니다. 글꼴 모드는 하나만 둡니다. 없으면 [geungogma 한글패치 릴리스](https://github.com/geungogma/RogueTrader-KoreanPatch/releases)에서 `FontKorean.zip`만 받아 압축을 풀고, 안에 든 `FontKorean` 폴더를 아래 폴더에 넣습니다. 아래 폴더가 없으면 게임을 한 번 켰다 끄면 생깁니다.
    `%USERPROFILE%\AppData\LocalLow\Owlcat Games\Warhammer 40000 Rogue Trader\UnityModManager`
-2. 자동 갱신 모드 `KoreanPatch_AutoUpdate`를 쓰고 있었다면 위 폴더에서 지웁니다. 그대로 두면 이 모드가 게임을 켤 때마다 번역 파일을 덮어써서 이 패치가 사라집니다.
+2. 위 폴더에 다른 한글패치의 자동 갱신 모드(`KoreanPatch_AutoUpdate`, `TraderKoUpdater`)가 있으면 지웁니다. 그대로 두면 번역 파일이 그쪽 것으로 바뀔 수 있습니다.
 3. 받은 압축 파일을 풉니다. 게임 폴더의 `WH40KRT_Data\StreamingAssets\Localization\enGB.json`을 백업하고, 압축에서 나온 `enGB.json`으로 바꿉니다. 다른 한글패치를 쓰던 중이면 지금 파일은 영어 원본이 아니니 백업하지 않아도 됩니다.
    게임 폴더는 스팀 라이브러리에서 게임 우클릭 → 관리 → 로컬 파일 탐색으로 엽니다.
 4. 게임 언어를 English로 둡니다.
+
+글꼴 모드도 모드라서, 깔려 있는 동안은 스팀 도전과제가 달성되지 않습니다.
 
 **게임이 업데이트되면** `enGB.json`이 영어 원본으로 돌아가서 다시 넣어야 합니다. 릴리스에 적힌 게임 버전이 내 게임과 같을 때만 넣으세요. 내 게임 버전은 게임 폴더의 `WH40KRT_Data\StreamingAssets\Version.info`를 메모장으로 열면 보입니다. 옛 파일을 새 버전에 넣으면 새로 생긴 글이 빈칸으로 나옵니다. 게임 1.6.1을 쓰고 있으면 [v1.0.5](https://github.com/jaebum7396/rt-ko/releases/tag/v1.0.5)를 받으세요.
 
