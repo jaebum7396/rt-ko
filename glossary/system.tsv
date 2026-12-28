@@ -146,7 +146,7 @@ lance weapons	랜스 무기	item|style|high
 Hand Flamer	핸드 플레이머	item|community|high
 Dismantling Attack	분쇄 공격	ability|translated|mid
 Subductor	서브덕터	ability|community|high
-Heretical — Adherent	이단 — 추종자	system|translated|high
+Heretical — Adherent	이단적 — 신봉자	system|translated|high
 Analyse Enemies	적 분석	ability|translated|high
 Emperor's Wrath	황제의 분노	ability|translated|high
 Magnarail Blast	마그나레일 포격	ability|translated|mid
@@ -174,14 +174,14 @@ Melta Charge	멜타 폭약	item|style|high
 Curse of the Wulfen	울펜의 저주	ability|translated|high
 Heavy Stubber	헤비 스터버	item|style|high
 Ministorum Priest	미니스토룸 사제	ability|style|high
-Heretical — Zealot	이단 — 광신자	system|translated|high
+Heretical — Zealot	이단적 — 광신도	system|translated|high
 Chronicle of Fates	운명의 연대기	item|translated|mid
 Heroic Inspiration	영웅의 고무	ability|translated|high
 Examine the device	장치 조사하기	system|translated|high
 Plasma Explosion	플라스마 폭발	ability|translated|high
 Wild Hunt	야생 사냥	ability|translated|high
 Field Medic	야전 의무병	ability|translated|high
-Iconoclast — Zealot	인습타파 — 광신자	system|translated|mid
+Iconoclast — Zealot	인습타파 — 광신도	system|translated|mid
 Psychic Shriek	사이킥 비명	ability|translated|high
 Frontline	전방	ability|translated|high
 You. Serve Me.	너는 나를 섬겨라.	ability|translated|high
@@ -234,14 +234,14 @@ The Ruin	파멸	item|translated|high
 Enforcer Light Carapace	집행관 경량 카라페이스 아머	item|translated|high
 Herald Servo-Skull	전령 서보 스컬	item|translated|high
 Force Couple (Enemy)	우력 (적)	ability|translated|low
-Heretical — Votary	이단적 — 신봉자	system|translated|mid
+Heretical — Votary	이단적 — 헌신자	system|translated|mid
 Unyielding Guard	불굴의 수호	ability|translated|high
 Daring Breach	과감한 돌파	ability|translated|high
 Force Field	역장	ability|translated|high
 Versatility	다재다능	ability|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Vision of Death	죽음의 환영	ability|translated|high
 Auto Stimulant	자동 자극제	item|translated|high
-Dogmatic — Zealot	교조적 — 광신자	system|translated|high
+Dogmatic — Zealot	교조적 — 광신도	system|translated|high
 Fusion Gun	퓨전 건	item|community|high
 Purge Soul	영혼 정화	ability|translated|high
 Splinter Pistol	스플린터 피스톨	item|community|high
@@ -277,7 +277,7 @@ Holy Gifts	성스러운 선물	item|translated|high
 Arc Grenade	전격 수류탄	ability|translated|high
 Climb up	올라가기	system|translated|high
 Dark Prayer	어둠의 기도	ability|translated|high
-Dogmatic — Adherent	교조주의 — 추종자	system|translated|high
+Dogmatic — Adherent	교조적 — 신봉자	system|translated|high
 Hot on the Trail	맹렬한 추적	ability|translated|high
 Master Cannoneer	포술의 달인	ability|translated|high
 Space Battle	우주 전투	system|translated|high
@@ -285,7 +285,7 @@ Vox-Thief	복스 도둑	item|translated|mid
 Archeotech Compass	아키오테크 나침반	item|translated|high
 Bloody Retribution	피의 응징	item|translated|high
 Combat Experience	전투 경험	system|translated|high
-Dogmatic — Votary	교조 — 헌신자	system|translated|high
+Dogmatic — Votary	교조적 — 헌신자	system|translated|high
 Extrapolation	외삽	ability|translated|mid
 Remove the obstacle	장애물 제거	system|translated|high
 Spinner's Breastplate	실잣는 자의 흉갑	item|translated|mid
@@ -369,7 +369,7 @@ Mind Bond	정신 결속	ability|translated|high
 Scourging Strikes	징벌의 일격	ability|translated|high
 Where It Hurts	급소 공략	ability|translated|high
 Glimmer-Pattern Void Shield Array	글리머형 보이드 실드 배열기	item|translated|mid
-Iconoclast — Adherent	인습타파 — 추종자	system|translated|high
+Iconoclast — Adherent	인습타파 — 신봉자	system|translated|high
 Move, Move, Move!	이동, 이동, 이동!	ability|translated|high
 Perception (PER)	지각(PER)	system|style|high
 Take Aim!	조준!	ability|translated|high
