@@ -34,6 +34,8 @@ GROUPS = {
 }
 MISLABELLED = {  # GUID -> who really speaks, by the portrait the game shows
     '787e56a8-9823-4fe7-9f4c-9ad3c2a3bb77': 'DLC4_Bernart', 'bc240dd1-be92-4a6f-85dd-36e950a9a6fd': 'DLC4_Bernart',  # not Stella
+    '18ba9258-d2ff-4e0c-8da3-7c67fff4d14a': 'DLC4_Bernart', '4a72cabb-2123-4586-94bf-61d339812916': 'DLC4_Bernart',  # not Idira
+    '240cee1c-815d-406a-87a5-0e7f761c091e': 'StellaCompanion',                                                       # her voice, not Jae's
     '6b5d27a0-5baf-4e12-83bc-4214a062ae79': 'UlfarCompanion',                                                        # not Vigdis
 }
 
@@ -56,6 +58,8 @@ def stage(speaker, path, english):
         return 'reverent'
     return 'hostile'
 
+CHILD = re.compile(r'/AZ_StellaRedZone_dialogue/(?!Cue_(?:0014|0056|0061|0062|0063|0064|0065|0066|55|66|67|69)_)')  # a child speaks there, but for these cues
+
 
 def role(group, speaker, path, english):
     """`stage` for every group: Sisters and each named priest have one manner, whoever they talk to."""
@@ -63,6 +67,8 @@ def role(group, speaker, path, english):
         return stage(speaker, path, english) if speaker in GROUPS['astartes'] else 'other'  # RTKO-50 line of a nameless marine
     if group == 'sororitas':
         return 'sister'
+    if speaker in STELLA and CHILD.search(path):
+        return 'child'
     return next((k for k, names in PRIESTS.items() if speaker in names), 'priest')
 
 

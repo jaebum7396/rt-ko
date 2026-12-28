@@ -5,27 +5,33 @@ usage: variant_gyeongsang.py prepare [--base]   put every line without a current
                                                 DLC 4 and work/variants/speakers/lines.tsv come later)
        variant_gyeongsang.py run [--jobs N] [share...]   run Astra on the shares without a result, check each as it ends
        variant_gyeongsang.py redo               lines that fail the check, and the ones in redo.tsv, into new shares r001, ...
-       variant_gyeongsang.py collect            merge the results and write overlay.tsv (GUID TAB escaped text)
+       variant_gyeongsang.py ok GUID...         a reader passes these lines (the first letters of the GUID are enough)
+       variant_gyeongsang.py take FILE          lines a reviewer rewrote (GUID TAB text): kept like a second-pass share
+       variant_gyeongsang.py collect            merge the results and write overlay.tsv (GUID TAB escaped text) anew:
+                                                a change made in overlay.tsv itself is lost, use take
        variant_gyeongsang.py stats              how often curses, call words and endings come up, by person and by scene
        variant_gyeongsang.py sample | page      the sample shares (sample.tsv) and SAMPLE.md
 
 A result counts only while the standard line is the one it was made from: when a line is retranslated, prepare sends it
-again. redo.tsv holds lines a reader sent back (GUID, reason). run/, redo.tsv and SAMPLE.md have game text: never commit them.
+again. redo.tsv holds lines a reader sent back (GUID, reason); ok.tsv holds what the checker marks and a reader found right
+(GUID, the checker's message). run/ and SAMPLE.md have the English text: never commit them.
 Lines that are narration only are not sent: this edition changes speech, so they keep the standard text.
 """
 from __future__ import annotations
 import collections, concurrent.futures as cf, os, re, signal, subprocess, sys, threading, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import unify  # noqa: E402
 from run_astra import DEFAULT_CODEX_HOME, NODE_BIN  # noqa: E402
-from variant_check_gyeongsang import check, glossary, narration, speech, variants  # noqa: E402
+from variant_check_gyeongsang import HAO_YO, check, glossary, narration, speech, variants  # noqa: E402
 from variant_common import GROUPS, ROOT, W, lines, tags  # noqa: E402
 
 V = os.path.join(W, 'variants', 'gyeongsang')
 RUN = os.path.join(V, 'run')
 BRIEF = os.path.join(ROOT, 'tools', 'variant_brief_gyeongsang.md')
-REDO = os.path.join(V, 'redo.tsv')
-SHARE = 80
+REDO, OK = os.path.join(V, 'redo.tsv'), os.path.join(V, 'ok.tsv')
+NAMES = unify.load_table()
+SHARE = {'s': 80, 'r': 40}   # lines in one share: first pass, second pass
 LIMIT = re.compile(r'usage limit|rate limit reached|out of credits', re.I)
 ANSWERED = 8       # codex runs the account answers at once; what is above that waits and ends in 429 (see run_astra.py)
 TRIES, PAUSE = 20, 60   # a share that ends in 429 is started again after a pause
@@ -77,9 +83,10 @@ def shares(kind='sr'):
 
 def new_shares(kind, rows, again=None):
     first = max([int(x[1:]) for x in shares(kind)] or [0]) + 1
-    names = ['%s%03d' % (kind, first + i) for i in range(-(-len(rows) // SHARE))]
+    size = SHARE[kind]
+    names = ['%s%03d' % (kind, first + i) for i in range(-(-len(rows) // size))]
     for i, name in enumerate(names):
-        write_share(name, rows[i * SHARE:(i + 1) * SHARE], again)
+        write_share(name, rows[i * size:(i + 1) * size], again)
     print('lines', len(rows), 'shares', ' '.join(names) or '-', '|', collections.Counter(r.stage for r in rows).most_common(),
           '| mixed', sum(r.scope == 'mixed' for r in rows))
     return names
@@ -108,8 +115,8 @@ def prepare(base=False):
     rows, named = list(todo()), set().union(*GROUPS.values())
     if base:
         rows = [r for r in rows if r.speaker in named and not r.source.startswith('u172')]
-    have = {g: r[5] for d in shares() for g, r in inputs(d).items()}
-    new_shares('s', [r for r in rows if have.get(r.id) != r.korean])
+    have = {(g, renamed(r[5], r[4])) for d in shares() for g, r in inputs(d).items()}
+    new_shares('s', [r for r in rows if (r.id, renamed(r.korean, r.english)) not in have])
 
 
 def keep_narration(text, ko):
@@ -121,13 +128,60 @@ def keep_narration(text, ko):
     return text
 
 
+def after(final):
+    """Behind a syllable with this final consonant (4 ㄴ, 8 ㄹ) and a space."""
+    return '(?<=[%s] )' % ''.join(chr(c) for c in range(0xAC00, 0xD7A4) if (c - 0xAC00) % 28 == final)
+
+
+# One ending, one spelling: the shares write '-ㄹ 낍니더' also as '-ㄹ 깁니더' and '-ㄹ 겁니더'.
+SPELL = [(re.compile(rx), to) for rx, to in (
+    (after(8) + r'[깁겁]니(?=[더꺼])', '낍니'), (after(8) + r'[기거]다(?=[,.!?…"]|$)', '끼다'), (after(8) + r'거요(?=[,.!?…"]|$)', '끼요'),
+    (r'아니에예(?=[\s,.!?…"]|$)', '아이라예'), (r'이에예(?=[\s,.!?…"]|$)', '이라예'), (r'(?<![가-힣])우찌(?![가-힣])', '우째'), (r'(?<=[가-힣]) 맨치로(?![가-힣])', '맨치로'), (after(4) + r'겁니(?=[더꺼])', '깁니'), (after(4) + r'거다(?=[,.!?…"]|$)', '기다'))]
+
+
+def spell(text, r):
+    """In a mixed line only the polite endings, which nobody but this edition's people use. The two 하오체 speakers
+    write '-오' after a vowel, which the shares also spell '-요' (잘 지내요 = 잘 지내오)."""
+    out = []
+    for part in re.split(r'(\{n\}.*?\{/n\})', text, flags=re.S):
+        for rx, to in SPELL if not part.startswith('{n}') else ():
+            if r.scope != 'mixed' or '더꺼' in rx.pattern:
+                part = rx.sub(to, part)
+        if r.stage in ('chaplain', 'claudius') and r.scope != 'mixed' and not part.startswith('{n}'):
+            part = HAO_YO.sub(r'\1오', part)
+        out.append(part)
+    return ''.join(out)
+
+
+def renamed(text, english):
+    """With the names spelled as glossary/unify.tsv has them: a line whose names alone changed since the run keeps its text."""
+    return unify.apply(text, english, NAMES)
+
+
 def results(names, std):
     """GUID -> new text, for the lines whose standard text is still the one the share was given."""
     got = {}
     for d in names:
         new = tsv(os.path.join(RUN, d, 'out.tsv'))
-        got.update((g, keep_narration(new[g], std[g].korean)) for g, r in inputs(d).items() if g in new and g in std and std[g].korean == r[5])
+        got.update((g, spell(keep_narration(renamed(new[g], std[g].english), std[g].korean), std[g])) for g, r in inputs(d).items()
+                   if g in new and g in std and renamed(std[g].korean, std[g].english) == renamed(r[5], std[g].english))
     return got
+
+
+def marks(r, text, terms):
+    """What the checker says about a new line, without what a reader has already passed."""
+    passed = {ln.rstrip('\n').split('\t')[1] for ln in open(OK, encoding='utf-8') if ln.startswith(r.id)} if os.path.exists(OK) else ()
+    return [m for m in check(text, r.korean, r.group, r.scope, r.stage, r.english, terms) if m[2] not in passed]
+
+
+def ok(ids):
+    std = {r.id: r for r in lines(tuple(GROUPS), with_unnamed=True)}
+    got, terms = results(shares(), std), glossary()
+    with open(OK, 'a', encoding='utf-8') as f:
+        for g in (g for g in got if g.startswith(tuple(ids))):
+            for _, code, detail in marks(std[g], got[g], terms):
+                f.write('%s\t%s\n' % (g, detail))
+                print(g[:8], code, detail)
 
 
 def redo():
@@ -138,14 +192,21 @@ def redo():
     again, left = {}, []
     for g, text in got.items():
         r = std[g]
-        why = asked.get(g) or ' / '.join(dict.fromkeys(d if len(d) > 8 else '%s: %s' % (c, d) for _, c, d in
-                                                       check(text, r.korean, r.group, r.scope, r.stage, r.english, terms)))
+        why = asked.get(g) or ' / '.join(dict.fromkeys(d if len(d) > 8 else '%s: %s' % (c, d) for _, c, d in marks(r, text, terms)))
         if why and tried[g, why] < 2:
             again[g] = text, why
         elif why:
             left.append(g)
     new_shares('r', [std[g] for g in std if g in again], again)
     print('still marked after two tries (read them):', len(left), *left)
+
+
+def take(path):
+    std = {r.id: r for r in todo()}
+    got, new = results(shares(), std), {g: t for g, t in tsv(path).items() if g in std}
+    for name in new_shares('r', [std[g] for g in new], {g: (got.get(g, ''), 'review') for g in new}):
+        with open(os.path.join(RUN, name, 'out.tsv'), 'w', encoding='utf-8') as f:
+            f.writelines('%s\t%s\n' % (g, new[g]) for g in inputs(name))
 
 
 def run_one(name, stop):
@@ -179,26 +240,27 @@ def run_one(name, stop):
     return name, 'FAIL %d/%d lines' % (len(set(want) & set(got)), len(want) - 1), int(time.time() - t0)
 
 
-class Room:
-    """Lets a share start while the account has room. run/JOBS (a number) changes the number of jobs during a run."""
-    def __init__(self, jobs):
-        self.jobs, self.mine, self.lock = jobs, 0, threading.Lock()
+def running(where=''):
+    """Codex runs under way on this computer, or only those in a folder."""
+    return int(subprocess.run(['pgrep', '-fc', r'^node [^ ]*/codex exec ' + where], stdout=subprocess.PIPE).stdout or 0)
 
-    def __enter__(self):
+
+class Room:
+    """Lets a share start while the account has room. run/JOBS (a number) changes the number of jobs during a run;
+    it counts the shares of every `run` command, so a second one can be started while the first still works."""
+    def __init__(self, jobs):
+        self.jobs, self.last, self.lock = jobs, 0, threading.Lock()
+
+    def wait(self):
         while True:
             with self.lock:
                 path = os.path.join(RUN, 'JOBS')
                 jobs = int(open(path).read()) if os.path.exists(path) else self.jobs
-                busy = int(subprocess.run(['pgrep', '-fc', r'^node [^ ]*/codex exec '], stdout=subprocess.PIPE).stdout or 0)
-                if self.mine < jobs and (self.mine < 2 or busy < ANSWERED):
-                    self.mine += 1
-                    time.sleep(3)  # until the new run shows up in pgrep
+                mine = running('-C ' + RUN)
+                if time.time() - self.last > 5 and mine < jobs and (mine < 2 or running() < ANSWERED):
+                    self.last = time.time()  # the next one waits until this run shows up in pgrep
                     return
-            time.sleep(10)
-
-    def __exit__(self, *_):
-        with self.lock:
-            self.mine -= 1
+            time.sleep(7)
 
 
 def run(names, jobs):
@@ -209,8 +271,8 @@ def run(names, jobs):
 
     def work(name):
         for n in range(TRIES):
-            with room:
-                what, sec = run_one(name, stop)[1:]
+            room.wait()
+            what, sec = run_one(name, stop)[1:]
             if not what.startswith('FAIL') or stop.is_set():
                 break
             print(time.strftime('%H:%M'), name, what, '%ds, try %d' % (sec, n + 1), flush=True)
@@ -221,9 +283,8 @@ def run(names, jobs):
         for f in cf.as_completed([ex.submit(work, n) for n in names]):
             name, what, sec = f.result()
             bad += what != 'ok'
-            marks = collections.Counter(level + ' ' + code for g, t in results([name], std).items() for level, code, _ in
-                                        check(t, std[g].korean, std[g].group, std[g].scope, std[g].stage, std[g].english, terms))
-            print(time.strftime('%H:%M'), name, what, '%ds' % sec, dict(marks) or 'clean', flush=True)
+            found = collections.Counter(level + ' ' + code for g, t in results([name], std).items() for level, code, _ in marks(std[g], t, terms))
+            print(time.strftime('%H:%M'), name, what, '%ds' % sec, dict(found) or 'clean', flush=True)
     sys.exit(3 if stop.is_set() else 1 if bad else 0)
 
 
@@ -243,6 +304,7 @@ WORDS = {k: re.compile(v) for k, v in {
     '새끼': r'새끼', '지랄': r'지랄', '존나': r'존나', '미친놈': r'미친\s?(?:놈|년|것|새끼)', '썩을': r'썩을', '빌어묵을': r'빌어묵을', '망할': r'망할',
     '아가리': r'아가리', '대가리': r'대가리', '주디': r'주디', '모가지': r'모가지', '꼬라지': r'꼬라지', '글마': r'글마|점마|일마',
     '마': r'(?<![가-힣])마(?=[\s,!.?])', '어이': r'(?<![가-힣])어이(?=[\s,!])', '보소': r'(?<![가-힣])보소', '-다 아이가(요)': r'다 아이[가요]|다 아입니꺼', '카이': r'카이(?![가-힣])',
+    '임자말 뒤로': r', (?:내는|내도|내가|내를|니는|니가|니도|글마는|우리는|지는|저는|저도)(?=[.!?"])', '말이다 · 말입니더': r'말이다|말입니더|말이요',
     '맞제': r'맞제|맞지예|맞지요', '글체 · 안 글나': r'글체|안 글나|안 그렇', '택도 없다': r'택도 없', '단디': r'단디', '억수로': r'억수로', '퍼뜩': r'퍼뜩',
     '고마': r'(?<![가-힣])고마(?=[\s,])', '싹 다': r'싹 다', '참말로': r'참말', '하여튼': r'하여튼', '쪼매': r'쪼매', '-데이': r'데이(?=[\s,.!?"]|$)',
     '-래이': r'래이(?=[\s,.!?"]|$)', '-는 기라': r'기라(?=[\s,.!?"]|$)', '-제': r'[가-힣]제(?=[,.!?"]|$)', '-ㄹ 끼다': r'끼다', '-뿌다': r'뿌|뿟|뿐다|뿔',
@@ -319,6 +381,10 @@ if __name__ == '__main__':
         run(args if n is None else args[:n] + args[n + 2:], jobs)
     elif cmd == 'prepare':
         prepare('--base' in args)
+    elif cmd == 'ok':
+        ok(args)
+    elif cmd == 'take' and args:
+        take(args[0])
     elif cmd in ('sample', 'redo', 'collect', 'stats', 'page'):
         globals()[cmd]()
     else:
