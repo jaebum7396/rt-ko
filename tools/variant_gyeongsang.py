@@ -1,6 +1,7 @@
 """경상하이고딕판 (RTKO-48): astartes + sororitas + ecclesiarchy lines -> Astra shares -> overlay.tsv.
 
-usage: variant_gyeongsang.py prepare [--base]   put every line without a current result into new shares s001, s002, ...
+usage: variant_gyeongsang.py prepare [--base]   put every line without a current result into new shares s001, s002, ...,
+                                                or r001, ... if only a part of its standard text has changed since
                                                 (--base: named speakers of the base game only, the 1.7.2 update,
                                                 DLC 4 and work/variants/speakers/lines.tsv come later)
        variant_gyeongsang.py run [--jobs N] [share...]   run Astra on the shares without a result, check each as it ends
@@ -19,14 +20,14 @@ run/). redo.tsv holds lines a reader sent back (GUID, reason); ok.tsv holds what
 Lines that are narration only are not sent: this edition changes speech, so they keep the standard text.
 """
 from __future__ import annotations
-import collections, concurrent.futures as cf, os, re, signal, subprocess, sys, threading, time
+import collections, concurrent.futures as cf, difflib, os, re, signal, subprocess, sys, threading, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import unify  # noqa: E402
 from run_astra import DEFAULT_CODEX_HOME, NODE_BIN  # noqa: E402
 from variant_check_gyeongsang import HAO_YO, check, glossary, narration, speech, variants  # noqa: E402
 from variant_common import GROUPS, ROOT, W, lines, tags  # noqa: E402
-from variant_sync import record, table  # noqa: E402
+from variant_sync import changed, record, table  # noqa: E402
 
 V = os.path.join(W, 'variants', 'gyeongsang')
 RUN = os.path.join(V, 'run')
@@ -117,8 +118,24 @@ def prepare(base=False):
     rows, named = list(todo()), set().union(*GROUPS.values())
     if base:
         rows = [r for r in rows if r.speaker in named and not r.source.startswith('u172')]
-    have, done = {(g, renamed(r[5], r[4])) for d in shares() for g, r in inputs(d).items()}, kept({r.id: r for r in rows})
-    new_shares('s', [r for r in rows if (r.id, renamed(r.korean, r.english)) not in have and r.id not in done])
+    std, waiting, made = {r.id: r for r in rows}, set(), collections.defaultdict(list)   # made: GUID -> [(standard text, our text)]
+    for g, text in table('gyeongsang', 'overlay.tsv').items():
+        made[g].append((table('gyeongsang', 'seen.tsv').get(g, ''), text))
+    for d in shares():
+        new = tsv(os.path.join(RUN, d, 'out.tsv'))
+        waiting |= {g for g, r in inputs(d).items() if g in std and g not in new and fits(std[g], r[5])}
+        for g, r in inputs(d).items():
+            if g in new:
+                made[g].append((renamed(r[5], r[4]), renamed(new[g], r[4])))
+    done, near = set(kept(std)) | set(results(shares(), std)) | waiting, {}
+    for r in rows:
+        if r.id not in done and made[r.id]:
+            alike, _, was, text = max((difflib.SequenceMatcher(None, was, r.korean, autojunk=False).ratio(), i, was, text)
+                                      for i, (was, text) in enumerate(made[r.id]))   # as alike: the later one
+            if alike >= 0.6:
+                near[r.id] = text, '일반판이 바뀌었다(%s). 바뀐 곳만 새 일반판에 맞춰 고치고 나머지는 그대로 둔다' % changed(was, r.korean)
+    new_shares('s', [r for r in rows if r.id not in done and r.id not in near])
+    new_shares('r', [std[g] for g in near], near)
 
 
 def keep_narration(text, ko):
@@ -160,21 +177,28 @@ def renamed(text, english):
     return unify.apply(text, english, NAMES)
 
 
+def fits(r, was):
+    """The standard line is the one a text was made from, but for names and narration: those are put right without a new run."""
+    now, was = renamed(r.korean, r.english), renamed(was, r.english)
+    bare = lambda t: re.sub(r'\{n\}.*?\{/n\}', '{n}', t, flags=re.S)  # noqa: E731
+    return now == was or bare(now) == bare(was) and not any('""' in x for x in narration(now) + narration(was))
+
+
 def results(names, std):
     """GUID -> new text, for the lines whose standard text is still the one the share was given."""
     got = {}
     for d in names:
         new = tsv(os.path.join(RUN, d, 'out.tsv'))
         got.update((g, spell(keep_narration(renamed(new[g], std[g].english), std[g].korean), std[g])) for g, r in inputs(d).items()
-                   if g in new and g in std and renamed(std[g].korean, std[g].english) == renamed(r[5], std[g].english))
+                   if g in new and g in std and fits(std[g], r[5]))
     return got
 
 
 def kept(std):
     """GUID -> text of overlay.tsv, for the lines whose standard text is still the one in seen.tsv: run/ is on one computer only."""
     seen = table('gyeongsang', 'seen.tsv')
-    return {g: renamed(t, std[g].english) for g, t in table('gyeongsang', 'overlay.tsv').items()
-            if g in std and renamed(seen.get(g, ''), std[g].english) == renamed(std[g].korean, std[g].english)}
+    return {g: keep_narration(renamed(t, std[g].english), std[g].korean) for g, t in table('gyeongsang', 'overlay.tsv').items()
+            if g in std and fits(std[g], seen.get(g, ''))}
 
 
 def marks(r, text, terms):
