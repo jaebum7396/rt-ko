@@ -7,6 +7,10 @@
   python3 tools/extract.py --terms-only            rewrite only the *.terms.tsv of the existing chunks
   python3 tools/extract.py --keys FILE --prefix P  chunk only the GUIDs listed in FILE (game-update diffs)
                                                    -> work/chunks/P/P-NNN.*  (manifest entries of other groups stay)
+      --dialog-map FILE   tools/dialog_map.py output: fills blank speakers and puts dialogue in conversation order
+                          (also turns on glossary/bark_speakers.tsv for barks without a speaker)
+      --context FILE      tools/update_diff.py context.tsv (guid TAB before|after TAB text): '# 앞줄/뒷줄' lines around it
+      --prev FILE         tools/update_diff.py prev.tsv (guid TAB old English TAB current Korean): <chunk>.prev.tsv
 
 Python 3.8, stdlib only.  Deterministic: same inputs -> byte-identical outputs (files are rewritten only when
 their content changes; manifest `status` of a chunk is kept while its `hash` is unchanged).
@@ -19,7 +23,8 @@ Rules implemented (docs/PIPELINE.md is the contract):
   packing  : a scene above 9,000 words is cut into balanced pieces at line boundaries (later pieces get ' (2부)'...);
              scenes/pieces are then packed in path order by dynamic programming: every chunk <= 9,000 words,
              minimising sum((words - 6,000)^2).  Words = len(text.split()).
-  speaker  : Answer_* (not SoulMarkShift) -> PLAYER; else the Strings speaker as-is; Cue_* or a quoted line without one -> ?; else -.
+  speaker  : Answer_* (not SoulMarkShift) -> PLAYER; else the Strings speaker as-is (top level, or under languages_meta
+             since the 1.7 template); else the --dialog-map speaker; Cue_* or a quoted line without one -> ?; else -.
   terms    : glossary/*.tsv rows (english, korean, note) whose english term is in the chunk text (case-insensitive,
              word boundary).  names.tsv only for chunks holding w2-* text; voices.tsv is ignored unless it has an
              `english` header row (it is a per-speaker table).
@@ -115,7 +120,7 @@ def read_text(path: str) -> str:
 # ---------------------------------------------------------------------------------------------- loading
 class Rec(object):
     """One eligible string."""
-    __slots__ = ('key', 'rel', 'group', 'spk', 'raw_spk', 'gender', 'text', 'words', 'sk')
+    __slots__ = ('key', 'rel', 'group', 'spk', 'raw_spk', 'gender', 'text', 'words', 'sk', 'dialog')
 
 
 def order_key(rel: str):
@@ -165,14 +170,40 @@ def scan_strings(root: str):
                 bad += 1
                 continue
             rel = os.path.relpath(full, root).replace(os.sep, '/')
-            spk, gen = d.get('speaker'), d.get('speakerGender')
+            meta = d.get('languages_meta')               # 1.7 moved speaker / speakerGender / comment ... in here
+            meta = meta if isinstance(meta, dict) else {}
+            spk, gen = d.get('speaker') or meta.get('speaker'), d.get('speakerGender') or meta.get('speakerGender')
             out.append((rel, key, spk if isinstance(spk, str) else '', gen if isinstance(gen, str) else ''))
     out.sort()
     return out, bad
 
 
-def build_corpus(strings_dir: str, engb_path: str) -> Corpus:
+def load_dialog_map(path):
+    """guid.lower() -> (speaker, dialog, rank) from tools/dialog_map.py."""
+    out = {}
+    if path:
+        for ln in read_text(path).split('\n')[1:]:
+            cells = ln.split('\t')
+            if len(cells) >= 4:
+                out[cells[0].lower()] = (cells[1], cells[2], int(cells[3]) if cells[3] else None)
+        check(out, 'empty dialog map: %s' % path)
+    return out
+
+
+def load_bark_speakers(path):
+    """[(regex, speaker template)] for barks that carry no speaker anywhere (glossary/bark_speakers.tsv)."""
+    out = []
+    for ln in read_text(path).split('\n') if os.path.isfile(path) else ():
+        p = ln.rstrip('\r').split('\t')
+        if len(p) >= 2 and not ln.startswith('#') and p[0] != 'pattern':
+            out.append((re.compile(p[0]), p[1]))
+    return out
+
+
+def build_corpus(strings_dir: str, engb_path: str, dmap=None) -> Corpus:
     en = load_engb(engb_path)
+    barks = load_bark_speakers(os.path.join(REPO, 'glossary', 'bark_speakers.tsv')) if dmap else []
+    dmap = dmap or {}
     raw, bad = scan_strings(strings_dir)
     c = Corpus()
     c.n_files, c.n_bad = len(raw), bad
@@ -204,7 +235,8 @@ def build_corpus(strings_dir: str, engb_path: str) -> Corpus:
         r.key, r.rel, r.group, r.text, r.gender = key, rel, g, text, gender
         r.words = len(text.split())
         base = rel.rsplit('/', 1)[-1]
-        raw_spk = speaker if speaker.strip() else ''
+        m_spk, r.dialog, m_rank = dmap.get(key.lower(), ('', '', None))
+        raw_spk = speaker if speaker.strip() else ('' if m_spk == 'PLAYER' else m_spk)
         if TSV_HOSTILE.search(raw_spk):
             raw_spk = TSV_HOSTILE.sub(' ', raw_spk)
             c.n_speaker_fixed += 1
@@ -220,7 +252,13 @@ def build_corpus(strings_dir: str, engb_path: str) -> Corpus:
             r.spk = '?'                              # dialogue line (incl. barks) without a known speaker
         else:
             r.spk = '-'                              # non-dialogue text
-        r.sk = order_key(rel)
+        if r.spk == '?' and not is_cue:
+            for rx, who in barks:
+                m = rx.search(rel)
+                if m:
+                    r.spk = m.expand(who)
+                    break
+        r.sk = order_key(rel) if m_rank is None else (-1, natkey(r.dialog), m_rank)     # conversation order first
         c.recs.append(r)
     c.n_unique = len(seen)
     bad_text = [r for r in c.recs if TSV_HOSTILE.search(r.text)]
@@ -330,16 +368,33 @@ def make_chunks(recs, name_of_group):
     return chunks
 
 
-def render(chunk):
-    src, keys, texts, n = [], [], [], 0
+def render(chunk, extra=None):
+    """extra: {'context': {guid: ([before lines], [after lines])}, 'prev': {guid: 'old English TAB Korean'}} (update runs)."""
+    src, keys, texts, prev, n = [], [], [], [], 0
+    context, old = (extra or {}).get('context', {}), (extra or {}).get('prev', {})
+    if any(r.dialog for u in chunk.units for r in u.recs):
+        src.append('# order: 대화는 흐름 순서다 — 선택지(PLAYER) 바로 뒤가 그 선택지에 대한 대답이다')
     for u in chunk.units:
         src.append('# scene: %s%s' % (u.label, '' if u.part == 1 else ' (%d부)' % u.part))
+        dialogs = set(r.dialog for r in u.recs)
+        last = None
         for r in u.recs:
             n += 1
+            if len(dialogs) > 1 and r.dialog != last:
+                last = r.dialog
+                src.append('# dialog: %s' % (last.rsplit('/', 1)[-1] or '-'))
+            before, after = context.get(r.key, ((), ()))
+            base = r.rel.rsplit('/', 1)[-1]
+            if extra is not None and r.spk == '?' and not base.startswith('Cue'):
+                src.append('# 파일: %s' % re.sub(r'(?:_?String)?\.json$', '', base))       # the only hint at who says a bark
+            src.extend('# 앞줄: ' + t for t in before)
             src.append('%d\t%s\t%s' % (n, r.spk, esc(r.text)))
+            src.extend('# 뒷줄: ' + t for t in after)
             keys.append('%d\t%s\t%s' % (n, r.key, r.rel))
             texts.append(r.text)
-    return '\n'.join(src) + '\n', '\n'.join(keys) + '\n', '\n'.join(texts)
+            if r.key in old:
+                prev.append('%d\t%s' % (n, old[r.key]))
+    return '\n'.join(src) + '\n', '\n'.join(keys) + '\n', '\n'.join(texts), ''.join(p + '\n' for p in prev)
 
 
 def verify_chunks(chunks, expected):
@@ -381,7 +436,7 @@ class Glossary(object):
         lines = [ln.rstrip('\r') for ln in read_text(path).split('\n')]
         lines = [ln for ln in lines if ln.strip() and not ln.startswith('#')]
         header = bool(lines) and lines[0].split('\t')[0].strip().lower().startswith('english')
-        if fn == 'voices.tsv' and not header:
+        if (fn == 'voices.tsv' and not header) or fn.endswith('_speakers.tsv'):       # per-speaker / who-says-it tables
             return
         for ln in lines[1 if header else 0:]:
             cells = ln.split('\t')
@@ -426,13 +481,14 @@ def read_manifest(path: str):
 
 
 def source_build(engb_path: str, old) -> str:
-    vi = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(engb_path))), 'Version.info')
-    try:
-        m = re.search(r'\b(\d+\.\d+\.\d+\.\d+)\b', read_text(vi))
+    here = os.path.dirname(os.path.abspath(engb_path))         # src/engb/<version>/, else StreamingAssets/Localization/
+    for vi in (os.path.join(here, 'Version.info'), os.path.join(os.path.dirname(here), 'Version.info')):
+        try:
+            m = re.search(r'\b(\d+\.\d+\.\d+\.\d+)\b', read_text(vi))
+        except IOError:
+            continue
         if m:
             return m.group(1)
-    except IOError:
-        pass
     return old.get('source_build') or DEFAULT_BUILD
 
 
@@ -462,18 +518,18 @@ def merge_entries(old, fresh, replaced_groups):
 
 
 # ---------------------------------------------------------------------------------------------- writing chunks
-CHUNK_SUFFIXES = ('.src.tsv', '.keys.tsv', '.terms.tsv')
+CHUNK_SUFFIXES = ('.src.tsv', '.keys.tsv', '.terms.tsv', '.prev.tsv')
 
 
-def write_chunks(chunks, chunk_root, gloss):
+def write_chunks(chunks, chunk_root, gloss, extra=None):
     entries, n_terms_rows, changed = [], 0, 0
     expected = collections.defaultdict(set)
     for c in chunks:
-        src, keys, blob = render(c)
+        src, keys, blob, prev = render(c, extra)
         terms = gloss.terms_for(blob, c.uses_names())
         n_terms_rows += terms.count('\n')
         base = os.path.join(chunk_root, c.group, c.id)
-        for suffix, body in (('.src.tsv', src), ('.keys.tsv', keys), ('.terms.tsv', terms)):
+        for suffix, body in (('.src.tsv', src), ('.keys.tsv', keys), ('.terms.tsv', terms)) + ((('.prev.tsv', prev),) if prev else ()):
             changed += write_file(base + suffix, body)
             expected[c.group].add(c.id + suffix)
         entries.append({'id': c.id, 'group': c.group, 'words': c.words, 'strings': c.strings,
@@ -717,6 +773,19 @@ def read_keys_file(path):
     return keys
 
 
+def read_context(path):
+    out = {}
+    for ln in read_text(path).split('\n') if path else ():
+        p = ln.split('\t', 2)
+        if len(p) == 3:
+            out.setdefault(p[0], ([], []))[0 if p[1] == 'before' else 1].append(p[2])
+    return out
+
+
+def read_prev(path):
+    return dict(ln.split('\t', 1) for ln in read_text(path).split('\n') if ln.count('\t') == 2) if path else {}
+
+
 def run_full(args, corpus, gloss, t0):
     chunk_root = os.path.join(args.work, 'chunks')
     by_group = collections.OrderedDict((g, []) for g in GROUP_IDS)
@@ -772,7 +841,8 @@ def run_prefix(args, corpus, gloss, t0):
     chunk_root = os.path.join(args.work, 'chunks')
     chunks = make_chunks(selected, args.prefix) if selected else []
     verify_chunks(chunks, selected)
-    entries, expected, n_rows, changed = write_chunks(chunks, chunk_root, gloss)
+    extra = {'context': read_context(args.context), 'prev': read_prev(args.prev)}
+    entries, expected, n_rows, changed = write_chunks(chunks, chunk_root, gloss, extra)
     removed = remove_stale(chunk_root, [args.prefix], expected)
     mpath = os.path.join(args.work, 'manifest.json')
     old = read_manifest(mpath)
@@ -794,13 +864,16 @@ def main():
     ap.add_argument('--glossary', default=os.path.join(REPO, 'glossary'))
     ap.add_argument('--work', default=os.path.join(REPO, 'work'))
     ap.add_argument('--no-extras', action='store_true', help='full run: skip terms_candidates.tsv / speakers.tsv')
+    ap.add_argument('--dialog-map', help='tools/dialog_map.py output (speakers + conversation order)')
+    ap.add_argument('--context', help='with --keys: tools/update_diff.py context.tsv')
+    ap.add_argument('--prev', help='with --keys: tools/update_diff.py prev.tsv')
     args = ap.parse_args()
     if args.terms_only:
         check(not args.keys, '--terms-only cannot be combined with --keys')
         return run_terms_only(args)
     check(bool(args.keys) == bool(args.prefix), '--keys and --prefix go together')
     t0 = time.time()
-    corpus = build_corpus(args.strings, args.engb)
+    corpus = build_corpus(args.strings, args.engb, load_dialog_map(args.dialog_map))
     gloss = Glossary(args.glossary)
     if args.keys:
         run_prefix(args, corpus, gloss, t0)

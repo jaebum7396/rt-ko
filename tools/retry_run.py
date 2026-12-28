@@ -6,6 +6,8 @@ usage: retry_run.py [--extra FILE] [--jobs N]
 from __future__ import annotations
 import json, os, shutil, subprocess, sys, collections
 
+import check
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W = os.path.join(ROOT, 'work')
 TMP = '/data2/rt-ko/scratch/retry-run'
@@ -32,25 +34,14 @@ def main():
         rounds = sorted(f for f in os.listdir(rdir) if f.startswith(cid + '-r') and f.endswith('.src.tsv'))
         open_r = [f for f in rounds if not os.path.exists(os.path.join(rdir, f[:-8] + '.merged'))]
         name = open_r[-1][:-8] if open_r else '%s-r%d' % (cid, len(rounds) + 1)
-        src = os.path.join(W, 'chunks', man[cid]['group'], cid + '.src.tsv')
+        base = os.path.join(rdir, name)
         have = set()
-        path = os.path.join(rdir, name + '.src.tsv')
-        if os.path.exists(path):
-            have = {ln.split('\t')[0] for ln in open(path, encoding='utf-8') if not ln.startswith('#')}
-        header, add = None, []
-        for ln in open(src, encoding='utf-8'):
-            if ln.startswith('#'):
-                header = ln
-            elif ln.split('\t')[0] in ns and ln.split('\t')[0] not in have:
-                if header:
-                    add.append(header)
-                    header = None
-                add.append(ln)
-        with open(path, 'a', encoding='utf-8') as f:
-            f.writelines(add)
-        tsrc = os.path.join(W, 'chunks', man[cid]['group'], cid + '.terms.tsv')
-        if not os.path.exists(os.path.join(rdir, name + '.terms.tsv')) and os.path.exists(tsrc):
-            shutil.copy(tsrc, os.path.join(rdir, name + '.terms.tsv'))
+        if os.path.exists(base + '.src.tsv'):
+            have = {ln.split('\t')[0] for ln in open(base + '.src.tsv', encoding='utf-8') if not ln.startswith('#')}
+        src = check.load_src(os.path.join(W, 'chunks', man[cid]['group'], cid + '.src.tsv'))
+        with open(base + '.src.tsv', 'a', encoding='utf-8') as f:
+            f.writelines(ln + '\n' for ln in check.pick_lines(src, {int(n) for n in ns - have}))
+        check.copy_side_files(ROOT, cid, man[cid]['group'], base)
     # open rounds -> temporary work tree for run_astra.py
     todo = [f[:-8] for f in os.listdir(rdir) if f.endswith('.src.tsv') and not os.path.exists(os.path.join(rdir, f[:-8] + '.merged'))
             and not os.path.exists(os.path.join(rdir, f[:-8] + '.out.tsv'))]
@@ -58,7 +49,7 @@ def main():
     os.makedirs(os.path.join(TMP, 'chunks', 'retry'))
     chunks = []
     for name in sorted(todo):
-        for ext in ('.src.tsv', '.terms.tsv'):
+        for ext in ('.src.tsv', '.terms.tsv', '.prev.tsv'):
             if os.path.exists(os.path.join(rdir, name + ext)):
                 shutil.copy(os.path.join(rdir, name + ext), os.path.join(TMP, 'chunks', 'retry', name + ext))
         lines = sum(1 for ln in open(os.path.join(rdir, name + '.src.tsv'), encoding='utf-8') if not ln.startswith('#'))

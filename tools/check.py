@@ -17,7 +17,7 @@ Files (relative to --root, default = the repo root; CHUNK_ID = <group>-<NNN>):
   work/manifest.json                       status: pass -> checked, errors -> done (only a checked chunk is moved back);
                                            a running chunk is left alone; only the status text is edited
   work/retry/<chunk>-r<N>.src.tsv          --retry  failing lines only (original n, scene headers kept)
-  work/retry/<chunk>-r<N>.terms.tsv        --retry  copy of <chunk>.terms.tsv
+  work/retry/<chunk>-r<N>.terms.tsv        --retry  copy of <chunk>.terms.tsv (and of <chunk>.prev.tsv if there is one)
   work/retry/<chunk>-r<N>.out.tsv          the retranslation (n TAB korean), written by the runner, read by --merge
   work/retry/<chunk>-r<N>.merged           marker written by --merge once the answer is applied (delete it to merge again)
   Round N is reused until it is merged, then N+1.  --retry refuses a chunk that has an answer not merged yet.
@@ -549,6 +549,35 @@ def retry_rounds(root, chunk):
     return sorted(rounds)
 
 
+def pick_lines(src, ns):
+    """The source lines of ns, each group with the '#' notes in effect: its scene line + the notes right above it."""
+    lines, scene, block, prev_h = [], None, [], False
+    for it in src.items:
+        if it[0] == 'H':
+            if it[1].startswith('# scene:'):
+                scene, block = it[1], [it[1]]
+            elif prev_h:
+                block.append(it[1])
+            else:
+                block = ([scene] if scene else []) + [it[1]]
+            prev_h = True
+            continue
+        prev_h = False
+        if it[1] in ns:
+            lines.extend(block)
+            block = []
+            lines.append(it[2])
+    return lines
+
+
+def copy_side_files(root, chunk, group, base):
+    """terms.tsv and (update chunks) prev.tsv beside a retry input."""
+    for ext in ('.terms.tsv', '.prev.tsv'):
+        p = os.path.join(root, 'work', 'chunks', group, chunk + ext)
+        if os.path.exists(p):
+            shutil.copyfile(p, base + ext)
+
+
 def write_retry(root, r, want_warnings):
     """-> (message, written)"""
     ns = set(n for n, c, _ in r.errors if c in RETRYABLE)
@@ -567,19 +596,8 @@ def write_retry(root, r, want_warnings):
         n_round += 1
     base = os.path.join(d, '%s-r%d' % (r.chunk, n_round))
     src = load_src(os.path.join(root, 'work', 'chunks', r.group, r.chunk + '.src.tsv'))
-    lines, header, shown = [], None, None
-    for idx, it in enumerate(src.items):
-        if it[0] == 'H':
-            header = idx
-        elif it[1] in ns:
-            if header is not None and header != shown:
-                lines.append(src.items[header][1])
-                shown = header
-            lines.append(it[2])
-    atomic_write(base + '.src.tsv', '\n'.join(lines) + '\n')
-    terms = os.path.join(root, 'work', 'chunks', r.group, r.chunk + '.terms.tsv')
-    if os.path.exists(terms):
-        shutil.copyfile(terms, base + '.terms.tsv')
+    atomic_write(base + '.src.tsv', '\n'.join(pick_lines(src, ns)) + '\n')
+    copy_side_files(root, r.chunk, r.group, base)
     return 'r%d: %d line(s) -> %s' % (n_round, len(ns & set(src.by_n)), os.path.relpath(base + '.src.tsv', root)), True
 
 

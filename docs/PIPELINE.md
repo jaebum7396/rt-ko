@@ -3,12 +3,15 @@
 ## 폴더
 | 경로 | 내용 | git |
 |---|---|---|
-| `src/` → `/data2/rt-ko` | `game/`, `template/Strings/`, `ref/korean-patch/` | 제외 |
-| `tools/groups.py` | 경로 → 묶음 (정본) | O |
-| `glossary/*.tsv` | `setting.tsv`, `system.tsv`, `voices.tsv`, `names.tsv` | O |
+| `src/` → `/data2/rt-ko` | `game/`, `engb/<게임 버전>/`(보관한 영어 enGB.json · Version.info), `template*/Strings/`, `ref/korean-patch/` | 제외 |
+| `tools/groups.py` | 경로 → 묶음 (정본), 묶음의 앞뒤 (`family_order`) | O |
+| `glossary/*.tsv` | `setting.tsv`, `system.tsv`, `voices.tsv`, `names.tsv`, `dlc4.tsv` … | O |
+| `glossary/<버전>.notes.md` | 업데이트 청크 지시서에 넣는 줄거리 · 인물 설명 (청크 이름 앞머리가 같은 것) | O |
+| `glossary/dialog_speakers.tsv`, `bark_speakers.tsv` | 원본에 화자가 비어 있는 대화 · 외침의 화자 | O |
 | `work/chunks/<묶음>/<청크>.src.tsv` | 아스트라 입력 | 제외 |
-| `work/chunks/<묶음>/<청크>.keys.tsv` | 줄 번호 → GUID | 제외 |
+| `work/chunks/<묶음>/<청크>.keys.tsv` | 줄 번호 → GUID | O |
 | `work/chunks/<묶음>/<청크>.terms.tsv` | 청크에 나오는 용어만 | 제외 |
+| `work/chunks/<묶음>/<청크>.prev.tsv` | 영어가 바뀐 줄의 옛 영어 · 지금 한국어 (업데이트 청크) | 제외 |
 | `work/manifest.json` | 청크 목록·상태 | O |
 | `work/out/<묶음>/<청크>.tsv` | 아스트라 출력 (번역 결과) | O |
 | `work/check/` | 검사 결과 | O |
@@ -28,7 +31,7 @@
 2	PLAYER	[Lie] I was delayed by the warp.
 3	-	Bolt Pistol
 ```
-- `#`로 시작하는 줄은 장면 머리줄이다. 번역하지 않고 출력에도 넣지 않는다.
+- `#`로 시작하는 줄은 번역가에게 주는 설명이다. 번역하지 않고 출력에도 넣지 않는다. `# scene:`(폴더)는 늘 있고, 업데이트 청크에는 `# order:` · `# dialog:`(대화 이름) · `# 파일:`(화자 없는 외침의 파일 이름) · `# 앞줄:` / `# 뒷줄:`(이미 번역된 이웃 줄, `영어 -> 한국어`)이 더 있다.
 - 열: `n`(청크 안 1부터 읽는 순서), `speaker`, `text`(영어, 이스케이프)
 - speaker: Strings의 `speaker` 그대로 (예: `AbelardCompanion`). `Answer_*` 줄은 `PLAYER` (단 `SoulMarkShift` 설명은 `-`). 화자 없는 Cue와 따옴표로 시작하는 줄(외침 등)은 `?`, 대사가 아닌 글은 `-`.
 - GUID는 넣지 않는다 (토큰 낭비). `<청크>.keys.tsv`: `n<TAB>GUID<TAB>Strings 상대 경로`.
@@ -76,4 +79,15 @@
 - 원본 enGB.json에서 시작해 번역된 GUID의 `Text`만 바꾼다. 번역이 없는 줄은 지금 한글패치 문장 → 없으면 영어 순으로 채운다.
 - 출력 형식은 원본과 같게 (BOM 없음, CRLF, 들여쓰기 2칸).
 - 설치 zip: `enGB.json` + `FontKorean/` + 설치 안내 ("자동 갱신 모드 KoreanPatch_AutoUpdate를 먼저 지울 것"이 첫 줄).
-- 게임 업데이트: 이전·새 enGB.json을 비교해 바뀐·새 GUID만 청크로 만든다.
+- 같은 GUID가 여러 청크에 있으면 나중 묶음의 번역을 쓴다: 원래 묶음(`w1-…`, `w2-…`) → 업데이트 묶음(`u172-…`). 게임에서 없어진 GUID는 버려진다.
+
+## 게임 업데이트 — `u<버전>-<이름>` 묶음
+원래 298청크는 고치지 않는다. 새 줄과 바뀐 줄만 새 묶음으로 만들고, 같은 GUID는 새 묶음이 이긴다.
+옛 영어 파일이 없어도 된다 — 옛 영어는 `work/chunks/*/*.src.tsv`에 남아 있다.
+
+1. 새 영어 `enGB.json`과 `Version.info`를 `src/engb/<버전>/`에 보관한다. 모드 템플릿 tar에서 `Strings/`는 `src/template-<버전>/Strings`에, `Blueprints/`는 임시 폴더에 푼다.
+2. `tools/dialog_map.py <Blueprints>` → 줄마다 화자 · 대화 · 읽는 순서. 화자가 빈 대화는 `glossary/dialog_speakers.tsv`에 읽고 정한 값을 적는다.
+3. `tools/update_diff.py` → `new.keys`, `changed.keys`, `removed.tsv`, `prev.tsv`(옛 영어 · 지금 한국어), `context.tsv`(이미 번역된 대화에 끼어든 줄의 앞뒤). **청크를 만들기 전에 한 번만** 돌린다. 새 청크가 생긴 뒤에는 그 줄도 번역한 줄로 본다.
+4. `extract.py --keys … --prefix u172-dlc4 --dialog-map … --context …` → 새 줄 청크. 바뀐 줄은 `--prefix u172-edit --prev prev.tsv`로 따로 만든다.
+5. 바뀐 줄 청크의 지시서에는 "지금 한국어를 새 영어와 달라진 만큼만 고친다"가 붙는다 (`<청크>.prev.tsv`가 있으면 run_astra.py가 넣는다).
+6. 번역 → check.py → `name_clash.py` → `build.py enGB --orig src/engb/<버전>/enGB.json`.

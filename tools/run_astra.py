@@ -8,6 +8,8 @@
 Contract: docs/PIPELINE.md (chunk files, manifest, usage.tsv, out/).  Python 3.8, stdlib only.
 
 Per chunk: <root>/run/<chunk>/{src.tsv, terms.tsv, brief.md} -> codex -> out.tsv -> <root>/out/<group>/<chunk>.tsv.
+Two optional inputs of a game update: <chunk>.prev.tsv (old English + current Korean of lines whose English changed,
+copied beside src.tsv) and glossary/<first part of the chunk id>.notes.md (story and cast notes, put into the brief).
 The JSONL event stream decides success (turn.completed / turn.failed); the exit status is only a hint.
 Only the main thread writes manifest.json and usage.tsv; worker threads run codex and report back.
 
@@ -43,9 +45,14 @@ BRIEF_HEADER = (
     '# Task: translate chunk %s into Korean\n'
     '\n'
     'Translate `src.tsv` (columns: n, speaker, English text) into Korean for a Warhammer 40,000: Rogue Trader '
-    'fan patch, following the style guide below exactly. Lines starting with `#` are scene headers: do not '
+    'fan patch, following the style guide below exactly. Lines starting with `#` are notes for you: do not '
     'translate them and do not put them in the output. Speaker `PLAYER` = a player line or choice, '
     '`?` = unknown speaker, `-` = not a spoken line (names, UI, descriptions).\n'
+    '`#` notes: `# scene:` = the group of game files, `# dialog:` = one conversation in it, `# order:` = '
+    'conversation lines follow the flow of the dialogue (a `PLAYER` line is followed by the reply to it), '
+    '`# 파일:` = file name of a line without a known speaker (often tells who speaks), `# 앞줄:` / `# 뒷줄:` = '
+    'neighbouring lines that are already translated (English -> Korean): keep their wording, register and '
+    'forms of address.\n'
     '\n'
     'Output: write `out.tsv` in the current directory, one line per n, same order as `src.tsv`: '
     '`n<TAB>Korean`. Every n exactly once, no header, no notes. Keep the escapes exactly as in the input '
@@ -185,9 +192,23 @@ def md_table(header, rows):
     return '\n'.join(out)
 
 
-def build_brief(cid, style_text, terms, voices):
+PREV_NOTE = (
+    '## 이 청크는 고치는 일이다\n\n'
+    '이 청크의 줄은 게임 업데이트로 영어가 조금 바뀐 줄이다. `prev.tsv` (n, 이전 영어, 지금 한국어)를 먼저 읽는다.\n\n'
+    '- 지금 한국어는 사람이 검수한 문장이다. 새로 번역하지 말고, 이전 영어와 `src.tsv`의 영어를 견주어 바뀐 만큼만 고친다.\n'
+    '- 뜻이 그대로면(문장부호 · 철자 · 어순만 바뀜) 지금 한국어를 글자 그대로 다시 쓴다.\n'
+    '- 태그 · 변수 · 숫자는 `src.tsv`와 똑같이 맞춘다.\n'
+    '- `out.tsv`에는 고친 줄과 그대로 둔 줄을 모두 쓴다.')
+
+
+def build_brief(cid, style_text, terms, voices, notes='', prev=False):
     """terms: rows english/korean/memo; voices: rows speaker/description (already limited to this chunk)."""
-    blocks = [(BRIEF_HEADER % cid).rstrip(), '---', style_text.strip(), '---']
+    blocks = [(BRIEF_HEADER % cid).rstrip()]
+    if prev:
+        blocks.append(PREV_NOTE)
+    blocks += ['---', style_text.strip(), '---']
+    if notes.strip():
+        blocks += [notes.strip(), '---']
     sec = ['## 이 청크의 용어', '']
     if terms:
         sec += ['이 표가 위 용어집과 다르면 이 표를 따른다.', '',
@@ -243,9 +264,21 @@ def prepare(args, root, chunk):
         shutil.copyfile(terms_path, os.path.join(rundir, 'terms.tsv'))
     else:
         open(os.path.join(rundir, 'terms.tsv'), 'w').close()
+    prev_path = os.path.join(root, 'chunks', group, cid + '.prev.tsv')
+    prev_copy = os.path.join(rundir, 'prev.tsv')
+    prev = os.path.isfile(prev_path)
+    if prev:
+        shutil.copyfile(prev_path, prev_copy)
+    elif os.path.exists(prev_copy):
+        os.remove(prev_copy)
+    notes = ''
+    notes_path = os.path.join(os.path.dirname(args.voices), cid.split('-')[0] + '.notes.md')
+    if os.path.isfile(notes_path):
+        with open(notes_path, encoding='utf-8') as f:
+            notes = f.read()
     ns, speakers = read_src(src)
     terms = [r for r in read_tsv(terms_path) if not is_terms_header(r)]
-    brief = build_brief(cid, style, terms, voice_rows(read_tsv(args.voices), speakers))
+    brief = build_brief(cid, style, terms, voice_rows(read_tsv(args.voices), speakers), notes, prev)
     with open(os.path.join(rundir, 'brief.md'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(brief)
     return Job(cid, group, chunk.get('words', 0), rundir, ns, len(brief.encode('utf-8')))

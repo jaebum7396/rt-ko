@@ -11,7 +11,9 @@
 --root 는 work/ 가 들어 있는 폴더 (기본: 저장소 루트). work/ 폴더 자체를 줘도 알아본다.
 원본·한글패치·글꼴 모드는 항상 저장소의 src/ 에서 읽는다 (--orig, --patch 로 바꿀 수 있다).
 쓰는 청크: work/manifest.json 이 있으면 상태가 done·checked 인 청크만 (--status 로 바꿈, any = 전부), 없으면 work/out 전부.
-같은 GUID가 여러 청크에 있으면 경로 순서가 뒤인 것이 이긴다.
+같은 GUID가 여러 청크에 있으면 나중 묶음의 것이 이긴다: 원래 묶음(w1-…, w2-…) 다음에 게임 업데이트 묶음(u172-…).
+업데이트로 영어가 바뀐 줄은 옛 청크에도 남아 있어서, 여기서 새 번역으로 바뀐다 (통계의 '업데이트로 바꿈').
+게임에서 없어진 GUID는 원본에 자리가 없으니 버려진다.
 
 원본 enGB.json 의 모양 (직접 확인한 것):
   BOM 없음, CRLF, 들여쓰기 2칸, "키": 값 (콜론 뒤 공백 하나), 항목 하나 = 4줄 (GUID / Offset / Text / 닫는 괄호),
@@ -30,6 +32,8 @@ import sys
 import time
 import zipfile
 from pathlib import Path
+
+from groups import family_order, family_version
 
 REPO = Path(__file__).resolve().parent.parent
 GAME_ENGB = Path('src/game/WH40KRT_Data/StreamingAssets/Localization/enGB.json')
@@ -177,7 +181,8 @@ def load_manifest(work):
 
 def load_translations(work, statuses=None):
     """work/out/<묶음>/<청크>.tsv 와 work/chunks/<묶음>/<청크>.keys.tsv -> ({GUID: 한국어}, 통계, 메모, 건너뜀).
-    같은 GUID가 여러 청크에 있으면 경로 순서가 뒤인 것이 이긴다 (겹침은 센다).
+    같은 GUID가 여러 청크에 있으면 나중 묶음(groups.family_order)의 것이 이긴다. 업데이트 묶음이 원래 묶음을
+    바꾸는 것은 정상이라 update 로, 같은 급의 묶음끼리 겹친 것은 conflict 로 센다.
 
     statuses: manifest 상태 필터. None = manifest 가 있으면 done·checked 만 (new·running·failed·limit 청크의 out 은
     낡았거나 미완이다: 다시 뽑아 n 번호가 바뀐 청크의 옛 out 을 쓰면 엉뚱한 줄에 번역이 붙는다), 없으면 전부.
@@ -202,7 +207,8 @@ def load_translations(work, statuses=None):
                 die('--status 를 쓰려면 %s 가 필요하다 (필터 없이 쓰려면 --status any)' % (work / 'manifest.json'))
             status_of = {c.get('id'): c.get('status') for c in man.get('chunks', [])}
 
-    files = sorted(out_root.rglob('*.tsv')) if out_root.is_dir() else []
+    files = list(out_root.rglob('*.tsv')) if out_root.is_dir() else []
+    files.sort(key=lambda p: (family_order(p.parent.name), p.name))
     for p in files:
         if p.name.endswith(('.keys.tsv', '.src.tsv', '.terms.tsv')):
             continue
@@ -252,11 +258,14 @@ def load_translations(work, statuses=None):
             if '\t' in ko:
                 st['tab'] += 1
                 note('%s: n=%d 번역에 탭이 있다' % (chunk, n))
-            if guid in tr and tr[guid] != ko and owner[guid] != chunk:
-                st['conflict'] += 1
-                note('%s: %s 가 %s 와 겹침 (뒤의 것 사용)' % (chunk, guid, owner[guid]))
+            if guid in tr and owner[guid][0] != chunk:
+                if family_version(owner[guid][1]) != family_version(p.parent.name):
+                    st['update'] += 1
+                elif tr[guid] != ko:
+                    st['conflict'] += 1
+                    note('%s: %s 가 %s 와 겹침 (뒤의 것 사용)' % (chunk, guid, owner[guid][0]))
             tr[guid] = ko
-            owner[guid] = chunk
+            owner[guid] = (chunk, p.parent.name)
             st['rows'] += 1
         missing = len(set(keys) - seen)
         if missing:
@@ -267,14 +276,16 @@ def load_translations(work, statuses=None):
 
 
 def game_version(orig_path, work):
-    """StreamingAssets/Version.info 의 a.b.c.d -> 없으면 manifest 의 source_build."""
-    vi = Path(orig_path).parent.parent / 'Version.info'
-    try:
-        m = re.search(r'\b\d+\.\d+\.\d+\.\d+\b', vi.read_text(encoding='utf-8', errors='replace'))
-        if m:
-            return m.group(0)
-    except OSError:
-        pass
+    """Version.info 의 a.b.c.d -> 없으면 manifest 의 source_build.
+    Version.info 는 enGB.json 옆(보관본 /data2/rt-ko/engb/<버전>/)이나 한 단계 위(게임의 StreamingAssets)에 있다."""
+    here = Path(orig_path).resolve().parent
+    for vi in (here / 'Version.info', here.parent / 'Version.info'):
+        try:
+            m = re.search(r'\b\d+\.\d+\.\d+\.\d+\b', vi.read_text(encoding='utf-8', errors='replace'))
+            if m:
+                return m.group(0)
+        except OSError:
+            pass
     man = load_manifest(work)
     return man.get('source_build') if man else None
 
@@ -353,9 +364,10 @@ def cmd_enGB(a):
     print('%s  %s줄  %s  sha256 %s' % (out, format(len(guids), ','), human(len(data)), digest[:16]))
     print('  번역 %s · 한글패치 %s · 영어 %s  (fallback=%s, 원본 재현 %s)'
           % (format(n_ours, ','), format(n_patch, ','), format(n_en, ','), a.fallback, '일치' if ident else '불일치'))
-    print('  번역 읽음: 청크 %d · 줄 %s%s' % (st['chunks'], format(st['rows'], ','),
-                                       (' · 건너뜀(manifest 상태) ' + ' '.join('%s %d' % kv for kv in sorted(skipped.items())))
-                                       if skipped else ''))
+    print('  번역 읽음: 청크 %d · 줄 %s%s%s' % (st['chunks'], format(st['rows'], ','),
+                                         ' · 업데이트로 바꿈 %s' % format(st['update'], ',') if st['update'] else '',
+                                         (' · 건너뜀(manifest 상태) ' + ' '.join('%s %d' % kv for kv in sorted(skipped.items())))
+                                         if skipped else ''))
     if not st['chunks']:
         warn('쓸 수 있는 번역이 하나도 없다 (찾은 곳: %s) — --root 를 확인할 것%s'
              % (work / 'out', ' (상태 필터를 끄려면 --status any)' if skipped else ''))

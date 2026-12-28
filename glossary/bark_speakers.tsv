@@ -1,0 +1,29 @@
+# 대화 블루프린트 밖의 외침(bark) 가운데 Strings 에 화자가 없는 것: 경로 정규식 -> 화자. extract.py 가 위에서부터 처음 맞는 줄을 쓴다 (RTKO-44).
+# 화자의 \1 은 정규식의 첫 묶음. 여기 없는 외침은 화자가 ? 로 남고, 청크에 파일 이름이 적힌다.
+pattern	speaker
+Units/Companions/(\w+Companion)/	\1
+FinalCompanions/(Chorda|Uralon|Winterscale)_Features/	\1_Companion
+/GW_WhatTheHell_(\w+?)_(?:bark_)?Bark_	\1Companion
+/InMyDream_StellaRReaction_bark	YrlietCompanion
+/(?:AZ_BernartPromisesMiracle)	ST_Bernart
+/(?:EM_Bernart)	DLC4_Bernart
+/(?:DeathTempleStella|StellaFarewell|InMyDream_StellaR?|Bark_FalseCycle_Stella)_	StellaCompanion
+_Stella_bark	StellaCompanion
+/AZ_(?:Stella(?:Burns|FollowsVoice|Pleads|ReadyToDie|WaitsForRT)|LastStella|KillOthersFirst|WhyYouLeft)_	StellaCompanion
+/(?:BAT_Stella|EM_Stella|PR_StellaPrisonCell|SR_StellaAfter|SR_ThisPlaceIsCursed)	StellaCompanion
+/(?:AE_JollyGrimAfterBark|AE_BernartIsTakenCareOf)	AE_DancingWoman
+/BA_ClaudiusPrays	BA_Claudius
+/BAT_ProphetsPrayer	Lucius_Neutral_BAT
+/GW_Autarch	GW_Autarch_Conversation
+/GW_Bonesinger	GW_Bonesinger
+/GW_Farseer	GW_Farseer_Ridhail
+/GW_Lucius	Lucius_Support_NPC
+/CH_HeadClerk_bark	CH_HeadClerk
+/(?:PR_Daemon|PR_DefeatedDaemon|SariannaDemon_)	SariannaDemon_Phase1_Unit
+/ASE_ArgentaKilling_bs_Argenta	ArgentaCompanion
+/ASE_JocastaDecks	MasterofDiscipline
+/CSE_(?:CassiaFight|SadSpeech)	CassiaCompanion
+/PSE_(?:Engine|Pasqal)	PascalCompanion
+/USE_Ulfar	UlfarCompanion
+RavorWarningBark	VoidMaster
+/StellaRequestAnswer_	PLAYER

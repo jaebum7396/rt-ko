@@ -1,6 +1,6 @@
 # 원본 형식 (RTKO-8)
 
-게임 1.6.1.514 (2026-07-17, Steam build 24257885). 원본은 `src/` → `/data2/rt-ko`.
+게임 1.6.1.514 (2026-07-17, Steam build 24257885) 기준으로 썼고, 1.7.2.2549 (2026-12-23, build 27628873)에서 달라진 것은 6절에 있다. 원본은 `src/` → `/data2/rt-ko`.
 
 ## 1. 게임이 읽는 파일 — `src/game/WH40KRT_Data/StreamingAssets/Localization/<locale>.json`
 - 언어: enGB deDE esES frFR jaJP ruRU trTR zhCN (+ dev, Sound). 한국어 칸은 없다.
@@ -18,7 +18,7 @@
   - `speaker`, `speakerGender`(Male/Female/n/a): 화자 — 대사 20,220줄에 있다, 화자 497명
   - `comment`: 개발자 메모(러시아어) 1,152줄 — 상황 설명이라 번역 맥락으로 쓸 만하다
   - `languages[]`: 언어별 `text`, `translated_from`, `original_text`, `traits[]`
-- 대사 파일 이름: `Cue_0003_Text`(NPC 대사), `Answer_0001_Text`(플레이어 선택지), `Answer_N_SoulMarkShift.Description` 등. 같은 폴더 = 한 장면(대화 블루프린트). 대화 나무 구조는 템플릿에 없어서, 순서는 번호로 어림한다.
+- 대사 파일 이름: `Cue_0003_Text`(NPC 대사), `Answer_0001_Text`(플레이어 선택지), `Answer_N_SoulMarkShift.Description` 등. 같은 폴더 = 한 장면(대화 블루프린트). 파일 번호는 대화 순서가 아니다. 대화 나무는 Strings에는 없고 같은 tar의 `Blueprints/`에 있다 (6절).
 
 ## 3. 분량 (번역 대상 75,496줄 / 1,795,931단어)
 | 묶음 | 줄 | 단어 |
@@ -53,3 +53,10 @@
 - `enGB.json`: 77,689줄(우리 원본보다 2줄 적다), 76,711줄에 한글
 - `font/FontKorean/`: UMM 모드 (`FontKorean.dll` + `Resources/notosanskr` 에셋번들, 폴백 글꼴) → 재사용
 - `autoupdate/`: 게임을 켤 때마다 enGB.json을 받아 덮어쓴다 → 우리 패치와 함께 쓰면 안 된다
+
+## 6. 1.7.2.2549 (DLC 4)에서 달라진 것
+- enGB.json 85,598줄. 모든 GUID에 Strings 파일이 있다 (Strings 85,789개).
+- Strings 파일의 `speaker`, `speakerGender`, `comment`, `ownerGuid`, `source`, `string_traits`가 최상위에서 **`languages_meta` 아래로** 옮겨졌다 (DLC 4만이 아니라 전부). extract.py는 두 자리를 다 읽는다.
+- `speaker`가 빈 대사가 많다 (DLC 4 Cue 3,082개 가운데 1,196개). 화자는 블루프린트에 있다.
+- 템플릿 tar의 `Blueprints/World/Dialogs/…/*.jbp`, `Blueprints/DLC/…/*.jbp`가 대화 나무다: `BlueprintDialog.FirstCue` → `BlueprintCue.Answers` / `Continue` → `BlueprintAnswersList` → `BlueprintAnswer.NextCue`. 대사의 `Speaker.m_Blueprint`가 화자 유닛이고, `NoSpeaker`는 해설이다.
+- 글의 GUID는 `Text.m_Key`에, 이름이 `*_.Text_String.json`인 공유 문자열은 `Text.Shared.stringkey`에 있다. `tools/dialog_map.py`가 둘 다 읽는다.

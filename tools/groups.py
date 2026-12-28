@@ -18,8 +18,20 @@ GROUPS = [
     ('w2-dlc1',       'RTKO-28',     'DLC1',                   ['DLC/DLC1']),
     ('w2-dlc2',       'RTKO-36',     'DLC2',                   ['DLC/DLC2']),
     ('w2-dlc3',       'RTKO-37',     'DLC3',                   ['DLC/DLC3']),
+    ('w2-dlc4',       'RTKO-46',     'DLC4',                   ['DLC/DLC4']),
 ]
 SKIP_PREFIXES = ['World/Test', 'World/Dialogs/Test_Areas', 'Credits/', 'Test/']
+
+
+def family_version(name: str) -> str:
+    """청크 묶음이 어느 게임 업데이트에서 생겼나. 원래 묶음(GROUPS)은 '', 업데이트 묶음은 앞머리 (u172-dlc4 -> u172)."""
+    return '' if name in [g[0] for g in GROUPS] else name.split('-')[0]
+
+
+def family_order(name: str):
+    """청크 묶음의 앞뒤. 원래 묶음이 먼저, 업데이트 묶음이 나중이다. 같은 GUID가 두 묶음에 있으면 나중 것이 이긴다
+    — 업데이트로 영어가 바뀐 줄은 옛 청크에도 그대로 남아 있다."""
+    return family_version(name), name
 
 
 def group_of(rel_path: str) -> str:
