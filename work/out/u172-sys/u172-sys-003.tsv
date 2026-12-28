@@ -187,7 +187,7 @@
 187	쇠락하는 종족의 격노
 188	이단심문소 척탄병
 189	이단심문소 멜타 사수
-190	집행관 샐
+190	샐 집행관
 191	집행관이 {g|Encyclopedia:HitPoints}체력{/g}이 가득 찬 대상에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면, 대상의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 <b>10</b>%만큼 추가 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.
 192	대상이 집행관을 상대로 하는 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 −<b>50</b>% 감소합니다.
 193	냉정한 계산

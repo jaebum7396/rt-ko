@@ -1,10 +1,12 @@
 {"errors": [],
 "warnings": [
+ {"n": 3, "code": "glossary", "detail": "Deliverance -> 구원/해방 not found"},
  {"n": 3, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 11, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 13, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 17, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 19, "code": "glossary", "detail": "The Lost -> 길 잃은 자들 not found"},
+ {"n": 28, "code": "glossary", "detail": "Canvas -> 캔버스 not found"},
  {"n": 32, "code": "glossary", "detail": "Old Man -> 노인 not found"},
  {"n": 54, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 59, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
@@ -17,12 +19,14 @@
  {"n": 100, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 105, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 111, "code": "glossary", "detail": "The Undying -> 불사 not found"},
- {"n": 117, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 114, "code": "glossary", "detail": "Origins -> 기원 not found"},
  {"n": 117, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 117, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 132, "code": "glossary", "detail": "Stare into the Abyss -> 심연 응시 not found"},
  {"n": 138, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 154, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 177, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
  {"n": 185, "code": "glossary", "detail": "The Undying -> 불사 not found"},
- {"n": 188, "code": "glossary", "detail": "The Undying -> 불사 not found"}
+ {"n": 188, "code": "glossary", "detail": "The Undying -> 불사 not found"},
+ {"n": 201, "code": "glossary", "detail": "Let Them Come -> 덤비게 두어라 not found"}
 ]}

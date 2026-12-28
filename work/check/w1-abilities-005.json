@@ -1,7 +1,6 @@
 {"errors": [],
 "warnings": [
  {"n": 10, "code": "glossary", "detail": "Path -> 길 not found"},
- {"n": 13, "code": "glossary", "detail": "Focus -> 집중 not found"},
  {"n": 16, "code": "glossary", "detail": "Skill -> 기량 not found"},
  {"n": 24, "code": "glossary", "detail": "Skill -> 기량 not found"},
  {"n": 110, "code": "glossary", "detail": "Deadly Precision -> 치명적인 정밀함 not found"},
@@ -13,7 +12,9 @@
  {"n": 161, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 162, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 167, "code": "glossary", "detail": "PER -> 지각 not found"},
+ {"n": 238, "code": "glossary", "detail": "this creature -> 이 대상/이 개체/이 생명체 not found"},
  {"n": 240, "code": "glossary", "detail": "PER -> 지각 not found"},
+ {"n": 249, "code": "glossary", "detail": "Growl -> 그로울 not found"},
  {"n": 267, "code": "glossary", "detail": "Waiting -> 대기 not found"},
  {"n": 294, "code": "length", "detail": "ratio 0.22 (ko 4 / en 18 chars, allowed 0.25-1.60)"},
  {"n": 335, "code": "length", "detail": "ratio 0.23 (ko 5 / en 22 chars, allowed 0.25-1.60)"},

@@ -2,6 +2,7 @@
 "warnings": [
  {"n": 73, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
  {"n": 84, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 123, "code": "glossary", "detail": "Message -> 전언/메시지 not found"},
  {"n": 125, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 155, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
  {"n": 159, "code": "glossary", "detail": "People -> 사람들/인구 not found"},

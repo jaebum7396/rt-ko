@@ -21,7 +21,7 @@
 21	사이버 마스티프 턱
 22	엔진 아가리
 23	엑토플라즘 연사
-24	엑토플라즈마 캐논
+24	엑토플라스마 캐논
 25	플레이머
 26	플라스마 캐논
 27	충전된 엑토플라즘
@@ -94,11 +94,11 @@
 94	전광석화 후려치기
 95	후려치는 발톱
 96	황홀경의 채찍
-97	오클루딩 스피어는 모든 {g|Encyclopedia:DamageGlossary}피해{/g}와 대부분의 일반 효과에 면역입니다. 지배하던 생명체가 죽으면 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다.
+97	차폐 구체는 모든 {g|Encyclopedia:DamageGlossary}피해{/g}와 대부분의 일반 효과에 면역입니다. 지배하던 생명체가 죽으면 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다.
 98	무적
 99	부패의 축복
 100	너글의 힘이 보호막을 생성하여 숙주에게 {g|Encyclopedia:MovementPoints}이동력{/g} +3을 부여합니다. 숙주의 임시 {g|Encyclopedia:HitPoints}체력{/g}이 0이 되면 보호막이 제거됩니다.
-101	이 보호막은 숙주에게 {g|Encyclopedia:MovementPoints}이동력{/g} +3을 부여하며, 숙주의 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}이 0이 되면 제거됩니다. 이때 보호막이 폭발해 숙주가 죽고, 오클루딩 스피어에 10의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다. 숙주의 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}이 0보다 높으면 다음 {g|Encyclopedia:Round}라운드{/g}에 보호막이 사라지고 독성 구름이 생성됩니다. 구름은 전투 종료 시까지 숙주의 적에게 피해를 주고 숙주의 아군을 치유합니다.
+101	이 보호막은 숙주에게 {g|Encyclopedia:MovementPoints}이동력{/g} +3을 부여하며, 숙주의 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}이 0이 되면 제거됩니다. 이때 보호막이 폭발해 숙주가 죽고, 차폐 구체에 10의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다. 숙주의 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}이 0보다 높으면 다음 {g|Encyclopedia:Round}라운드{/g}에 보호막이 사라지고 독성 구름이 생성됩니다. 구름은 전투 종료 시까지 숙주의 적에게 피해를 주고 숙주의 아군을 치유합니다.
 102	크로노스 근처에서는 이 생명체가 약해집니다.\n{g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}과 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}이 <u>(10 + 5 × 크로노스의 강인함 {g|Encyclopedia:Bonus}보너스{/g})</u>만큼 감소합니다.
 103	교란장
 104	이 생명체는 주변 생명체의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}과 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}을 <u>(10 + 5 × 크로노스의 강인함 {g|Encyclopedia:Bonus}보너스{/g})</u>만큼 감소시키는 특수한 오라에 둘러싸여 있습니다.
@@ -179,7 +179,7 @@
 179	검투사의 표식이 있는 캐릭터는 카이메라의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 됩니다.
 180	검투사의 표식
 181	주인의 존재감
-182	비스트마스터가 죽을 때까지 카이메라 핀드는 {g|Encyclopedia:MovementPoints}이동력{/g} +2, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g} +10%, {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}의 {g|Encyclopedia:DamageGlossary}피해{/g} +100%를 얻습니다.
+182	비스트마스터가 죽을 때까지 흉악한 카이메라는 {g|Encyclopedia:MovementPoints}이동력{/g} +2, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g} +10%, {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}의 {g|Encyclopedia:DamageGlossary}피해{/g} +100%를 얻습니다.
 183	{g|Encyclopedia:ToxicDamage}독성 피해{/g}를 줍니다. 대상은 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공하지 못하면 {g|Encyclopedia:ProneEffect}넘어짐{/g}과 {g|Encyclopedia:ToxinEffect}중독{/g} (6)을 받습니다.
 184	갈기갈기 찢기
 185	발톱과 갈고리발톱

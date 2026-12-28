@@ -2,7 +2,7 @@
 2	순결한 아퀼라
 3	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n사이버 이글의 {g|Encyclopedia:WarhammerPerception}지각{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 +20 증가하고, 주는 피해가 +250% 증가합니다.\n사이버 이글이 {g|f:1e22c265a12744cc95a03d26b6c3cef9}방해받는{/g} 적의 공격을 {g|Encyclopedia:DodgeGlossary}회피{/g}할 때마다, 해당 적은 자신을 공격하며 피해가 +100% 증가합니다. 이 공격은 {g|Encyclopedia:BlockChance}방패 막기{/g}, {g|Encyclopedia:Parry}막기{/g}, {g|Encyclopedia:DodgeGlossary}회피{/g}가 불가능합니다.
 4	광기의 바람
-5	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신자\n사이버 이글의 {g|Encyclopedia:WarhammerPerception}지각{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 +20 증가하고, 주는 피해가 +250% 증가합니다.\n매 {g|Encyclopedia:Round}라운드{/g} 시작 시 모든 아군 캐릭터가 {g|f:90f1c90ae52342fda66f67d43e988286}미끼{/g} 효과를 2중첩 얻습니다.
+5	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도\n사이버 이글의 {g|Encyclopedia:WarhammerPerception}지각{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 +20 증가하고, 주는 피해가 +250% 증가합니다.\n매 {g|Encyclopedia:Round}라운드{/g} 시작 시 모든 아군 캐릭터가 {g|f:90f1c90ae52342fda66f67d43e988286}미끼{/g} 효과를 2중첩 얻습니다.
 6	아퀼라의 헌신
 7	로그 트레이더의 사역마 정비소를 영구적으로 개량하는 키트입니다. 어느 정비소에 사용해도 두 정비소가 모두 개량됩니다.\n<i>! 개량 키트는 번호순으로만 사용할 수 있습니다.</i>\n<i>! 로그 트레이더의 아키타입이 오버시어일 때만 사용할 수 있습니다.</i>
 8	사역마 정비소 개량 키트 I
@@ -15,7 +15,7 @@
 15	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n사이버 마스티프의 {g|Encyclopedia:MaxWounds}최대 체력{/g}이 +50% 증가하고, 주는 피해가 +250% 증가합니다.\n사이버 마스티프가 주는 피해가 쓰러뜨린 적 하나당 +20%, 의식 불명인 아군 캐릭터 하나당 +200% 증가합니다.
 16	전쟁의 사냥개
 17	<u>(오버시어의 {g|Encyclopedia:SkillCoercion}위협{/g} / 5)</u>
-18	필요 조건: 인습타파 — 광신자\n사이버 마스티프의 최대 체력이 +50% 증가하고, 주는 피해가 +250% 증가합니다.\n{g|f:7d75105e9e224ceab784932c12a26757}보호받는{/g} 아군이 받을 모든 피해를 사이버 마스티프가 대신 받습니다. {g|f:a63088cd6402424b8ec0c508e5143083}보호 중{/g}인 사이버 마스티프가 받는 모든 피해가 −{uip|DamageResist|7108aa88cc5a4099a543f5f57741156c}% 감소합니다.
+18	필요 조건: 인습타파 — 광신도\n사이버 마스티프의 최대 체력이 +50% 증가하고, 주는 피해가 +250% 증가합니다.\n{g|f:7d75105e9e224ceab784932c12a26757}보호받는{/g} 아군이 받을 모든 피해를 사이버 마스티프가 대신 받습니다. {g|f:a63088cd6402424b8ec0c508e5143083}보호 중{/g}인 사이버 마스티프가 받는 모든 피해가 −{uip|DamageResist|7108aa88cc5a4099a543f5f57741156c}% 감소합니다.
 19	충성의 귀감
 20	{g|Encyclopedia:VeilThickness}베일 손상{/g}이 0으로 바뀝니다. 사이버 레이븐 주변 반경 4칸 이내 모든 아군의 {g|f:3ddbf131cbd54087a665d4b2e026b0f2}워프 화상{/g}과 {g|f:26be6a9ad4c540a4921f25834a2f420f}영혼 화상{/g} 효과를 제거합니다.
 21	황금 옥좌의 빛
@@ -27,13 +27,13 @@
 27	고통의 향연
 28	이 능력을 사용하면 사이버 레이븐 주변 반경 4칸 이내의 모든 적이 {g|Encyclopedia:PsyRating}사이 등급{/g} 5에 해당하는 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 유발합니다. 단, {g|f:de9ae96560504c13af0825e60e397b2c}워프 생물{/g} 특성을 가진 데몬은 제외됩니다. 이 효과로 데몬이 소환되지는 않습니다.\n<i>참고:</i> 페릴 오브 더 워프 발동에 따라 적용되는 효과에서는 이를 발동으로 간주하지 않습니다.
 29	마녀의 짐
-30	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신자\n사이버 레이븐의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 +25 증가합니다.\n오버시어가 {g|f:0818714dfe324d8bbfbd6a6f3ac0b2f6}마녀의 짐{/g} 능력을 얻습니다.
+30	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도\n사이버 레이븐의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 +25 증가합니다.\n오버시어가 {g|f:0818714dfe324d8bbfbd6a6f3ac0b2f6}마녀의 짐{/g} 능력을 얻습니다.
 31	이머티리움 촉매
 32	필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신도\n서보 스컬 군집의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}과 {g|Encyclopedia:WarhammerIntelligence}지능{/g}이 +20 증가합니다.\n오버시어가 {g|f:a115669547864ccc816f0598a404e816}감시 대상{/g}인 제노스, 사이커, 데몬을 공격하면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}와 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시하며, 해당 공격은 {g|Encyclopedia:BlockChance}방패 막기{/g}와 {g|Encyclopedia:Parry}막기{/g}가 불가능합니다.
 33	불결한 자에게 자비는 없다
 34	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도\n서보 스컬 군집의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}과 {g|Encyclopedia:WarhammerIntelligence}지능{/g}이 +20 증가합니다.\n{g|f:a115669547864ccc816f0598a404e816}감시 대상{/g}인 적은 오버시어를 상대로 하는 모든 판정에 자동으로 실패합니다.
 35	불경한 우상
-36	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신자\n서보 스컬 군집의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}과 {g|Encyclopedia:WarhammerIntelligence}지능{/g}이 +20 증가합니다.\n서보 스컬 군집 주변 반경 4칸 이내에 아군이 하나라도 있으면 이 사역마는 비활성화되지 않습니다.
+36	필요 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도\n서보 스컬 군집의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}과 {g|Encyclopedia:WarhammerIntelligence}지능{/g}이 +20 증가합니다.\n서보 스컬 군집 주변 반경 4칸 이내에 아군이 하나라도 있으면 이 사역마는 비활성화되지 않습니다.
 37	끝없는 불침번
 38	통치자의 표식
 39	이 피스톨로 공격하면 {g|Encyclopedia:MeltingEffect}융해{/g} 효과를 부여합니다.\n<indent=5%>{g|Encyclopedia:SkillPersuasion}설득{/g} +5</indent>
@@ -44,7 +44,7 @@
 44	사이커 지팡이의 고유 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 두 번 사용할 때마다 두 번째 사용 시 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|b5ce0059e2f74fe8ac938a92125ac344} 증가합니다.
 45	심연의 도관
 46	착용자의 {g|Encyclopedia:Ability}능력{/g} 대상이 된 아군은 1{g|Encyclopedia:Round}라운드{/g} 동안 착용자의 {g|Encyclopedia:ArmourPenetration}방어 관통{/g}의 +20%와 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}의 +30%를 얻습니다.\n해당 아군이 착용자의 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 치명타 {g|Encyclopedia:HitSequenceGlossary}명중{/g}에 성공하면, 착용자의 다음 공격은 반드시 치명타가 됩니다.
-47	심연의 방적자 장갑
+47	심연의 직조자 장갑
 48	착용자의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 10, {g|Encyclopedia:Parry}막기{/g}가 10% 증가합니다.
 49	적응형 장갑
 50	착용자의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 +10, {g|Encyclopedia:WarhammerStrength}근력{/g}이 +5 증가합니다.
@@ -68,7 +68,7 @@
 68	정예 명사수 장갑
 69	<u>(3 × {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스)</u>
 70	착용자가 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}으로 적을 {g|Encyclopedia:PushGlossary}밀칠{/g} 때마다 착용자의 다음 턴까지 해당 적의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}와 {g|Encyclopedia:DodgeGlossary}회피{/g}가 −{uip|Penalty|9098d7052be2442c999672a46b5d595e}% 감소합니다.\n또한 해당 적은 −30 불이익을 받는 강인함 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 착용자의 다음 턴까지 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 상태가 됩니다.
-71	집행관 경량 카라페이스 아머 장갑
+71	인포서 경량 카라페이스 아머 장갑
 72	착용자의 {g|Encyclopedia:WarhammerStrength}근력{/g}이 +10, {g|Encyclopedia:WarhammerToughness}강인함{/g}이 +5 증가합니다.
 73	외골격 장갑
 74	착용자의 {g|Encyclopedia:SkillDemolition}폭파{/g}와 {g|Encyclopedia:SkillTechUse}기술 활용{/g}이 +25 증가합니다.
@@ -141,7 +141,7 @@
 141	<u>(2 × {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g} 보너스)</u>
 142	{g|f:e955823f54d24088ae1fdefe88d3684d}검무{/g}가 명중할 때마다 착용자의 턴 종료 시까지 치명타 확률이 +{uip|Critchance|65815f9b334c476ba63a4790e85cf1de}% 증가합니다.
 143	블레이드 댄서의 팔보호구
-144	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어쌔신{/g}이 착용하면 적을 처치할 때마다 해당 적이 피를 뿜으며 폭발합니다. 주변 칸은 {g|f:3a4eebf212974ba68d6867981c240b1b}혈액병{/g} 효과를 받은 것처럼 피로 뒤덮입니다.
+144	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어새신{/g}이 착용하면 적을 처치할 때마다 해당 적이 피를 뿜으며 폭발합니다. 주변 칸은 {g|f:3a4eebf212974ba68d6867981c240b1b}혈액병{/g} 효과를 받은 것처럼 피로 뒤덮입니다.
 145	진홍빛 망각
 146	착용자가 대상에게 근접 공격을 명중시킬 때마다 전투 종료 시까지 대상의 방어도가 −2% 감소합니다. 중첩됩니다.
 147	금속 발톱 장갑
@@ -159,7 +159,7 @@
 159	착용자가 {g|Encyclopedia:Prey}사냥감{/g}으로 지정된 대상을 처치할 때마다 전투 종료 시까지 {g|Encyclopedia:DamageGlossary}피해{/g}에 +<u>사냥감의 {g|Encyclopedia:DifficultyTier}난이도 단계{/g}</u>% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 효과는 중첩됩니다.
 160	<u>({g|Encyclopedia:SkillMedicae}의술{/g} / 3)</u>
 161	{g|f:5c06542194b74ecc922b92f3543703d2}급소 공략{/g}의 치명타 피해가 +{uip|Damage|0e36aac7736d40bca321b5a1883a7edc} 증가합니다. 공격 자체의 피해와 지속 피해 효과의 추가 발동 피해를 모두 포함합니다.
-162	고위 방적자 장갑
+162	고위 직조자의 장갑
 163	착용자가 주는 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 두 배가 됩니다.
 164	피할 수 없는 최후
 165	착용자의 {g|Encyclopedia:HitSequenceGlossary}치명타 확률{/g}에 +10% 보너스를 부여합니다. 착용자가 자신의 {g|Encyclopedia:Turn}턴{/g}에 이동하지 않았다면 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배가 됩니다.
@@ -174,7 +174,7 @@
 174	<u>(2 × {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스)</u>
 175	<u>(3 × {g|Encyclopedia:WarhammerStrength}근력{/g} 보너스)</u>
 176	스페이스 마린의 {g|Encyclopedia:Recoil}반동{/g}이 −{uip|Recoil|d179b36dff70467f814ebbe653853944} 감소합니다. 스페이스 마린의 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g} 대상이 −{uip|Check|d179b36dff70467f814ebbe653853944} 불이익을 받는 강인함 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:StaggeredEffect}비틀거림{/g}도 부여합니다.
-177	아스타르테스 역장 장갑
+177	아스타르테스 파워 장갑
 178	이 효과 중첩마다 {g|Encyclopedia:WarhammerStrength}근력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 −10 감소합니다.
 179	착용자가 {g|f:197b8a8a12b0442db7ffee1067cf3d97}약점 노출{/g} 효과를 받는 적에게 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 할 때마다 적의 {g|Encyclopedia:WarhammerStrength}근력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 −10 감소합니다.
 180	구원의 건틀릿
@@ -267,7 +267,7 @@
 267	착용자의 {g|Encyclopedia:SkillAwareness}인지{/g}가 +25 증가하고 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +20% 증가합니다.
 268	사냥꾼의 집중
 269	이 단안경은 착용자의 {g|Encyclopedia:SkillCommerce}상업{/g}에 +15 {g|Encyclopedia:Bonus}보너스{/g}를 부여합니다.
-270	차티스트의 단안경
+270	칙허 상인의 단안경
 271	착용자가 직전 공격과 다른 유형의 공격을 할 때마다 자신의 {g|Encyclopedia:Resolve}결의{/g}만큼 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 얻습니다.\n해당하는 공격 유형은 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}, {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} 공격(단일 대상 또는 {g|Encyclopedia:BurstAttacksGlossary}연사{/g}), 근접 범위 공격, 원거리 범위 공격, 원거리 연사입니다.
 272	대모략가의 기만
 273	군주의 얼굴
@@ -358,7 +358,7 @@
 358	착용자의 {g|Encyclopedia:WarhammerToughness}강인함{/g}이 +10 증가합니다.\n전투당 1회, 착용자의 {g|Encyclopedia:HitPoints}체력{/g}이 35% 미만으로 떨어지면 체력을 +{uip|Wounds|85550dbb1dcf417ead0cf866b3ed7b8d} 얻습니다.
 359	데몬을 상대할 때와 {g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급마다 착용자의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +1 증가합니다.\n<i>! 인가 사이커만 착용할 수 있습니다.</i>
 360	정신 집결 머리띠
-361	착용자가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 다음 중 하나가 발동할 수 있습니다.\n-<indent=5%>50% 확률로 {g|Encyclopedia:ActionPoints}행동력{/g} 비용이 감소하고 {g|Encyclopedia:VeilThickness}베일 손상{/g}이 −2 감소합니다.</indent>\n-<indent=5%>25% 확률로 사이킥 능력을 평소대로 사용합니다.</indent>\n-<indent=5%>25% 확률로 베일 손상이 +3 증가하고 공격의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 초기화됩니다.</indent>\n베일 손상이 15 이상으로 증가하면 하급 사이킥 능력을 사용하더라도 이 효과가 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 유발합니다.
+361	착용자가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 다음 중 하나가 발동할 수 있습니다.\n-<indent=5%>50% 확률로 {g|Encyclopedia:ActionPoints}행동력{/g} 비용이 감소하고 {g|Encyclopedia:VeilThickness}베일 손상{/g}이 −2 감소합니다.</indent>\n-<indent=5%>25% 확률로 사이킥 능력을 평소대로 사용합니다.</indent>\n-<indent=5%>25% 확률로 베일 손상이 +3 증가하고 공격의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 초기화됩니다.</indent>\n베일 손상이 15 이상으로 증가하면 하위 사이킥 능력을 사용하더라도 이 효과가 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 유발합니다.
 362	착용자가 {g|f:e627e3fb653840dab9661093828432c5}마무리{/g} 능력으로 적을 처치하면 1{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:DamageGlossary}피해{/g}에 +20% {g|Encyclopedia:Bonus}보너스{/g}를 얻고, {g|f:874c1ff6e51945a0ae4d4e33f3dc1b49}일제 화력 공세{/g}와 {g|f:7a6c78a5bc854a2b95aa9b3cc3e2a094}최후의 일제 사격{/g} {g|Encyclopedia:Ability}능력{/g}의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 제거됩니다.
 363	잠들지 않는 눈
 364	전술 고글
@@ -380,7 +380,7 @@
 380	착용자의 {g|Encyclopedia:SkillCoercion}위협{/g}이 +15 증가합니다. 착용자가 아르비테이터라면 대신 위협이 +20 증가합니다.
 381	아뎁투스 아르비테스 헬멧
 382	착용자가 방패로 적에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면 반경 3칸 이내의 모든 아군이 전투 종료 시까지 {g|Encyclopedia:Resolve}결의{/g}를 +5 얻습니다. 중첩되지 않습니다.
-383	코로누스 공역 집행관장의 헬멧
+383	코로누스 공역 원수의 헬멧
 384	착용자의 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g} 대상은 해당 공격에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +50% 증가합니다. 하지만 이 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하여 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g}가 발생하면 치명타 피해가 +30% 증가하고 {g|Encyclopedia:OverpenetrationFullGlossary}관통 사격{/g}이 +100% 증가합니다.
 385	생체 측정 고글
 386	메라곤 헬멧
@@ -414,7 +414,7 @@
 414	착용자가 0 {g|Encyclopedia:ActionPoints}행동력{/g}으로 사용할 수 있는 {g|f:d8008dcfa0004bcca41b26b802d839b2}이동, 이동, 이동!{/g} {g|Encyclopedia:Ability}능력{/g}을 얻습니다.\n착용자와 {g|f:d8008dcfa0004bcca41b26b802d839b2}이동, 이동, 이동!{/g}의 대상은 {g|Encyclopedia:Round}라운드{/g} 종료 시까지 {g|Encyclopedia:SlowedEffect}감속{/g} 효과에 면역이 됩니다.
 415	명령의 월계관
 416	착용자의 {g|Encyclopedia:WarhammerFellowship}친화력{/g}이 +5, {g|Encyclopedia:SkillCommerce}상업{/g}이 +10 증가합니다.\n착용자에게 {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 신봉자 이상이 있으면 {g|Encyclopedia:SkillLoreImperium}지식(제국){/g}이 {g|Encyclopedia:WarhammerIntelligence}지능{/g} 대신 친화력을 기준으로 하며, 지식(제국)이 +10 증가합니다.
-417	차티스트의 펜던트
+417	칙허 상인의 펜던트
 418	<u>{g|Encyclopedia:WarhammerIntelligence}지능{/g} {g|Encyclopedia:Bonus}보너스{/g}</u>
 419	<u>({g|Encyclopedia:WarhammerIntelligence}지능{/g} {g|Encyclopedia:Bonus}보너스{/g} / 2)</u>
 420	캐릭터가 전투 시작 시 {g|Encyclopedia:MovementPoints}이동력{/g}을 +{uip|INTB|e206928f22c24394b953c143e02f5933} 얻고, 이후 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 이동력을 +{uip|INTB/2|e206928f22c24394b953c143e02f5933} 얻습니다.
@@ -439,5 +439,5 @@
 439	소용돌이 펜던트
 440	착용자의 {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerAgility}민첩{/g}이 −15 감소합니다.\n착용자는 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g} 175 대신 125에서 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 수 있고, {g|Encyclopedia:DesperateMeasure}필사의 결단{/g}은 원동력이 기존보다 +50 높은 상태에서도 사용할 수 있습니다(최대 원동력 100).\n착용자에게 아직 {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신봉자가 없다면 이를 보유한 것으로 간주합니다.
 441	쇠락의 파편
-442	{g|Encyclopedia:WarhammerAgility}민첩{/g}과 {g|Encyclopedia:WarhammerPerception}지각{/g}이 +10 증가합니다.\n<i>! 아수랴니와 드루카리만 사용할 수 있습니다.</i>
+442	{g|Encyclopedia:WarhammerAgility}민첩{/g}과 {g|Encyclopedia:WarhammerPerception}지각{/g}이 +10 증가합니다.\n<i>! 아수리아니와 드루카리만 사용할 수 있습니다.</i>
 443	레이스본 목걸이

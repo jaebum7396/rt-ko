@@ -29,7 +29,7 @@
 29	변이한 자
 30	타락한 귀족의 갈증은 끝이 없습니다. 공격이 명중하면 항상 {g|Encyclopedia:BleedingEffect}출혈{/g}을 부여합니다.
 31	포도주처럼 짙게
-32	이 충직한 수호자는 라보르의 {g|f:df3bcd18c8ae4aea8032d53a58706345}절대적인 명령{/g}과 {g|f:32c75d8efde14a788225367fbf570bcf}노장의 조언{/g}에 기꺼이 따릅니다.
+32	이 충직한 수호자는 레이보르의 {g|f:df3bcd18c8ae4aea8032d53a58706345}절대적인 명령{/g}과 {g|f:32c75d8efde14a788225367fbf570bcf}노장의 조언{/g}에 기꺼이 따릅니다.
 33	절대 충성
 34	이 대상의 {g|Encyclopedia:HitPoints}체력{/g}이 50% 미만으로 떨어지면 체력을 <u>(44~64)</u> 회복합니다.
 35	이단심문소 구급상자
@@ -81,8 +81,8 @@
 81	이 대상이 주는 피해가 +100% 증가하고 최대 체력의 50%만큼 임시 체력을 얻습니다.
 82	잃을 것이 없다
 83	아르비테이터
-84	공허선 선원
-85	무장한 공허선 선원
+84	공허 선원
+85	무장한 공허 선원
 86	승함병
 87	이 대상의 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}, {g|Encyclopedia:WarhammerPerception}지각{/g}, 원거리 무기 {g|Encyclopedia:DamageGlossary}피해{/g}가 증가합니다.
 88	숙련된 명사수
@@ -120,7 +120,7 @@
 120	어떤 대가를 치르더라도
 121	<u>(10 − {g|Encyclopedia:WarhammerWillpower}의지력{/g} 보너스)</u>
 122	발츠 대위가 죽음을 앞두고 병사들에게 마지막 명령을 내립니다.
-123	최후의 명령
+123	최종 명령
 124	발츠 대위의 {g|Encyclopedia:HitPoints}체력{/g}이 50% 미만으로 떨어지면 각 적의 {g|Encyclopedia:Turn}턴{/g}이 끝날 때마다 행동합니다.
 125	굳건한 결심
 126	타락한 경비병
@@ -139,8 +139,8 @@
 139	곪아 터진 종기
 140	아군 하나를 선택하여 즉시 {g|Encyclopedia:ActionPoints}행동력{/g} 2와 {g|Encyclopedia:MovementPoints}이동력{/g} 4를 지닌 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 부여합니다.
 141	정신 차려!
-142	타세르튬으로 부풀어 오른 이 대상의 몸은 곧 터질 듯합니다. 표적에게 달려가 폭발하여 반경 2칸 이내의 돌연변이가 아닌 모든 대상에게 <u>(25~30)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
-143	타세르튬 종기
+142	타세르티움으로 부풀어 오른 이 대상의 몸은 곧 터질 듯합니다. 표적에게 달려가 폭발하여 반경 2칸 이내의 돌연변이가 아닌 모든 대상에게 <u>(25~30)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+143	타세르티움 종기
 144	이 {g|Encyclopedia:Ability}능력{/g}은 전투 중인 무작위 돌연변이 5마리에게 활력을 불어넣어 2{g|Encyclopedia:Round}라운드{/g} 동안 일부 {g|Encyclopedia:Characteristic}능력치{/g}를 증가시킵니다.
 145	광란의 외침
 146	이 대상의 {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g}이 +15 증가합니다.
@@ -158,7 +158,7 @@
 158	사슬의 고리
 159	이 사이커의 {g|Encyclopedia:PsyRating}사이 등급{/g}은 9입니다.\n{g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}의 사거리가 +99 증가합니다.\n{g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 −99 감소합니다.
 160	타락한 사이커
-161	이 대상의 살갗은 타세르튬 가루로 반짝이며, {g|Encyclopedia:WarhammerStrength}근력{/g}이 +25 증가합니다.\n사망 시 타세르튬이 응축된 감정을 워프 에너지로 바꾸어 반경 2칸 이내의 돌연변이가 아닌 모든 대상에게 <u>(25~30)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
+161	이 대상의 살갗은 타세르티움 가루로 반짝이며, {g|Encyclopedia:WarhammerStrength}근력{/g}이 +25 증가합니다.\n사망 시 타세르티움이 응축된 감정을 워프 에너지로 바꾸어 반경 2칸 이내의 돌연변이가 아닌 모든 대상에게 <u>(25~30)</u>의 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 줍니다.
 162	타세리안 열병
 163	블러프가 죽으면 모든 돌 파수꾼이 파괴됩니다.
 164	의식의 초점
@@ -199,8 +199,8 @@
 199	파스칼을 고발한다!
 200	로그 트레이더를 고발한다!
 201	솔져를 고발한다!
-202	[고발: 부적절한 사이버 마스티프 운용]<br>자신과 사이버 마스티프가 피해를 주는 횟수가 같아야 합니다!
-203	솔로모른을 고발한다!
+202	[혐의: 부적절한 사이버 마스티프 운용]<br>자신과 사이버 마스티프가 피해를 주는 횟수가 같아야 합니다!
+203	솔로몬을 고발한다!
 204	울파르를 고발한다!
 205	워리어를 고발한다!
 206	이를리엣을 고발한다!
@@ -351,7 +351,7 @@
 351	이 {g|Encyclopedia:Ability}능력{/g}의 영향을 받는 적은 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 해야 합니다. 실패하면 {g|Encyclopedia:DamageGlossary}피해{/g} 5를 받고 {g|Encyclopedia:BleedingEffect}출혈{/g} 효과를 받습니다.
 352	혈석
 353	"놈들 모두 죽음을 맞으리라!"
-354	모든 인큐비가 추가 {g|Encyclopedia:Turn}턴{/g}을 얻습니다.
+354	모든 인큐버스가 추가 {g|Encyclopedia:Turn}턴{/g}을 얻습니다.
 355	아콘의 의지
 356	이 대상은 매 {g|Encyclopedia:Round}라운드{/g}마다 {g|Encyclopedia:DamageGlossary}피해{/g} 5를 받습니다.
 357	고통
@@ -407,7 +407,7 @@
 407	무기를 준비하라!
 408	전투 종료 시까지 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}이 +50 증가합니다.
 409	놈들을 죽여라!
-410	감시관 카스테글리아는 {g|Encyclopedia:WarhammerAgility}민첩{/g}에 −20 {g|Encyclopedia:Penalty}불이익{/g}을 받지만, 적들은 그의 공격에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}에 −25% 불이익을 받습니다.
+410	카스테글리아 소장은 {g|Encyclopedia:WarhammerAgility}민첩{/g}에 −20 {g|Encyclopedia:Penalty}불이익{/g}을 받지만, 적들은 그의 공격에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}에 −25% 불이익을 받습니다.
 411	악마의 속박
 412	대상은 {g|Encyclopedia:WarhammerToughness}강인함{/g}에 −20 {g|Encyclopedia:Penalty}불이익{/g}을 받고, {g|Encyclopedia:WarpDamage}워프 피해{/g}를 제외한 모든 {g|Encyclopedia:DamageGlossary}피해{/g} 유형에 대한 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +50% 증가합니다.
 413	악마의 갑옷
@@ -483,10 +483,10 @@
 483	{g|Encyclopedia:Round}라운드{/g}당 1회 광신도를 카오스 스폰으로 변이시킵니다.
 484	해방된 혼돈
 485	{g|Encyclopedia:HitPoints}체력{/g}을 <u>(32~42)</u> 회복합니다.
-486	라보르의 구급상자
+486	레이보르의 구급상자
 487	1{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:ActionPoints}행동력{/g}이 +2, 치명타 {g|Encyclopedia:HitSequenceGlossary}확률{/g}이 +50% 증가합니다.
 488	노장의 조언
-489	라보르가 이 대상의 {g|Encyclopedia:ActionPoints}행동력{/g}을 +2, 치명타 {g|Encyclopedia:HitSequenceGlossary}확률{/g}을 +50% 증가시킵니다.
+489	레이보르가 이 대상의 {g|Encyclopedia:ActionPoints}행동력{/g}을 +2, 치명타 {g|Encyclopedia:HitSequenceGlossary}확률{/g}을 +50% 증가시킵니다.
 490	거역할 수 없습니다!\n아군 하나에게 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 부여합니다. {g|Encyclopedia:Turn}턴{/g}당 1회만 활성화할 수 있습니다.
 491	절대적인 명령
 492	신체 개조 장치 가동

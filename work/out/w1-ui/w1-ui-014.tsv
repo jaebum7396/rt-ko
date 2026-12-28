@@ -33,7 +33,7 @@
 33	기함의 무기고에 다양한 탄약을 채워 무기 성능을 강화할 수 있습니다.\n대공탄 무기고를 갖추면 매크로 캐논으로 특수 대공탄을 발사할 수 있습니다. 이 탄에는 폭발 탄두가 장착되어 있어 선택한 칸 주변 반경 1칸에 범위 피해를 줍니다.\n대공 사격은 적 어뢰와 소규모 공격정 편대에 특히 효과적입니다.
 34	기함의 무기고에 다양한 탄약을 채워 무기 성능을 강화할 수 있습니다.\n무기고에 전투기나 폭격기 격납고가 있으면 어뢰 발사관에서 일반 어뢰 대신 퓨리 요격기나 스타호크 폭격기를 출격시킬 수 있습니다.\n이 특수 경량 유닛을 몇 라운드 동안 직접 조종해 적의 주의를 분산시키고 피해를 줄 수 있습니다.\n공격정의 연료량은 제한되어 있습니다. 연료가 떨어지면 직접 조종할 수 없으며 자동으로 기함에 귀환합니다.
 35	무기고: 대공 사격
-36	무기고: 공격정
+36	무기고: 공격용 함재기
 37	함선에는 {g|Encyclopedia:Range}사거리{/g}가 각기 다른 다양한 무기가 장착되어 있어 여러 방식으로 적을 공격할 수 있습니다.\n함선은 각 무기로 {g|Encyclopedia:Turn}턴{/g}당 한 번씩 공격할 수 있습니다. 공격해도 함선의 이동이 끝나지 않으므로 이동 중에도 사격할 수 있습니다.
 38	화면 아래 패널에는 함선의 각 무기별로 공격 행동이 표시됩니다. 공격 아이콘을 클릭하면 {g|Encyclopedia:FiringArcSpace}사격각{/g}을 확인하고 전장에서 가장 유리한 위치를 판단할 수 있습니다.
 39	화면 아래 패널에서 사용할 공격 행동을 선택한 뒤 적 함선을 {mouse_icon|LeftMouse} 클릭하십시오. 매 {g|Encyclopedia:Turn}턴{/g} 함선의 각 공격을 한 번씩 사용할 수 있습니다.\n전투 중 함선을 기동하고 여러 무기로 공격해 함선의 성능을 최대한 발휘하십시오.
@@ -56,7 +56,7 @@
 56	기함의 보이드 실드
 57	보호막 재가동
 58	보이드 실드 소진과 공격
-59	안내: 앞으로 전투에서 어뢰와 같은 규칙을 따르는 소형 함선 무리를 만날 수 있습니다.
+59	참고: 앞으로 전투에서 어뢰와 같은 규칙을 따르는 소형 함선 무리를 만날 수 있습니다.
 60	적이 어뢰를 발사했습니다! 도달하기 전에 파괴할 수 있습니다.\n어뢰는 항상 일제 발사되며, {g|Encyclopedia:VoidshipShieldsGlossary}보이드 실드{/g}나 {g|Encyclopedia:HullIntegritySpace}선체 내구도{/g}가 없습니다. {g|Encyclopedia:TorpedoSalvoSpace}일제 발사{/g}된 어뢰에 공격을 명중시키면 발사체 하나당 어뢰 하나가 파괴됩니다.
 61	함선 무리
 62	적 어뢰
@@ -122,11 +122,11 @@
 122	반경 5칸 이내의 대상이 {g|Encyclopedia:DamageGlossary}피해{/g}를 입을 때마다 로그 트레이더가 {g|Encyclopedia:WarhammerAgility}민첩{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g}, {g|Encyclopedia:WarhammerFellowship}친화력{/g}에 +2 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.
 123	마음의 오염
 124	글라이토
-125	솔로모른
+125	솔로몬
 126	<u>(5 × 제거한 {g|f:cd8984dc4b2043c18278c317e2e309e5}격노{/g} 중첩 수)</u>
-127	글라이토가 {g|Encyclopedia:DamageGlossary}피해{/g}를 입을 때마다 솔로모른이 이 효과를 +1중첩 얻습니다.
+127	글라이토가 {g|Encyclopedia:DamageGlossary}피해{/g}를 입을 때마다 솔로몬이 이 효과를 +1중첩 얻습니다.
 128	격노
-129	솔로모른이 {g|f:cd8984dc4b2043c18278c317e2e309e5}격노{/g} 중첩을 모두 제거합니다. {g|Encyclopedia:Turn}턴{/g} 종료 시까지 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}, 주는 {g|Encyclopedia:DamageGlossary}피해{/g}, {g|Encyclopedia:DodgeReduction}회피 감소{/g}가 +{uip|Damage|2de518e4ecaa4cba86aef0a703dc7e42}% 증가합니다.
+129	솔로몬이 {g|f:cd8984dc4b2043c18278c317e2e309e5}격노{/g} 중첩을 모두 제거합니다. {g|Encyclopedia:Turn}턴{/g} 종료 시까지 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}, 주는 {g|Encyclopedia:DamageGlossary}피해{/g}, {g|Encyclopedia:DodgeReduction}회피 감소{/g}가 +{uip|Damage|2de518e4ecaa4cba86aef0a703dc7e42}% 증가합니다.
 130	격노의 격류
 131	아뎁투스 아스타르테스 장비
 132	울파르는 공격하거나 {g|Encyclopedia:Ability}능력{/g}을 사용한 뒤에도 {g|Encyclopedia:MovementPoints}이동력{/g}을 사용할 수 있습니다.
@@ -156,7 +156,7 @@
 156	어둠의 축복
 157	{g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}가 발동할 때마다 카오스 스페이스 마린이 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 얻습니다.
 158	카오스의 타락
-159	이 개체는 {g|Encyclopedia:NegativeEffectTypesGlossary}해로운 효과{/g}를 다른 효과로 바꿉니다. {g|Encyclopedia:Stun}기절{/g}이나 {g|Encyclopedia:CantAttackEffect}공격 불가{/g} 대신 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 되고, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 대신 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 되며, 심신성 {g|Encyclopedia:Traumas}중상{/g} 대신 {g|Encyclopedia:CalmedWarpEffect}사이킥 억제{/g} 효과를 받습니다.\n또한 {g|Encyclopedia:ProneEffect}넘어짐{/g}에 면역입니다.
+159	이 개체는 {g|Encyclopedia:NegativeEffectTypesGlossary}해로운 효과{/g}를 다른 효과로 바꿉니다. {g|Encyclopedia:Stun}기절{/g}이나 {g|Encyclopedia:CantAttackEffect}공격 불가{/g} 대신 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 되고, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 대신 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 되며, 심신 {g|Encyclopedia:Traumas}외상{/g} 대신 {g|Encyclopedia:CalmedWarpEffect}사이킥 억제{/g} 효과를 받습니다.\n또한 {g|Encyclopedia:ProneEffect}넘어짐{/g}에 면역입니다.
 160	전투의 달인
 161	이 개체가 적에게 공격받으면 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<u>공격자의 {g|Encyclopedia:WarhammerPerception}지각{/g}</u>% 증가합니다. 해당 공격의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}은 +<u>{g|Encyclopedia:WarhammerAgility}민첩{/g} {g|Encyclopedia:Bonus}보너스{/g}</u>% 증가합니다.
 162	이 개체는 더 이상 {g|f:7bb93df02d9942258b1acdb60e6eb3f7}협동 함정{/g} 효과를 받지 않습니다.
@@ -205,7 +205,7 @@
 205	사역마는 하나만 장착할 수 있습니다
 206	케룹
 207	마고스 바이올로지스 테크 프리스트가 만든 인공 생체 기계입니다. 케룹은 입력된 교리에 따라 주인을 위해 다양한 허드렛일을 수행할 수 있습니다.
-208	서기관 서보 스컬
+208	서기 서보 스컬
 209	픽트 기록 서보 스컬
 210	무결한 서보 스컬
 211	기록관 서보 스컬

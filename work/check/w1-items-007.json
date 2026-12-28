@@ -39,10 +39,12 @@
  {"n": 381, "code": "glossary", "detail": "PER -> 지각 not found"},
  {"n": 392, "code": "glossary", "detail": "parries -> 막기 not found"},
  {"n": 405, "code": "glossary", "detail": "hit -> 명중 not found"},
+ {"n": 411, "code": "glossary", "detail": "this creature -> 이 대상/이 개체/이 생명체 not found"},
  {"n": 411, "code": "glossary", "detail": "Skill -> 기량 not found"},
  {"n": 412, "code": "glossary", "detail": "Skill -> 기량 not found"},
  {"n": 424, "code": "glossary", "detail": "pushes -> 밀치기 not found"},
  {"n": 426, "code": "glossary", "detail": "pushes -> 밀치기 not found"},
+ {"n": 429, "code": "glossary", "detail": "trauma -> 중상 not found"},
  {"n": 435, "code": "glossary", "detail": "immobilises -> 이동 불가 부여 not found"},
  {"n": 436, "code": "length", "detail": "ratio 0.19 (ko 3 / en 16 chars, allowed 0.25-1.60)"}
 ]}

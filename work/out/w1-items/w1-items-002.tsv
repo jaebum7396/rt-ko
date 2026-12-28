@@ -181,7 +181,7 @@
 181	다용도 공구
 182	대상은 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}을 50 얻고, 전투 종료 시까지 지속되는 {g|Encyclopedia:FatiguedEffect}피로{/g}를 1중첩 받습니다.
 183	치유의 전투 무용 주입제
-184	사용자의 {g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkHope}인습타파{/g} 등급당 최대 {g|Encyclopedia:HitPoints}체력{/g}의 15%를 회복합니다. 모든 {g|Encyclopedia:Injury}부상{/g}을 제거합니다.\n{g|Encyclopedia:ToxinEffect}중독{/g}, {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:FatiguedEffect}피로{/g}, {g|Encyclopedia:DisturbedEffect}동요{/g}, {g|Encyclopedia:PerplexedEffect}당혹{/g}, {g|Encyclopedia:BlindedEffect}실명{/g}, {g|Encyclopedia:StaggeredEffect}비틀거림{/g}, {g|Encyclopedia:SlowedEffect}감속{/g}, {g|Encyclopedia:CalmedWarpEffect}사이킥 억제{/g}, {g|Encyclopedia:Stun}기절{/g}, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}, {g|Encyclopedia:CantAttackEffect}공격 불가{/g}, 심신성 {g|Encyclopedia:Traumas}중상{/g}, {g|Encyclopedia:ProneEffect}넘어짐{/g} 등의 해로운 효과를 제거합니다.
+184	사용자의 {g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkHope}인습타파{/g} 등급당 최대 {g|Encyclopedia:HitPoints}체력{/g}의 15%를 회복합니다. 모든 {g|Encyclopedia:Injury}부상{/g}을 제거합니다.\n{g|Encyclopedia:ToxinEffect}중독{/g}, {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:FatiguedEffect}피로{/g}, {g|Encyclopedia:DisturbedEffect}동요{/g}, {g|Encyclopedia:PerplexedEffect}당혹{/g}, {g|Encyclopedia:BlindedEffect}실명{/g}, {g|Encyclopedia:StaggeredEffect}비틀거림{/g}, {g|Encyclopedia:SlowedEffect}감속{/g}, {g|Encyclopedia:CalmedWarpEffect}사이킥 억제{/g}, {g|Encyclopedia:Stun}기절{/g}, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}, {g|Encyclopedia:CantAttackEffect}공격 불가{/g}, 심신 {g|Encyclopedia:Traumas}외상{/g}, {g|Encyclopedia:ProneEffect}넘어짐{/g} 등의 해로운 효과를 제거합니다.
 185	-<indent=5%>{g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|1359b77cf6714555895e2d3577f6f9b9} 회복합니다.</indent>\n-<indent=5%>{g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}을 제거합니다.</indent>\n-<indent=5%>새 부상을 1개 치료합니다. 새 부상이 없으면 의술 {g|Encyclopedia:Test}판정{/g}에 성공 시 오래된 부상을 1개 치료합니다.</indent>\n-<indent=5%>캐릭터가 {g|f:91932ac8a5794d5cb9ed539bf7d528a2}전투 의술{/g} 또는 {g|f:9aefa8d7db3349358e23b2106578353b}야전 의무병{/g} 재능을 보유했다면 해당 재능의 보너스만큼 체력 회복량이 증가합니다.</indent>
 186	검투사의 치료 도구
 187	{g|Encyclopedia:Traumas}중상{/g}을 1개 제거합니다.
@@ -247,11 +247,11 @@
 247	인포서 카라페이스 아머
 248	<b>방어구 기본 속성</b>: 인간 적에 대한 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 10% 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.
 249	[전쟁 행성 출신] 인포서 카라페이스 아머
-250	집행관 경량 카라페이스 아머
+250	인포서 경량 카라페이스 아머
 251	<b>방어구 기본 속성</b>: 인간 적에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 15% 증가합니다.
-252	개량 집행관 경량 카라페이스 아머
+252	개량 인포서 경량 카라페이스 아머
 253	<b>방어구 기본 속성</b>: 인간 적에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:WarhammerAgility}민첩{/g}이 10 증가합니다.
-254	[데스 월드 출신] 집행관 경량 카라페이스 아머
+254	[데스 월드 출신] 인포서 경량 카라페이스 아머
 255	<b>방어구 기본 속성</b>: {g|Encyclopedia:WarhammerStrength}근력{/g}이 15 증가합니다.
 256	가문의 파워 아머
 257	<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:Parry}막기{/g}가 10% 증가합니다.
@@ -319,7 +319,7 @@
 319	<b>방어구 기본 속성</b>: {g|Encyclopedia:Deflection}피해 감소{/g}가 {uip|Deflection|c08bdc34a70346dfa2193a3fcaaa5b61} 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:DodgeGlossary}회피{/g}가 30% 증가합니다.
 320	[전쟁 행성 출신] 템페스투스 정예 카라페이스 아머
 321	<b>방어구 기본 속성</b>: 인간 적에 대한 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:WarhammerPerception}지각{/g}이 15 증가합니다.
-322	[하이브 월드 출신] 공허선 선원 갑옷
+322	[하이브 월드 출신] 공허 선원 갑옷
 323	위치 갑옷
 324	착용자는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}으로 피해를 받지 않습니다.\n<b>방어구 기본 속성</b>: 드루카리가 아닌 적에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 15% 증가합니다.
 325	위치의 경멸
@@ -388,19 +388,19 @@
 388	모든 사이커 및 내비게이터 능력으로 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 15% 증가합니다.\n<b>방어구 기본 속성</b>: 데몬이 아닌 대상에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.
 389	카오스 밀착복
 390	<b>방어구 기본 속성</b>: 데몬에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}가 20% 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:WarhammerToughness}강인함{/g}이 15 증가합니다.
-391	[포트리스 월드 출신] 카오스 집행관 경량 카라페이스 아머
+391	[포트리스 월드 출신] 카오스 인포서 경량 카라페이스 아머
 392	<b>방어구 기본 속성</b>: {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}과 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}이 {unit_stat|WarhammerIntelligence|bonus} 증가합니다.\n착용자의 지능이 65보다 높으면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.
 393	커미사르 플랙 흉갑
 394	요구 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도.\n착용자를 공격하는 대상은 −20의 불이익을 받는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. 실패하면 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}해도 피해가 절반으로 줄어들며, 공격자는 1라운드 동안 {g|Encyclopedia:StaggeredEffect}비틀거림{/g} 상태가 됩니다.\n<b>방어구 기본 속성</b>: 착용자의 의지력이 70보다 높으면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.
 395	광신도 판갑
 396	<b>방어구 기본 속성</b>: 착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이 아니면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.\n<b>추가 속성</b>: {g|Encyclopedia:HitPoints}체력{/g}이 {unit_stat|WarhammerStrength|bonus} 증가합니다.
 397	<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 {unit_stat|WarhammerAgility|bonus}% 증가합니다.\n<b>추가 속성</b>: 민첩이 5 증가합니다.
-398	실잣는 자의 경량 흉갑
-399	피로 엮은 실잣는 자의 흉갑
+398	직조자의 경량 흉갑
+399	피로 엮은 직조자의 흉갑
 400	{g|Encyclopedia:Round}라운드{/g}당 1회, 착용자가 적을 처치하면 현재 {g|Encyclopedia:Turn}턴{/g}에 {g|Encyclopedia:ActionPoints}행동력{/g}과 {g|Encyclopedia:MovementPoints}이동력{/g}을 각각 2 얻습니다.\n<b>방어구 기본 속성</b>: {g|Encyclopedia:WarhammerStrength}근력{/g}이 20 증가합니다.
 401	용비늘 파워 아머
 402	적이 착용자와 인접한 칸으로 이동하면 의지력 {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. 실패하면 2라운드 동안 {g|Encyclopedia:PerplexedEffect}당혹{/g}을 1중첩 받습니다.\n<b>방어구 기본 속성</b>: 착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이 아니면 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 10% 증가합니다.
-403	고위 실잣는 자의 갑옷
+403	고위 직조자의 갑옷
 404	경량 플랙 아머
 405	<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:Parry}막기{/g} 확률이 10% 증가합니다.\n공격을 {g|Encyclopedia:DodgeGlossary}회피{/g}하거나 막을 때마다 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}을 1 얻습니다.
 406	<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 {g|Encyclopedia:Parry}막기{/g} 확률이 10% 증가합니다.\n<b>출신 행성 속성</b>: {g|Encyclopedia:WarhammerAgility}민첩{/g}이 5 증가합니다.
@@ -431,7 +431,7 @@
 431	<u>(2 × {g|f:780497b04a0944e59cb57e68bb9775c4}페룸 상크툼{/g} 중첩 수)</u>
 432	옴니시아의 신봉자들이 축복했습니다.
 433	<b>방어구 기본 속성</b>: 착용자의 민첩이 50보다 높으면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.\n<b>추가 속성</b>: {g|Encyclopedia:WarhammerToughness}강인함{/g}이 15 증가합니다.
-434	실잣는 자의 흉갑
+434	직조자의 흉갑
 435	착용자가 근접 공격을 하면 이 {g|Encyclopedia:WarhammerArmourGlossary}갑옷{/g}이 {g|Encyclopedia:MeleeAttacksGlossary}근접 사거리{/g} 내 모든 대상에게 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} 5%로 <u>(10~15)</u>의 {g|Encyclopedia:PiercingDamage}관통 피해{/g}를 줍니다.\n<b>방어구 기본 속성</b>: 착용자의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 65보다 높으면 {g|Encyclopedia:Deflection}피해 감소{/g}가 3 증가합니다.
 436	인큐버스 칼날 갑옷
 437	착용자가 적을 처치하면 {g|Encyclopedia:ActionPoints}행동력{/g}을 1 회복합니다({g|Encyclopedia:Round}라운드{/g}당 1회).\n<b>방어구 기본 속성</b>: 착용자의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 70보다 높으면 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 15% 증가합니다.
@@ -451,9 +451,9 @@
 451	<u>(3 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
 452	착용자는 전투 중 처음 받는 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g} {g|Encyclopedia:DamageGlossary}피해{/g}를 무시합니다.\n<b>방어구 기본 속성</b>: 착용자의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}이 40보다 높으면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 {uip|Dodge|ce34933143fc43a3a807966bfa838b0c}% 증가합니다.
 453	사이킥 밀착복
-454	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어쌔신{/g}의 {g|f:DeathCultAssassin_Bloodstained_AllyBuff}피의 축복{/g}이 8중첩 이상이면 행동력이 1, {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수{/g}가 1 증가합니다.\n<b>방어구 기본 속성</b>: 착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이 아니면 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 10% 증가합니다.
+454	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어새신{/g}의 {g|f:DeathCultAssassin_Bloodstained_AllyBuff}피의 축복{/g}이 8중첩 이상이면 행동력이 1, {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수{/g}가 1 증가합니다.\n<b>방어구 기본 속성</b>: 착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이 아니면 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}가 10% 증가합니다.
 455	착용자가 자신의 {g|Encyclopedia:Turn}턴{/g}에 이동했다면 이 카라페이스 아머가 {g|Encyclopedia:Deflection}피해 감소{/g}를 1, {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 10% 증가시킵니다.\n<b>방어구 기본 속성</b>: 인간 적에 대한 피해 감소가 2 증가합니다.
-456	강화 공허선 선원 갑옷
+456	강화 공허 선원 갑옷
 457	요구 조건: {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도.\n전투 내내 파티원 누구도 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 된 적이 없다면 이 {g|Encyclopedia:WarhammerArmourGlossary}갑옷{/g}의 착용자는 {g|Encyclopedia:HitSequenceGlossary}치명타{/g}에 면역이 됩니다.\n<b>방어구 기본 속성</b>: {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}에 대한 방어도가 15% 증가합니다.
 458	<u>({g|Encyclopedia:SkillMedicae}의술{/g} / 4)</u>
 459	착용자가 전투 중 중상을 입을 때마다 체력이 0보다 높으면 즉시 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|3e54949b6a89465fa52cd37fb7fa7889} 회복합니다.\n<b>방어구 기본 속성</b>: 착용자의 근접술이 55보다 높으면 {g|Encyclopedia:DodgeGlossary}회피{/g}가 10% 증가합니다.

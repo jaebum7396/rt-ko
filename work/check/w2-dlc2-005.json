@@ -2,6 +2,7 @@
 "warnings": [
  {"n": 3, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 6, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 57, "code": "glossary", "detail": "Enforcer -> 집행관/인포서 not found"},
  {"n": 100, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
  {"n": 105, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 108, "code": "glossary", "detail": "Warrants -> 무역 영장 not found"},

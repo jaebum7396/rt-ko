@@ -1,5 +1,6 @@
 {"errors": [],
 "warnings": [
+ {"n": 9, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 47, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 49, "code": "glossary", "detail": "Mercy -> 자비/머시 not found"},
  {"n": 95, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
@@ -10,6 +11,7 @@
  {"n": 133, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
  {"n": 134, "code": "glossary", "detail": "Break Through -> 돌파 not found"},
  {"n": 141, "code": "glossary", "detail": "Covered in Oil -> 기름 범벅 not found"},
+ {"n": 168, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 182, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
  {"n": 184, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"}
 ]}

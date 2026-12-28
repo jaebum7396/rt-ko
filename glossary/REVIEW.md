@@ -10,7 +10,7 @@
 | PascalCompanion | 건조하고 기계적인 하십시오체 · 호칭 "로그 트레이더" 또는 "로드 캡틴" · 자신을 "본 개체"로 지칭하며 기록·분류·확률·교리 어휘를 사용, 적에게도 진단하듯 말하되 처단 명령은 해라체 | "There is no such thing as good fortune. May the statistical probability be predictably positive." | "행운이란 존재하지 않습니다. 통계적 확률이 예측대로 유리하게 나오기를 바랍니다." |
 | YrlietCompanion | 거리를 두는 차분한 하오체 · 호칭 "엘란타크", 불신하거나 경멸할 때 "몬케이", 마음을 열면 "{name}" · 길·영혼·동족의 비유와 고고한 어휘, 적이나 무례한 인간에게는 해라체 | "Don't mon-keigh believe that hardship brings fortitude? Use me as a whetstone for your spirit if you wish, but keep your impure speech to yourself from now on." | "몬케이는 시련이 정신을 강하게 만든다고 믿지 않소? 원한다면 나를 그대의 정신을 벼리는 숫돌로 삼으시오. 다만 앞으로 그 불결한 말은 혼자 삼키시오." |
 | JaeCompanion | 능글맞고 친근한 반말 · 호칭 "보스", 애칭 "셰린" · 장사꾼의 흥정과 과장된 칭찬, 빛과 별을 빗댄 감언이설, 공식 청탁에는 공손한 하십시오체를 연기하고 적에게는 거친 반말 | "Yes, shereen. Tokens of your interest that you lavished upon me as generously as the sun lavishes its light and heat." | "맞아, 셰린. 태양이 빛과 온기를 아낌없이 쏟듯, 내게 듬뿍 베풀어 준 관심의 증표들이지." |
-| KibellahCompanion | 주군을 섬기는 엄숙한 하십시오체 · 호칭 "도민 {name}" 또는 "주군" · 죽음·칼날·실·계율을 엮는 의식적인 표현, 감정도 절제해 말하며 처단할 적에게는 해라체 | "Darkness is an ally of those who follow the Tenets, a cloak that conceals the spinners from His enemies. But here... here, the darkness is the enemy." | "어둠은 계율을 따르는 이들의 동맹이며, 그분의 적들로부터 실을 잣는 이들을 감추는 망토입니다. 하지만 이곳에서는... 이곳에서는 어둠이 적입니다." |
+| KibellahCompanion | 주군을 섬기는 엄숙한 하십시오체 · 호칭 "도민 {name}" 또는 "주군" · 죽음·칼날·실·계율을 엮는 의식적인 표현, 감정도 절제해 말하며 처단할 적에게는 해라체 | "Darkness is an ally of those who follow the Tenets, a cloak that conceals the spinners from His enemies. But here... here, the darkness is the enemy." | "어둠은 계율을 따르는 이들의 동맹이며, 그분의 적들로부터 직조자들을 감추는 망토입니다. 하지만 이곳에서는... 이곳에서는 어둠이 적입니다." |
 | CassiaCompanion | 귀족적이고 은근히 비꼬는 해요체 · 호칭 "로드 캡틴" 또는 "로그 트레이더", 친밀하면 "{name}" · 색채로 감정을 묘사하며 격식과 순진함이 공존, 하인에게는 당연하다는 듯 해라체로 지시하고 적에게도 낮춤 | "My humble gift was to your liking?" {n}Cassia smiles shyly, noticing the gleaming pendant around your neck.{/n} "This pleases me." | "제 변변찮은 선물이 마음에 드셨나요?" {n}카시아가 당신의 목에 빛나는 펜던트를 보고 수줍게 미소 짓는다.{/n} "기뻐요." |
 | AbelardCompanion | 깍듯한 하십시오체 · 로드 캡틴을 "로드 캡틴"/"주군"으로 부름 · 시스터 아젠타·헤인릭스·카시아·파스칼 같은 제국 기관 인물과 귀빈에게도 하십시오체 · 휘하 승무원·하인에게만 짧은 해라체 명령 · 제노스·이단에게는 냉랭한 해라체 · 노장다운 절제와 의전·함선 운용 용어 | "Alpha-Rho, the best dock on Footfall. It is clean, well equipped, and caters to a higher class of traveller. By local standards, that is." |  |
 | IdiraCompanion | 로드 캡틴에게는 거리낌 없는 해요체 · 호칭 "로드 캡틴" · 속삭임과 불길한 예감을 구어로 풀고 불안할 때 말을 더듬거나 흐림, 동료에게는 반말과 빈정거림, 적에게는 거친 해라체 | "Watch out, Lord Captain. This one's so deranged it's making the whispers shriek like crazy... He might just open that eye of his..." | "조심해요, 로드 캡틴. 저놈이 얼마나 미쳤는지 속삭임들이 미친 듯이 비명을 질러 대요... 저 눈을 떠 버릴지도 몰라요..." |
@@ -18,7 +18,7 @@
 | SolomorneCompanion | 보고와 심문에 어울리는 엄격한 하십시오체 · 호칭 "로그 트레이더" · 법·판결·죄·처벌을 기준으로 판단하며 짧고 무뚝뚝하게 말함, 범죄자와 부하에게는 명령조 해라체 | "The Adeptus Arbites has indeed sustained losses, but that does not make it any easier to find a replacement. The choice must be made based on merit, not out of necessity." | "아뎁투스 아르비테스가 손실을 입은 것은 사실입니다. 그렇다고 후임자를 찾기가 쉬워지는 것은 아닙니다. 필요에 쫓겨 뽑을 것이 아니라 자격을 보고 뽑아야 합니다." |
 | MarazhaiCompanion | 오만하고 도발적인 반말 · 호칭 "몬케이" 또는 "{name}" · 사냥감·고통·장난감의 비유로 상대를 깎아내리며 나른하게 위협, 권력관계에 따른 복종이나 존대도 조롱과 유혹의 맥락에 맞춤 | "Do not keep me waiting too long, {name}. My weapon is tired of languishing in its sheath." | "너무 오래 기다리게 하지는 마, {name}. 내 무기도 칼집 안에서 썩는 데 지쳤으니까." |
 | UlfarCompanion | 스페이스 울프(아스타르테스) — 필멸자에게 존댓말을 쓰지 않는다 · 로그 트레이더에게는 인정이 담긴 하게체("자네", ~하게/~하네) · 호칭 "로그 트레이더", 깊이 인정한 뒤에는 "에트바테르" · 화나거나 낮잡을 때는 해라체("필멸자여") · 형제 아스타르테스에게는 거친 반말 · 무리·명예·사냥·사가의 어휘와 웅장한 비유 | "No, Aett-Vater! The honour of the pack comes before all else, even our friendship!" |  |
-| EogannCompanion | 학술적이고 격식 있는 하십시오체 · 호칭 "로그 트레이더" 또는 "{name}" · 실험·가설·육신·옴니시아의 교리를 논하며 학자다운 자부심과 냉소를 드러냄, 격앙되면 적이나 방해자에게 거친 해라체 | "It is gratifying that no one tried to trespass on my laboratory during our captivity. I have many more purifying sacraments to perform before I am finally rid of that Haemonculus's foulness." | "우리가 사로잡혀 있는 동안 아무도 제 연구실에 침입하려 들지 않았다니 다행입니다. 그 헤몬쿨루스의 더러움을 완전히 씻어 내려면 아직도 정화 성례를 한참 더 치러야 합니다." |
+| EogannCompanion | 학술적이고 격식 있는 하십시오체 · 호칭 "로그 트레이더" 또는 "{name}" · 실험·가설·육신·옴니시아의 교리를 논하며 학자다운 자부심과 냉소를 드러냄, 격앙되면 적이나 방해자에게 거친 해라체 | "It is gratifying that no one tried to trespass on my laboratory during our captivity. I have many more purifying sacraments to perform before I am finally rid of that Haemonculus's foulness." | "우리가 사로잡혀 있는 동안 아무도 제 연구실에 침입하려 들지 않았다니 다행입니다. 그 해몬쿨루스의 더러움을 완전히 씻어 내려면 아직도 정화 성사를 한참 더 치러야 합니다." |
 | Winterscale_Companion | 후배에게 호탕하게 말하는 하게체 · 호칭 "풋내기" 또는 "{name}" · 사냥·전리품·술을 즐기는 호전성과 거친 농담, 동급 귀족과 격식을 차릴 때는 하오체, 적에게는 난폭한 해라체 | "And since I shall never see combat again... take this. You could use a sturdy weapon, and this one deserves better than gathering dust in my trophy room." | "난 이제 다시는 싸움터에 나설 수 없으니... 이걸 받게. 자네에겐 튼튼한 무기가 쓸모 있을 테고, 이 녀석도 내 전리품 방에서 먼지나 뒤집어쓸 처지는 아니지." |
 | Uralon_Companion | 카오스 스페이스 마린(워드 베어러) — 필멸자에게 존댓말 없음 · 인정한 로그 트레이더에게는 설교조 하게체("자네") · 호칭 "투사" 또는 "{name}" · 신도·필멸자 대부분에게는 훈계조 해라체 · 진리·계시·신앙의 어휘 | "What do you wish to know, champion?" |  |
 | Chorda_Companion | 동급 통치자에게 권위적인 하오체 · 호칭 "{name} 폰 발란시우스" 또는 "로그 트레이더" · 신황제·심판·징벌·십자군의 어휘와 광신적인 확신, 신하와 이단자에게는 단죄하는 해라체 | "So be it. I lend you my blade and my pistol as loyal companions on this quest." | "그리하겠소. 내 칼과 권총을 빌려주리다. 이번 여정에서 그대의 충직한 동반자가 될 것이오." |
@@ -72,7 +72,7 @@
 | High Factotum | 하이 팩토텀 | setting | translit | mid | 69 |
 | Seberian von Valancius | 세베리안 폰 발란시우스 | setting | translit | mid | 65 |
 | Children of Asuryan | 아수리안의 자손들 | setting | translated | mid | 64 |
-| Fabricator-Censor | 파브리케이터 센서 | setting | translit | mid | 63 |
+| Fabricator-Censor | 패브리케이터 센서 | setting | translit | mid | 63 |
 | Crucible | 도가니 | other | translated | mid | 62 |
 | Celestial Highness | 천상의 전하 | setting | translated | mid | 59 |
 | Museion | 뮤제온 | setting | community | mid | 56 |
@@ -97,7 +97,7 @@
 | Santiel's Pride | 산티엘의 긍지 | setting | translated | mid | 43 |
 | Mercatum Tabula Officiale | 메르카툼 타불라 오피키알레 | setting | translit | low | 42 |
 | Warden | 감시관 | setting | translated | mid | 41 |
-| Genetor Ferrenz | 제네터 페렌츠 | setting | community | mid | 39 |
+| Genetor Ferrenz | 제네토르 페렌츠 | setting | community | mid | 39 |
 | Keykeross | 케이케로스 | setting | translit | low | 39 |
 | Sire | 시조 | setting | translated | mid | 39 |
 | Halbrandt | 할브란트 | setting | translit | mid | 37 |
@@ -142,7 +142,7 @@
 | Sanctum Navis | 상크툼 나비스 | setting | translit | mid | 25 |
 | Acolyte | 수행원 | setting | translated | mid | 25 |
 | Vedka Dunawski | 베드카 두나프스키 | setting | translit | low | 25 |
-| Master Helmsman Ravor | 수석 조타수 레이보르 | setting | translit | low | 24 |
+| Master Helmsman Ravor | 조타수장 레이보르 | setting | translit | low | 24 |
 | Merov Regiment | 메로브 연대 | setting | translit | mid | 24 |
 | Nihel | 니헬 | setting | translit | mid | 23 |
 | Path of the Outcast | 추방자의 길 | setting | community | mid | 23 |
@@ -170,7 +170,7 @@
 | Confessor Adalbert | 고해사제 아달베르트 | setting | translit | mid | 19 |
 | Cinerus Maleficum | 시네루스 말레피쿰 | setting | translit | low | 19 |
 | Bloodstained Proselytes | 피로 물든 개종자들 | setting | translated | mid | 19 |
-| Isimond Sauerback | 이시몬드 사우어백 | setting | translit | low | 19 |
+| Isimond Sauerback | 이시몬드 자우어바크 | setting | translit | low | 19 |
 | Governor Drivestem | 드리브스템 총독 | setting | translit | low | 19 |
 | Lord" Molles | 영주" 몰레스 | setting | translit | low | 19 |
 | Zacchary Weisz | 자카리 바이스 | setting | translit | low | 19 |
@@ -194,7 +194,7 @@
 | Hekatarii Blade | 헤카타리 칼날 | item | translated | mid | 17 |
 | Great Regent | 대섭정 | setting | translated | mid | 17 |
 | Mechadendrite | 메카덴드라이트 | item | community | mid | 17 |
-| Janris Danrok | 잔리스 단로크 | setting | translit | mid | 17 |
+| Janris Danrok | 잰리스 단록 | setting | translit | mid | 17 |
 | Psyber-Raven | 사이버 레이븐 | setting | community | mid | 17 |
 | Sergeant Vigastes | 비가스테스 하사 | setting | translit | low | 17 |
 | Marshal Strachs | 스트라크스 원수 | setting | translit | low | 17 |
@@ -223,8 +223,8 @@
 | Death Cultist | 데스 컬트 신도 | setting | community | mid | 15 |
 | Universal Laws | 보편 법칙 | setting | translated | mid | 15 |
 | Riven Sky | 리븐 스카이 | setting | translit | low | 15 |
-| Explorator Cognisance Fleet | 익스플로레이터 탐지 함대 | setting | translated | low | 15 |
-| Furibundus System | 퓨리분두스 항성계 | setting | translit | mid | 15 |
+| Explorator Cognisance Fleet | 익스플로레이터 코그니전스 함대 | setting | translated | low | 15 |
+| Furibundus System | 푸리분두스 항성계 | setting | translit | mid | 15 |
 | Master Bellardo | 벨라르도 선생 | setting | translit | mid | 14 |
 | Parsimus Dewain | 파르시무스 드웨인 | setting | translit | low | 14 |
 | Tanakia | 타나키아 | setting | translit | mid | 14 |
@@ -333,7 +333,7 @@
 | Vanguard | 뱅가드 | ability | community | 105 |
 | Final Dawn | 마지막 새벽 | setting | namu:Warhammer 40,000: Rogue Trader/등장인물 | 104 |
 | Rogue Traders | 로그 트레이더 | setting | style | 102 |
-| Enforcer | 인포서 | setting | community | 102 |
+| Enforcer | 집행관/인포서 | setting | community | 102 |
 | FEL | 친화력 | system | style | 101 |
 | hit chance | 명중률 | system | translated | 101 |
 | Astra Militarum | 아스트라 밀리타룸 | setting | namu:Warhammer 40,000: Rogue Trader/등장인물 | 100 |

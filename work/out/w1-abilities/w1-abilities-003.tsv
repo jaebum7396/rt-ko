@@ -311,7 +311,7 @@
 311	<u>(2 × ({g|Encyclopedia:WarhammerPerception}지각{/g} 보너스와 {g|Encyclopedia:WarhammerIntelligence}지능{/g} 보너스 중 높은 값))</u>
 312	어새신이 자신의 턴 종료 시까지 적의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 −{uip|ArmourReduction|d8dd5aa174fb49a4b493ba266dece9af}%, {g|Encyclopedia:Deflection}피해 감소{/g}를 −{uip|DeflectionReduction|d8dd5aa174fb49a4b493ba266dece9af} 감소시킵니다.\n-<indent=5%>인접한 적이 1명뿐이면 어새신은 자신의 다음 턴까지 {g|Encyclopedia:DodgeGlossary}회피{/g} +{uip|DodgePenetrationBonus|d8dd5aa174fb49a4b493ba266dece9af}%도 얻습니다.</indent>\n-<indent=5%>인접한 적이 없으면 어새신은 자신의 다음 턴까지 {g|Encyclopedia:DodgeReduction}회피 감소{/g} +{uip|DodgeBonus|d8dd5aa174fb49a4b493ba266dece9af}%를 얻습니다.</indent>
 313	타격 태세
-314	{g|Encyclopedia:CareerAssassinGlossary}어쌔신{/g}은 주요 대상의 미세한 약점까지 찾아내 수단과 방법을 가리지 않고 처단하는 달인입니다.\n주요 특화: 높은 {g|Encyclopedia:DamageGlossary}피해{/g}, {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:DodgeReduction}회피 감소{/g}, 위협 제거, 치고 빠지기.
+314	{g|Encyclopedia:CareerAssassinGlossary}어새신{/g}은 주요 대상의 미세한 약점까지 찾아내 수단과 방법을 가리지 않고 처단하는 달인입니다.\n주요 특화: 높은 {g|Encyclopedia:DamageGlossary}피해{/g}, {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:DodgeReduction}회피 감소{/g}, 위협 제거, 치고 빠지기.
 315	어새신
 316	어새신이 이 생물에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 확률과 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g}를 가할 확률이 +7% 증가합니다.
 317	방심

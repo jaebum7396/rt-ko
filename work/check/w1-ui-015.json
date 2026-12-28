@@ -31,6 +31,7 @@
  {"n": 246, "code": "glossary", "detail": "Untargetable -> 조준 불가 not found"},
  {"n": 259, "code": "glossary", "detail": "Bursts -> 연사 not found"},
  {"n": 279, "code": "glossary", "detail": "The Maw -> 대아귀 not found"},
+ {"n": 280, "code": "glossary", "detail": "Maw -> 대아귀 not found"},
  {"n": 283, "code": "glossary", "detail": "Range -> 사거리 not found"},
  {"n": 307, "code": "length", "detail": "ratio 0.21 (ko 5 / en 24 chars, allowed 0.25-1.60)"},
  {"n": 321, "code": "glossary", "detail": "Skill -> 기량 not found"},

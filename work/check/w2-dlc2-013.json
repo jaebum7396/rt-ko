@@ -1,8 +1,10 @@
 {"errors": [],
 "warnings": [
  {"n": 37, "code": "glossary", "detail": "To Me! -> 내게로! not found"},
+ {"n": 122, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 125, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
  {"n": 126, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 130, "code": "glossary", "detail": "Anointed -> 기름 부음 받은/기름 부으신/선택하신/선택받은 not found"},
  {"n": 137, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 139, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 140, "code": "glossary", "detail": "Imperial -> 제국의 not found"},

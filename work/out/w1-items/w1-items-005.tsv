@@ -12,7 +12,7 @@
 12	볼터 무기의 단일 공격은 대상에게 자동으로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}합니다.
 13	축복받은 볼터 탄피
 14	착용자가 적을 처치하거나 {g|Encyclopedia:HitSequenceGlossary}치명타{/g}를 적중시킬 때마다 다음 {g|Encyclopedia:Turn}턴{/g}에 {g|Encyclopedia:MovementPoints}이동력{/g}을 +2 얻습니다.
-15	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어쌔신{/g}이 착용한 경우, {g|f:437c7a78578c4bbeab1e85ea4a76df7d}피의 축복{/g} 중첩을 얻으면 2라운드 동안 강인함도 +10 증가합니다. 중첩되지 않습니다.
+15	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어새신{/g}이 착용한 경우, {g|f:437c7a78578c4bbeab1e85ea4a76df7d}피의 축복{/g} 중첩을 얻으면 2라운드 동안 강인함도 +10 증가합니다. 중첩되지 않습니다.
 16	순교자의 뼈 부적
 17	이 부적의 착용자는 결속된 영혼 효과 중첩당 {g|Encyclopedia:DamageGlossary}피해{/g}에 +2% {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.
 18	결속된 영혼
@@ -58,7 +58,7 @@
 58	명예 휘장
 59	착용자가 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g} 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면 대상이 착용자의 다음 {g|Encyclopedia:Turn}턴{/g}까지 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 됩니다.
 60	최면의 펜던트
-61	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어쌔신{/g}이 착용한 경우, {g|f:437c7a78578c4bbeab1e85ea4a76df7d}피의 축복{/g} 중첩을 얻으면 2라운드 동안 강인함도 +20 증가합니다. 중첩되지 않습니다.
+61	{g|f:9b090810169e4a42b22afd5995d3720d}데스 컬트 어새신{/g}이 착용한 경우, {g|f:437c7a78578c4bbeab1e85ea4a76df7d}피의 축복{/g} 중첩을 얻으면 2라운드 동안 강인함도 +20 증가합니다. 중첩되지 않습니다.
 62	성자의 뼈 부적
 63	착용자가 콜드 트레이더이면 모든 {g|Encyclopedia:Skills}기술{/g}이 +{unit_stat|WarhammerFellowship|bonus} 증가합니다.
 64	착용자의 {g|f:d8008dcfa0004bcca41b26b802d839b2}이동, 이동, 이동!{/g} {g|Encyclopedia:Ability}능력{/g} 대상은 현재 무기를 자동으로 {g|Encyclopedia:Reload}재장전{/g}하고 {g|Encyclopedia:ActionPoints}행동력{/g}을 +1 얻습니다.
@@ -155,11 +155,11 @@
 155	제국 두루마리
 156	전투당 1회 {g|f:d22f788b9bb44ab0addf08575d131036}인페르노 피스톨 사격{/g}을 할 수 있는 경이로운 반지형 소형 무기입니다.
 157	순교자의 참회
-158	착용자가 하급 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 이 능력의 영향을 받는 모든 아군이 응축된 행운 효과를 +1중첩 얻습니다.\n응축된 행운은 공격, {g|Encyclopedia:DodgeGlossary}회피{/g}, {g|Encyclopedia:Parry}막기{/g}에 실패했을 때 다시 굴릴 수 있게 해 주며, 이후 제거됩니다.
+158	착용자가 하위 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 이 능력의 영향을 받는 모든 아군이 응축된 행운 효과를 +1중첩 얻습니다.\n응축된 행운은 공격, {g|Encyclopedia:DodgeGlossary}회피{/g}, {g|Encyclopedia:Parry}막기{/g}에 실패했을 때 다시 굴릴 수 있게 해 주며, 이후 제거됩니다.
 159	행운 응축기
 160	<u>({g|Encyclopedia:SkillTechUse}기술 활용{/g} / 15)</u>
 161	{g|Encyclopedia:Parry}막기{/g}와 {g|Encyclopedia:DodgeGlossary}회피{/g}가 −{uip|Buff|5d858ab11bf6413ba940958222b938eb}% 감소합니다.
-162	진전
+162	떨림
 163	<u>({g|Encyclopedia:SkillTechUse}기술 활용{/g} / 15)</u>
 164	아크 라이플, {g|f:2c4d692f28fe47e3a65f45a914c5189b}마그나레일 포격{/g}, {g|f:09c4605a50c74262aec197ec9f9a9d58}천음속 파동{/g}에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 모든 대상은 전투 종료 시까지 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}에 −{uip|Bonus|7abd1558db0b4bfaa49f96ef48ef1e00}% {g|Encyclopedia:Penalty}불이익{/g}을 받습니다. 중첩되지 않습니다.
 165	옴니시아의 손길
@@ -283,8 +283,8 @@
 283	착용자는 다음 효과를 얻습니다:\n-<indent=5%>{g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerAgility}민첩{/g}, {g|Encyclopedia:WarhammerPerception}지각{/g} +25.</indent>\n-<indent=5%>{g|Encyclopedia:WarhammerIntelligence}지능{/g} 대신 민첩을, {g|Encyclopedia:WarhammerWillpower}의지력{/g} 대신 강인함을, {g|Encyclopedia:WarhammerFellowship}친화력{/g} 대신 근력을 사용합니다.</indent>\n-<indent=5%>{g|Encyclopedia:Injury}부상{/g} 및 {g|Encyclopedia:Traumas}중상{/g} 면역.</indent>\n-<indent=5%>턴마다 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Regen|e4bcfd3d13f04f8a90ba386210819c7d} 회복합니다.</indent>\n착용자가 적을 처치할 때마다 전투 종료 시까지 주는 모든 피해가 +1% 증가하고 지능, 의지력, 친화력이 −1 감소합니다(최소 1).
 284	<u>(3 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
 285	할리퀸 장신구
-286	착용자가 {g|Encyclopedia:ActionPoints}행동력{/g}을 1 소모할 때마다 {g|Encyclopedia:MovementPoints}이동력{/g}을 +2 얻습니다.\n또한 착용자의 이동은 위협 구역의 영향을 받지 않습니다.\n착용자가 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 {g|Encyclopedia:DodgeGlossary}회피{/g}할 때마다 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 +10 얻습니다.
-287	이 아이템은 착용자의 {g|Encyclopedia:SkillLoreXenos}지식(제노스){/g}를 +10 증가시킵니다.\n착용자가 {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 추종자이면 대신 모든 {g|Encyclopedia:Skills}기술{/g}이 +10 증가합니다.
+286	착용자가 {g|Encyclopedia:ActionPoints}행동력{/g}을 1 소모할 때마다 {g|Encyclopedia:MovementPoints}이동력{/g}을 +2 얻습니다.\n또한 착용자의 이동은 위협 범위의 영향을 받지 않습니다.\n착용자가 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 {g|Encyclopedia:DodgeGlossary}회피{/g}할 때마다 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 +10 얻습니다.
+287	이 아이템은 착용자의 {g|Encyclopedia:SkillLoreXenos}지식(제노스){/g}를 +10 증가시킵니다.\n착용자가 {g|Encyclopedia:SoulMarkHope}인습타파{/g} — 신봉자이면 대신 모든 {g|Encyclopedia:Skills}기술{/g}이 +10 증가합니다.
 288	전투 종료 시까지 캐릭터의 현재 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}와 {g|Encyclopedia:Deflection}피해 감소{/g}가 절반으로 감소하지만, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +{uip|Armour|1e2eb58ea37445b697e959e630ba4e59}%, {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g} {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Deflection|1e2eb58ea37445b697e959e630ba4e59} 증가합니다. 모든 효과가 중첩됩니다.
 289	끝없는 분노
 290	<u>(2 × 감소한 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g})</u>
@@ -345,7 +345,7 @@
 345	<u>(착용자의 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} 보너스 / 2)</u>
 346	원거리 공격의 사거리가 +{uip|Dist|afea036c51bd4cdaabe5f1fb789e474f}칸 증가합니다.
 347	장거리 조준 렌즈
-348	이 아이템은 착용자의 {g|Encyclopedia:SkillLoreWarp}지식(워프){/g}를 +25 증가시킵니다.\n착용자가 {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 추종자이면 전투 중 착용자와 모든 아군의 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +20% 증가하지만, {g|Encyclopedia:MaxWounds}최대 체력{/g}에 −9% {g|Encyclopedia:Penalty}불이익{/g}을 받습니다.
+348	이 아이템은 착용자의 {g|Encyclopedia:SkillLoreWarp}지식(워프){/g}를 +25 증가시킵니다.\n착용자가 {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신봉자이면 전투 중 착용자와 모든 아군의 {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +20% 증가하지만, {g|Encyclopedia:MaxWounds}최대 체력{/g}에 −9% {g|Encyclopedia:Penalty}불이익{/g}을 받습니다.
 349	사악한 마도서 — 불가해한 존재를 향한 믿음
 350	착용자의 {g|Encyclopedia:WarhammerAgility}민첩{/g}과 {g|Encyclopedia:WarhammerFellowship}친화력{/g}이 +10 증가합니다.\n전투 중 처음으로 착용자의 {g|Encyclopedia:HitPoints}체력{/g}이 0으로 떨어질 때 대신 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 50%까지 회복합니다.
 351	착용자의 원거리 공격 대상이 −10 {g|Encyclopedia:Penalty}불이익{/g}을 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 해당 공격이 대상에게 {g|f:1711d1c36c8f40a9a8cb557515d0f31f}탈진{/g}을 부여합니다.
@@ -358,7 +358,7 @@
 358	착용자가 공격용이 아닌 소모품(자극제, 구급상자 등)을 사용할 때마다 {g|f:7f7d109653f24774939f758d094b8812}다재다능{/g} 효과에서는 이전 공격과 다른 유형의 공격으로 간주합니다. 또한 이 다용도 공구는 소모품 사용 시 50% 확률로 소모품이 소모되지 않게 합니다.
 359	군용 다용도 공구
 360	<u>(10 + 2 × {g|Encyclopedia:WarhammerWillpower}의지력{/g} 보너스)</u>
-361	착용자가 상급 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 모든 사이킥 능력 피해가 +{uip|Damage|c8def6e18b5e47f68cfadef7ee0ecbb2}% 증가합니다.
+361	착용자가 상위 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 모든 사이킥 능력 피해가 +{uip|Damage|c8def6e18b5e47f68cfadef7ee0ecbb2}% 증가합니다.
 362	이 캐릭터의 {g|Encyclopedia:Deflection}피해 감소{/g}가 증가합니다. 피해를 받아 임시 체력이 아닌 일반 {g|Encyclopedia:HitPoints}체력{/g}을 잃으면 효과가 사라집니다.
 363	{g|Encyclopedia:ToxinEffect}중독{/g} (5)를 부여합니다.
 364	전투당 1회 {g|f:9ab94c22f40147a0a04edc58ca7ff29e}독침{/g}을 발사할 수 있는 경이로운 반지형 소형 무기입니다.

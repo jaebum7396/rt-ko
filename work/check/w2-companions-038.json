@@ -1,10 +1,13 @@
 {"errors": [],
 "warnings": [
+ {"n": 15, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 25, "code": "glossary", "detail": "Broken Spirit -> 꺾인 의지 not found"},
  {"n": 58, "code": "glossary", "detail": "The Maw -> 대아귀 not found"},
+ {"n": 87, "code": "glossary", "detail": "Brute Force -> 완력 not found"},
  {"n": 116, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 142, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 146, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
+ {"n": 148, "code": "glossary", "detail": "Anointed -> 기름 부음 받은/기름 부으신/선택하신/선택받은 not found"},
  {"n": 150, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 158, "code": "glossary", "detail": "order -> 명령/교단 not found"}
 ]}

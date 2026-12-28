@@ -1,7 +1,6 @@
 {"errors": [],
 "warnings": [
  {"n": 3, "code": "glossary", "detail": "Sacred Flame -> 성스러운 화염 not found"},
- {"n": 22, "code": "glossary", "detail": "Spirit Stones -> 영혼석 not found"},
  {"n": 105, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 107, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 112, "code": "length", "detail": "ratio 0.24 (ko 5 / en 21 chars, allowed 0.25-1.60)"},

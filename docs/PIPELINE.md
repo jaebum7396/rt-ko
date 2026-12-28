@@ -74,6 +74,12 @@
 - 경고: 한글 없음, 영어 단어 3개 이상 연속 잔존(태그·용어 제외), 용어집 위반(원문에 용어가 있는데 정한 한국어가 없음), 길이 비율 이상(한글 글자 수 / 영어 글자 수가 0.25~1.6 밖)
 
 - 이름 겹침 (`tools/name_clash.py`): 같은 아키타입·배경·백과사전 장 안에서 영어가 다른 이름이 한국어로 같으면 실패한다 (예: 대전략가 구역 Backline·Rear가 둘 다 "후방"이던 것). 일부러 같게 둔 것은 스크립트의 ALLOW에 이유와 함께 적는다.
+- 표기 갈림 (`tools/term_split.py`): 거꾸로 영어 이름 하나가 한국어 여러 표기로 나뉜 곳을 찾는다. 청크를 나눠 옮기면 같은 사람이 "솔로몬"과 "솔로모른"으로 갈리므로 번역을 마친 뒤와 릴리스 전에 돌린다 (1분 안).
+  - "소리"(소리가 닮은 다른 표기)와 "이름표"(같은 영어 이름표의 다른 한국어)가 0이면 종료 코드 0. `--out 파일`에는 참고로 볼 "뜻" · "본문" · "빠짐"(거의 늘 한 표기인데 그 표기가 없는 몇 줄)까지 나온다. 이름 하나만 볼 때는 `--show 영어이름`.
+  - 까닭이 있어 갈린 것은 `glossary/split_ok.tsv`(영어, 허용하는 표기, 까닭)에 적는다.
+- 표기 바꾸기 (`tools/unify.py`): `glossary/unify.tsv`(옛 표기 정규식, 새 표기, 그 줄 영어가 맞아야 하는 조건, 메모)대로 바꾸고 뒤에 붙은 조사도 받침에 맞춘다. 화면에 보이는 글만 바꾸고 태그 안의 이름은 건드리지 않는다.
+  - `unify.py --old`(옛 청크) · `--new`(업데이트 청크) · `unify.py 파일 …`("GUID 탭 글"이나 "번호 탭 글" 꼴의 아무 TSV). `--dry`는 바뀔 줄만 보여 주고, `--log 파일`은 바꾼 줄을 적고, `--josa`는 조사가 받침과 어긋난 자리를 찾는다.
+  - 표기를 새로 정하면 이 표에 한 줄 더하고 용어집도 함께 고친다. 다른 이름이 같은 한국어가 되지 않았는지 `name_clash.py`로 확인한다 (Heretech 헤레테크 · Heretek 헤레텍).
 
 ## 만들기 (build.py)
 - 원본 enGB.json에서 시작해 번역된 GUID의 `Text`만 바꾼다. 번역이 없는 줄은 지금 한글패치 문장 → 없으면 영어 순으로 채운다.
@@ -90,7 +96,7 @@
 3. `tools/update_diff.py` → `new.keys`, `changed.keys`, `removed.tsv`, `prev.tsv`(옛 영어 · 지금 한국어), `context.tsv`(이미 번역된 대화에 끼어든 줄의 앞뒤). **청크를 만들기 전에 한 번만** 돌린다. 새 청크가 생긴 뒤에는 그 줄도 번역한 줄로 본다.
 4. `extract.py --keys … --prefix u172-dlc4 --dialog-map … --context …` → 새 줄 청크. 바뀐 줄은 `--prefix u172-edit --prev prev.tsv`로 따로 만든다.
 5. 바뀐 줄 청크의 지시서에는 "지금 한국어를 새 영어와 달라진 만큼만 고친다"가 붙는다 (`<청크>.prev.tsv`가 있으면 run_astra.py가 넣는다).
-6. 번역 → check.py → `name_clash.py` → `build.py enGB --orig src/engb/<버전>/enGB.json --fallback english`.
+6. 번역 → check.py → `unify.py --new` → `term_split.py` → `name_clash.py` → `build.py enGB --orig src/engb/<버전>/enGB.json --fallback english`.
    - 번역은 `run_astra.py --jobs 4`로 돌린다. 한 계정에서 한꺼번에 응답을 받는 것은 8개 안팎이고, 더 띄우면 `429 Too Many Requests`로 10분씩 함께 멈춘다(다른 작업의 codex도 같이 멈춘다).
    - 묶음마다 줄거리 · 호칭 · 낱말 메모를 `glossary/<묶음 앞머리>.notes.md`(예: `u172.notes.md`)에 적으면 지시서에 붙는다. 번역하는 동안 고치면 그 뒤에 시작하는 청크부터 반영된다.
    - check.py는 상태를 바꾸므로 run_astra.py가 끝난 뒤에 돌린다.

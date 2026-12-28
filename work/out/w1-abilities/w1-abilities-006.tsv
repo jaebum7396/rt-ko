@@ -238,15 +238,15 @@
 238	주입
 239	사이커가 염동력 타격으로 대상들을 공격해 <u>((1~4) + {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g} / 2)</u>의 피해를 주고 {g|Encyclopedia:ProneEffect}넘어짐{/g}을 유발합니다. 대상은 −<u>(5 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>의 불이익을 받고 강인함 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공해야 넘어지지 않습니다.
 240	맹습
-241	<u>(사이커 지팡이의 위력 등급 × {g|Encyclopedia:PsyRating}사이 등급{/g} + 사이커의 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
+241	<u>(사이커 지팡이의 위력 수준 × {g|Encyclopedia:PsyRating}사이 등급{/g} + 사이커의 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
 242	반경 3칸 이내의 최대 4개 대상에게 연쇄적으로 퍼져 각각 {uip|Damage|7b68b4aa3c024f348a20dce3ef172e40}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
 243	번개 줄기
 244	반경 6칸 이내의 최대 6개 대상에게 연쇄적으로 퍼져 각각 {uip|Damage|3c48374cbe244fc2bb8b6293230a6829}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
 245	번개 줄기 (필사의 결단)
-246	<u>(2 × 사이커 지팡이의 위력 등급 × {g|Encyclopedia:PsyRating}사이 등급{/g} + 사이커의 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
+246	<u>(2 × 사이커 지팡이의 위력 수준 × {g|Encyclopedia:PsyRating}사이 등급{/g} + 사이커의 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
 247	반경 6칸 이내의 최대 6개 대상에게 연쇄적으로 퍼져 각각 {uip|Damage|635161f3087c4294bf39c5fefe3d01af}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다. 아군 대상은 무시합니다.
 248	번개 줄기 (영웅적 행동)
-249	<u>(2 × 사이커 지팡이의 위력 등급 × {g|Encyclopedia:PsyRating}사이 등급{/g} + 사이커의 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
+249	<u>(2 × 사이커 지팡이의 위력 수준 × {g|Encyclopedia:PsyRating}사이 등급{/g} + 사이커의 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:Bonus}보너스{/g})</u>
 250	사이커가 대상에게 자신과 가장 가까운 자기 편 아군을 공격하도록 만듭니다. 대상은 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 성공해야 몸의 통제권을 되찾을 수 있습니다.
 251	환각
 252	사이커 전방 7칸 부채꼴 범위 내 모두가 {g|f:fa305ba4e2aa48f394608d1ccfc6d385}사이킥 비명{/g} 피해를 입고 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. 판정에 실패한 모든 대상은 사이커의 다음 턴까지 {g|Encyclopedia:Stun}기절{/g}합니다.
@@ -306,19 +306,19 @@
 306	사이커가 부여한 효과가 대상이 받는 {g|Encyclopedia:DamageGlossary}피해{/g}를 증가시키면, 해당 효과가 절반만큼 더 강해집니다(예: 20% 증가 효과가 30% 증가 효과로 바뀝니다).
 307	악화
 308	사이커가 대상의 생명력을 흡수해 {uip|Damage|fb5efed90c6442acb6f9c756905072eb}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Healing|fb5efed90c6442acb6f9c756905072eb} 회복합니다. 사이커의 체력이 이미 가득 차 있다면 대신 체력이 가장 낮은 아군을 치유합니다.
-309	<u>(사이커 지팡이의 위력 등급 × (1 + {g|Encyclopedia:PsyRating}사이 등급{/g}))</u>
-310	<u>사이커 지팡이의 위력 등급</u>
+309	<u>(사이커 지팡이의 위력 수준 × (1 + {g|Encyclopedia:PsyRating}사이 등급{/g}))</u>
+310	<u>사이커 지팡이의 위력 수준</u>
 311	사이커가 대상의 생명력을 흡수해 {uip|Damage|65791f6355c04864b890c9e964b9c372}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고 자신과 모든 아군의 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Healing|65791f6355c04864b890c9e964b9c372} 회복합니다. 사이커의 다음 턴 종료 시 아직 전투가 끝나지 않았다면 모든 아군이 체력을 {uip|Wounds|65791f6355c04864b890c9e964b9c372} 잃습니다.\n이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}은 항상 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으킵니다.
 312	생명력 흡수 (필사의 결단)
-313	<u>(4 × 사이커 지팡이의 위력 등급)</u>
+313	<u>(4 × 사이커 지팡이의 위력 수준)</u>
 314	사이커가 대상의 생명력을 흡수해 {uip|Damage|f8629a743eaf414eb8bf79edee9b02d0}의 {g|Encyclopedia:DamageGlossary}피해{/g}를 주고 자신과 모든 아군의 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Healing|f8629a743eaf414eb8bf79edee9b02d0} 회복합니다.
 315	생명력 흡수 (영웅적 행동)
-316	<u>(2 × 사이커 지팡이의 위력 등급 × (1 + {g|Encyclopedia:PsyRating}사이 등급{/g}))</u>
-317	<u>(2 × 사이커 지팡이의 위력 등급)</u>
+316	<u>(2 × 사이커 지팡이의 위력 수준 × (1 + {g|Encyclopedia:PsyRating}사이 등급{/g}))</u>
+317	<u>(2 × 사이커 지팡이의 위력 수준)</u>
 318	생명력 흡수
-319	사이커가 대상의 생명력을 흡수해 <u>(사이커 지팡이의 위력 등급 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>의 피해를 주고 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 <u>사이커 지팡이의 위력 등급</u>만큼 회복합니다. 사이커의 체력이 이미 가득 차 있다면 대신 체력이 가장 낮은 아군을 치유합니다.\n{g|Encyclopedia:HeroicAct}영웅적 행동{/g}: 사이커가 대상의 생명력을 흡수해 <u>(2 × 사이커 지팡이의 위력 등급 × 사이 등급)</u>의 피해를 주고 자신과 모든 아군의 체력을 <u>(2 × 사이커 지팡이의 위력 등급)</u>만큼 회복합니다.\n{g|Encyclopedia:DesperateMeasure}필사의 결단{/g}: 사이커가 대상의 생명력을 흡수해 <u>(2 × 사이커 지팡이의 위력 등급 × 사이 등급)</u>의 피해를 주고 자신과 모든 아군의 체력을 <u>(2 × 사이커 지팡이의 위력 등급)</u>만큼 회복합니다. 사이커의 다음 턴 종료 시 아직 전투가 끝나지 않았다면 모든 아군이 체력을 <u>(4 × 사이커 지팡이의 위력 등급)</u>만큼 잃습니다. 이 사이킥 능력은 항상 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으킵니다.
-320	<u>(2 × 사이커 지팡이의 위력 등급 × (1 + {g|Encyclopedia:PsyRating}사이 등급{/g}))</u>
-321	<u>(2 × 사이커 지팡이의 위력 등급)</u>
+319	사이커가 대상의 생명력을 흡수해 <u>(사이커 지팡이의 위력 수준 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>의 피해를 주고 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 <u>사이커 지팡이의 위력 수준</u>만큼 회복합니다. 사이커의 체력이 이미 가득 차 있다면 대신 체력이 가장 낮은 아군을 치유합니다.\n{g|Encyclopedia:HeroicAct}영웅적 행동{/g}: 사이커가 대상의 생명력을 흡수해 <u>(2 × 사이커 지팡이의 위력 수준 × 사이 등급)</u>의 피해를 주고 자신과 모든 아군의 체력을 <u>(2 × 사이커 지팡이의 위력 수준)</u>만큼 회복합니다.\n{g|Encyclopedia:DesperateMeasure}필사의 결단{/g}: 사이커가 대상의 생명력을 흡수해 <u>(2 × 사이커 지팡이의 위력 수준 × 사이 등급)</u>의 피해를 주고 자신과 모든 아군의 체력을 <u>(2 × 사이커 지팡이의 위력 수준)</u>만큼 회복합니다. 사이커의 다음 턴 종료 시 아직 전투가 끝나지 않았다면 모든 아군이 체력을 <u>(4 × 사이커 지팡이의 위력 수준)</u>만큼 잃습니다. 이 사이킥 능력은 항상 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으킵니다.
+320	<u>(2 × 사이커 지팡이의 위력 수준 × (1 + {g|Encyclopedia:PsyRating}사이 등급{/g}))</u>
+321	<u>(2 × 사이커 지팡이의 위력 수준)</u>
 322	점술은 정보를 얻고 이를 활용해 운을 유리하게 바꾸는 데 특화되어 있습니다. 점술사는 어디서든 유용한 통찰을 얻으며, 초감각적 능력을 발휘하고 미래를 엿봅니다.
 323	점술
 324	<u>(4 + 2 × 사이커의 {g|Encyclopedia:PsyRating}사이 등급{/g})</u>

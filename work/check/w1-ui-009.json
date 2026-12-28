@@ -1,5 +1,8 @@
 {"errors": [],
 "warnings": [
+ {"n": 1, "code": "glossary", "detail": "Grim -> 그림 not found"},
+ {"n": 2, "code": "glossary", "detail": "Grim -> 그림 not found"},
+ {"n": 40, "code": "glossary", "detail": "Player Character -> PLAYER와 같다 — 통치자의 위엄 있는 하오체, 적·하인에게는 해라체 not found"},
  {"n": 40, "code": "glossary", "detail": "Death -> 죽음 not found"},
  {"n": 65, "code": "glossary", "detail": "blocks -> 방어 not found"},
  {"n": 69, "code": "glossary", "detail": "damaged -> 피해를 입음 not found"},
@@ -9,11 +12,11 @@
  {"n": 188, "code": "glossary", "detail": "components -> 함선 부품 not found"},
  {"n": 188, "code": "glossary", "detail": "Provisions -> 식량 not found"},
  {"n": 188, "code": "glossary", "detail": "Security -> 치안 not found"},
- {"n": 188, "code": "glossary", "detail": "Death -> 죽음 not found"},
  {"n": 188, "code": "glossary", "detail": "Child -> 아이 not found"},
+ {"n": 188, "code": "glossary", "detail": "Death -> 죽음 not found"},
  {"n": 189, "code": "glossary", "detail": "components -> 함선 부품 not found"},
  {"n": 189, "code": "glossary", "detail": "Provisions -> 식량 not found"},
  {"n": 189, "code": "glossary", "detail": "Security -> 치안 not found"},
- {"n": 189, "code": "glossary", "detail": "Death -> 죽음 not found"},
- {"n": 189, "code": "glossary", "detail": "Child -> 아이 not found"}
+ {"n": 189, "code": "glossary", "detail": "Child -> 아이 not found"},
+ {"n": 189, "code": "glossary", "detail": "Death -> 죽음 not found"}
 ]}

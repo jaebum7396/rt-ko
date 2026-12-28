@@ -1,6 +1,7 @@
 {"errors": [],
 "warnings": [
  {"n": 17, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 26, "code": "glossary", "detail": "Pattern -> 패턴 not found"},
  {"n": 37, "code": "glossary", "detail": "Catechism of Maintenance -> 정비 교리문답 not found"},
  {"n": 38, "code": "glossary", "detail": "The Undying -> 불사 not found"},
  {"n": 50, "code": "glossary", "detail": "The Undying -> 불사 not found"},
@@ -16,8 +17,10 @@
  {"n": 171, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 178, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 184, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 188, "code": "glossary", "detail": "Keeper -> 수호자 not found"},
  {"n": 189, "code": "glossary", "detail": "Emperor Himself -> 황제 폐하 친히 not found"},
  {"n": 190, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 215, "code": "glossary", "detail": "the Master -> 주인 not found"},
  {"n": 217, "code": "glossary", "detail": "Spinning Blades -> 회전하는 칼날 not found"},
  {"n": 217, "code": "glossary", "detail": "The Roar -> 포효 not found"},
  {"n": 218, "code": "glossary", "detail": "People -> 사람들/인구 not found"},

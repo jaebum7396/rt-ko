@@ -153,7 +153,7 @@
 153	중거리 {g|Encyclopedia:DorsalSpace}상부{/g} {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}입니다. 4발을 발사하며, 발당 21의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 줍니다.\n적 함선의 {g|Encyclopedia:HullIntegritySpace}선체{/g}에 명중할 때마다 75% 확률로 <u>(3~4)</u>라운드 동안 지속되는 {g|Encyclopedia:InternalFiresSpace}함내 화재{/g}를 일으킵니다.
 154	멜타 폭탄 박격포
 155	단거리 {g|Encyclopedia:DorsalSpace}상부{/g} 플라스마 {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}입니다. 8발을 발사하며, 발당 10의 피해를 줍니다.
-156	소형 플라스마 마크로 캐논
+156	소형 플라스마 매크로 캐논
 157	장거리 측면 플라스마 {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}입니다. 3발을 발사하며, 발당 21의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 줍니다.
 158	라이자 패턴 플라스마 전지
 159	장거리 측면 플라스마 {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}입니다. 2발을 발사하며, 발당 21의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 줍니다.
@@ -341,7 +341,7 @@
 341	무역로 보호
 342	첫 라운드에 기함의 랜스 무기 피해가 3 증가합니다.
 343	공허선 수리에 필요한 {g|Encyclopedia:ScrapSpace}고철{/g}이 15% 감소합니다.
-344	숙련자 한 명 한 명이 귀한 마당에 기술을 어디서 익혔는지가 무슨 상관이겠습니까? 로그 트레이더는 과거가 석연치 않은 사람도 꺼리지 않으며, 덕분에 라보르의 잡다한 선원들은 {mf|로드 캡틴|로드 캡틴}을 존경합니다.
+344	숙련자 한 명 한 명이 귀한 마당에 기술을 어디서 익혔는지가 무슨 상관이겠습니까? 로그 트레이더는 과거가 석연치 않은 사람도 꺼리지 않으며, 덕분에 레이보르의 잡다한 선원들은 {mf|로드 캡틴|로드 캡틴}을 존경합니다.
 345	유능한 일손
 346	첫 라운드에 기함의 매크로 캐논이 1회 추가 공격합니다.
 347	우주 전투 승리 시 획득하는 {g|Encyclopedia:ScrapSpace}고철{/g}이 15% 증가합니다.

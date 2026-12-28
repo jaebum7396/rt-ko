@@ -1,6 +1,5 @@
 {"errors": [],
 "warnings": [
- {"n": 6, "code": "glossary", "detail": "Interrogator van Calox -> 심문관 반 칼록스 not found"},
  {"n": 17, "code": "glossary", "detail": "Old Man -> 노인 not found"},
  {"n": 18, "code": "glossary", "detail": "Lady Navigator -> 내비게이터 아가씨 not found"},
  {"n": 22, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},

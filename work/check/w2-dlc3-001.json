@@ -1,6 +1,7 @@
 {"errors": [],
 "warnings": [
  {"n": 1, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 7, "code": "glossary", "detail": "Origin -> 기원 not found"},
  {"n": 16, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 18, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 22, "code": "glossary", "detail": "order -> 명령/교단 not found"},
@@ -18,6 +19,9 @@
  {"n": 77, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 94, "code": "glossary", "detail": "The Lost -> 길 잃은 자들 not found"},
  {"n": 102, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 108, "code": "glossary", "detail": "Origin -> 기원 not found"},
  {"n": 113, "code": "glossary", "detail": "order -> 명령/교단 not found"},
- {"n": 128, "code": "glossary", "detail": "Master -> 주인/마스터 not found"}
+ {"n": 126, "code": "glossary", "detail": "Origins -> 기원 not found"},
+ {"n": 128, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 136, "code": "glossary", "detail": "Pattern -> 패턴 not found"}
 ]}

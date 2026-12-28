@@ -2,9 +2,12 @@
 "warnings": [
  {"n": 34, "code": "glossary", "detail": "No Voice -> 음성 없음 not found"},
  {"n": 51, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 51, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 55, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 60, "code": "glossary", "detail": "Grim -> 그림 not found"},
  {"n": 69, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 74, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 128, "code": "glossary", "detail": "Pattern -> 패턴 not found"},
  {"n": 145, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 146, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 148, "code": "glossary", "detail": "Power -> 파워/위력 not found"},

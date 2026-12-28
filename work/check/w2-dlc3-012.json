@@ -1,5 +1,6 @@
 {"errors": [],
 "warnings": [
+ {"n": 21, "code": "glossary", "detail": "Growl -> 그로울 not found"},
  {"n": 39, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 47, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 50, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
@@ -12,14 +13,14 @@
  {"n": 110, "code": "glossary", "detail": "Sergeant Janur -> 자누르 병장 not found"},
  {"n": 115, "code": "glossary", "detail": "Drill Sergeant Dankosh -> 단코시 훈련교관 not found"},
  {"n": 125, "code": "glossary", "detail": "Drill Sergeant Dankosh -> 단코시 훈련교관 not found"},
+ {"n": 127, "code": "glossary", "detail": "Message -> 전언/메시지 not found"},
  {"n": 137, "code": "glossary", "detail": "The Undying -> 불사 not found"},
- {"n": 138, "code": "glossary", "detail": "Arch-Militant -> 아치 밀리턴트 not found"},
- {"n": 146, "code": "glossary", "detail": "Arch-Militant -> 아치 밀리턴트 not found"},
  {"n": 152, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
  {"n": 162, "code": "length", "detail": "ratio 0.20 (ko 3 / en 15 chars, allowed 0.25-1.60)"},
  {"n": 168, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
  {"n": 187, "code": "glossary", "detail": "Clenched Teeth -> 악문 이 not found"},
  {"n": 189, "code": "glossary", "detail": "The Undying -> 불사 not found"},
+ {"n": 190, "code": "glossary", "detail": "Canvas -> 캔버스 not found"},
  {"n": 201, "code": "glossary", "detail": "Break Through -> 돌파 not found"},
  {"n": 207, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 208, "code": "glossary", "detail": "order -> 명령/교단 not found"}

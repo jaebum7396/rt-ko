@@ -14,7 +14,7 @@
 14	무기의 주요 수치 중 하나로, 적의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 감소시키는 비율을 나타냅니다. 이 수치는 공격 {g|Encyclopedia:DamageGlossary}피해{/g} 계산에 영향을 줍니다.\n<b>방어 관통</b> 수치는 무기 설명에 표시됩니다.
 15	방어 관통
 16	무기고는 새로운 공허선 부품 유형입니다. 대체 탄약을 발사할 수 있게 하는 등 기함 무기의 성능을 강화하여 우주전 전술의 선택지를 넓혀 줍니다.\n공허선의 해당 슬롯에 무기고를 설치하면 관련 무기 아이콘 위에 화살표가 나타납니다. 화살표를 누르면 해당 무기에 새로 추가된 선택지를 확인할 수 있습니다.
-17	소행성 지대 안의 각 함선은 라운드당 1회 선체 피해를 받습니다. 어뢰는 지대에 도달하는 즉시 폭발합니다. 또한 공격정은 소행성 지대에서 더 큰 피해를 줍니다.\n피해: <u>(8~24)</u>\n공격정 피해: +25%
+17	소행성 지대 안의 각 함선은 라운드당 1회 선체 피해를 받습니다. 어뢰는 지대에 도달하는 즉시 폭발합니다. 또한 공격용 함재기는 소행성 지대에서 더 큰 피해를 줍니다.\n피해: <u>(8~24)</u>\n공격용 함재기 피해: +25%
 18	기회 공격
 19	생명체가 자신의 {g|Encyclopedia:Turn}턴{/g}에 공격할 수 있는 횟수입니다. 대부분의 캐릭터는 턴당 1회만 공격할 수 있지만, 공격 횟수 제한을 늘리는 {g|Encyclopedia:Ability}능력{/g}도 있습니다.
 20	턴당 공격 횟수
@@ -112,7 +112,7 @@
 112	{g|Encyclopedia:IrreducibleDamage}감소 불가 피해{/g}의 한 유형으로, {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다. 기계와 기술 장치에만 영향을 미치는 모든 수단으로 발생합니다. 유기체 대상과 기계가 아닌 물체는 면역입니다.
 113	기계 피해
 114	주로 측면이나 {g|Encyclopedia:DorsalSpace}상부{/g} 구역에 장착하는 공허선 무기입니다. 매크로 캐논은 사격 시 동일한 대상을 향해 여러 차례 일제 발사합니다.
-115	마크로 캐논
+115	매크로 캐논
 116	함선이 45도 선회하기 전에 이동해야 하는 칸 수를 결정하는 수치입니다. 기동성이 높을수록 이동해야 하는 칸 수가 줄어듭니다.
 117	기동성
 118	{g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}이나 {g|Encyclopedia:BurstAttacksGlossary}연사{/g}처럼 항상 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하는 공격은 최대 명중률이 100%입니다. 그 외 원거리 공격의 최대 명중률은 95%입니다.\n최대 명중률을 낮추는 {g|Encyclopedia:Penalty}불이익{/g}은 항상 명중하는 공격에도 적용되며, 이 경우 명중 판정을 해야 합니다.
@@ -128,7 +128,7 @@
 128	이동력
 129	함선 이동력은 함선이 자신의 턴에 이동할 수 있는 거리를 결정합니다.\n함선 이동력 1은 전장의 1칸에 해당합니다. 대각선 이동은 더 많은 이동력을 소모하며, 대각선으로 두 칸 이동할 때마다 두 번째 칸에서 함선 이동력 2를 소모합니다.\n매 턴 시작 시 함선 이동력이 최대로 회복됩니다. 함선의 {g|Encyclopedia:SpeedSpace}속도{/g}가 높을수록 더 많은 함선 이동력을 얻습니다.\n함선이 이동을 시작하면 명령을 취소할 수 없습니다.
 130	함선 이동력
-131	해로운 효과를 받으면 캐릭터의 생존 가능성이 낮아집니다. {g|Encyclopedia:Characteristic}능력치{/g}, {g|Encyclopedia:Skills}기술{/g}, 행동에 {g|Encyclopedia:Penalty}불이익{/g}을 받으며, 매 {g|Encyclopedia:Turn}턴{/g} {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받기도 합니다.\n캐릭터에게 효과가 적용되면 초상화 옆에 해당 아이콘이 나타납니다.\n해로운 효과는 크게 일반 효과와 고유 효과로 나뉩니다. 일반적인 해로운 효과에는 {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}, {g|Encyclopedia:FatiguedEffect}피로{/g}, {g|Encyclopedia:DisturbedEffect}동요{/g}, {g|Encyclopedia:PerplexedEffect}당혹{/g}, {g|Encyclopedia:BlindedEffect}실명{/g}, {g|Encyclopedia:StaggeredEffect}비틀거림{/g}, {g|Encyclopedia:SlowedEffect}감속{/g}, {g|Encyclopedia:CalmedWarpEffect}사이킥 억제{/g}, {g|Encyclopedia:Stun}기절{/g}, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}, {g|Encyclopedia:CantAttackEffect}공격 불가{/g}, 심신성 {g|Encyclopedia:Traumas}중상{/g}, {g|Encyclopedia:ProneEffect}넘어짐{/g}이 있습니다.\n그 외의 해로운 효과는 모두 고유 효과로 분류되며, 일반 효과보다 훨씬 드물게 나타납니다. 이러한 고유 효과는 주로 캐릭터나 적의 특정 {g|Encyclopedia:Ability}능력{/g}으로 적용됩니다.
+131	해로운 효과를 받으면 캐릭터의 생존 가능성이 낮아집니다. {g|Encyclopedia:Characteristic}능력치{/g}, {g|Encyclopedia:Skills}기술{/g}, 행동에 {g|Encyclopedia:Penalty}불이익{/g}을 받으며, 매 {g|Encyclopedia:Turn}턴{/g} {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받기도 합니다.\n캐릭터에게 효과가 적용되면 초상화 옆에 해당 아이콘이 나타납니다.\n해로운 효과는 크게 일반 효과와 고유 효과로 나뉩니다. 일반적인 해로운 효과에는 {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}, {g|Encyclopedia:FatiguedEffect}피로{/g}, {g|Encyclopedia:DisturbedEffect}동요{/g}, {g|Encyclopedia:PerplexedEffect}당혹{/g}, {g|Encyclopedia:BlindedEffect}실명{/g}, {g|Encyclopedia:StaggeredEffect}비틀거림{/g}, {g|Encyclopedia:SlowedEffect}감속{/g}, {g|Encyclopedia:CalmedWarpEffect}사이킥 억제{/g}, {g|Encyclopedia:Stun}기절{/g}, {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g}, {g|Encyclopedia:CantAttackEffect}공격 불가{/g}, 심신 {g|Encyclopedia:Traumas}외상{/g}, {g|Encyclopedia:ProneEffect}넘어짐{/g}이 있습니다.\n그 외의 해로운 효과는 모두 고유 효과로 분류되며, 일반 효과보다 훨씬 드물게 나타납니다. 이러한 고유 효과는 주로 캐릭터나 적의 특정 {g|Encyclopedia:Ability}능력{/g}으로 적용됩니다.
 132	해로운 효과
 133	{g|Encyclopedia:CareerAssassinGlossary}어새신{/g}이 빈틈에 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 추가로 <b>+<u>(대상의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 10%)</u></b>만큼 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다. {g|Encyclopedia:OverpenetrationFullGlossary}관통 사격{/g}은 제외됩니다.
 134	빈틈
@@ -161,7 +161,7 @@
 161	수익 지수
 162	함수 장착 무기를 설치할 수 있는 공허선 구역입니다.
 163	함수
-164	사이커가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 현실 우주와 워프 사이의 베일이 {g|Encyclopedia:VeilThickness}손상됩니다{/g}. 이때 <b>사이킥 현상</b>이 발생할 수 있습니다.\n사이킥 현상은 위험하기보다는 불안을 일으킵니다. 사이커 주변 사람들의 생각에 침투하거나 징조와 환영을 드러냅니다. 일행이 전투에 집중하지 못하게 하고 사기를 낮추거나 불운을 일으켜 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 감소시킵니다. 사이커는 공인 사이커와 비공인 사이커로 나뉩니다. 공인 사이커는 <b>사이킥 현상</b>을 일으킬 확률이 절반으로 감소하지만, 비공인 사이커는 발생 확률이 증가하는 대신 {g|Encyclopedia:PsyRating}<b>사이 등급</b>{/g}에 +1을 얻습니다.
+164	사이커가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 현실 우주와 워프 사이의 베일이 {g|Encyclopedia:VeilThickness}손상됩니다{/g}. 이때 <b>사이킥 현상</b>이 발생할 수 있습니다.\n사이킥 현상은 위험하기보다는 불안을 일으킵니다. 사이커 주변 사람들의 생각에 침투하거나 징조와 환영을 드러냅니다. 일행이 전투에 집중하지 못하게 하고 사기를 낮추거나 불운을 일으켜 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 감소시킵니다. 사이커는 인가 사이커와 비인가 사이커로 나뉩니다. 인가 사이커는 <b>사이킥 현상</b>을 일으킬 확률이 절반으로 감소하지만, 비인가 사이커는 발생 확률이 증가하는 대신 {g|Encyclopedia:PsyRating}<b>사이 등급</b>{/g}에 +1을 얻습니다.
 165	사이킥 현상
 166	사이커는 워프와 연결되어 현실 우주에서 워프 에너지를 다룰 수 있습니다. 이들의 특수 {g|Encyclopedia:Ability}능력{/g}을 <b>사이킥 능력</b>이라고 합니다. 사이킥 능력은 적뿐 아니라 사이커 자신과 아군에게도 파괴적이고 위험합니다. 사이킥 능력을 사용할 때마다 <b><u>(5 + {g|Encyclopedia:PsyRating}사이 등급{/g})</u>%</b> 확률로 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이 발생합니다. 또한 현실 우주와 워프 사이의 {g|Encyclopedia:VeilThickness}베일{/g}이 얇아져 베일 손상이 증가합니다. 사이킥 능력은 하위와 상위로 나뉩니다. 하위 사이킥 능력은 사용할 때마다 베일 손상을 1 증가시키며, 상위 사이킥 능력은 사용할 때마다 3 증가시키고 사이킥 현상을 4배 더 자주 일으킵니다. 사이킥 현상 자체는 위험하지 않지만 불안을 일으키며 일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 조금 감소시킵니다. 그러나 베일 손상이 15에 도달한 뒤에도 사이킥 능력을 계속 사용하면 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}가 발생하게 됩니다.
 167	사이킥 능력
@@ -190,7 +190,7 @@
 190	라운드
 191	공허선 수리에 사용하는 자원입니다. 고철로 함선을 수리하여 {g|Encyclopedia:HullIntegritySpace}선체 내구도{/g}를 회복하거나, {g|Encyclopedia:ProwSpace}함수{/g}와 선체의 수치를 높이거나, 보직의 능력을 강화할 수 있습니다. 고철은 항성계를 탐사하거나 특정 우주전을 마친 뒤 수집할 수 있으며, 여러 세력에 소속된 상인에게 구매할 수도 있습니다.
 192	고철
-193	공허선의 보이드 실드 체계를 이루는 구역입니다. 보호막 발생기 2개는 함선의 양 측면을, 나머지 2개는 각각 함수와 함미를 보호합니다.
+193	공허선의 보이드 실드 체계를 이루는 구역입니다. 보호막 생성기 2개는 함선의 양 측면을, 나머지 2개는 각각 함수와 함미를 보호합니다.
 194	보호막 구역
 195	{g|Encyclopedia:EnergyDamage}에너지 피해{/g}의 한 유형입니다. 대상을 감전시키는 모든 수단으로 발생합니다.
 196	감전 피해

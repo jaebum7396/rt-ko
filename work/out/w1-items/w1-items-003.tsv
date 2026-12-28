@@ -58,7 +58,7 @@
 58	착용자가 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}을 아군에게 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면 전투 종료 시까지 광신도 효과를 +1중첩 얻습니다.\n<i>광신도</i>: 광신도 효과 1중첩당 착용자의 범위 공격 {g|Encyclopedia:DamageGlossary}피해{/g}가 +10% 증가합니다.
 59	광신도의 망토
 60	착용자가 적을 처치하면 대상의 {g|Encyclopedia:DifficultyTier}난이도 단계{/g}의 2배만큼 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 추가로 증가합니다.
-61	스캴드의 모피
+61	스칼드의 모피
 62	착용자가 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} {g|Encyclopedia:AreaOfEffect}범위 공격{/g}을 수행하면 해당 공격에 영향을 받은 대상 하나당 다음 근접 공격의 회피 감소와 막기 감소가 +5% 증가합니다.
 63	돌격 망토
 64	<u>({g|Encyclopedia:ArmourPenetration}방어 관통{/g} / 5)</u>
@@ -93,10 +93,10 @@
 93	이 망토는 반경 5칸 내 모든 적의 {g|Encyclopedia:WarhammerPerception}지각{/g}을 −{unit_stat|WarhammerFellowship|bonus} 감소시킵니다.
 94	착용자가 5칸 이상 떨어진 적에게 원거리 공격으로 {g|Encyclopedia:DamageGlossary}피해{/g}를 줄 때마다 착용자의 다음 {g|Encyclopedia:Turn}턴{/g}까지 해당 적의 최상위 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 됩니다.
 95	덫사냥꾼의 모피
-96	제국 해군 쾌검사의 외투
+96	임페리얼 네이비 쾌검사의 외투
 97	이 외투를 착용하면 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}의 {g|Encyclopedia:ParryReduction}막기 감소{/g}가 +10%, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 +5% 증가합니다.
 98	착용자가 중상을 입을 때마다 모든 아군은 공격할 수 있다면 기본 행동력 소모가 가장 적은 공격으로 각자 가장 가까운 적을 즉시 공격합니다.
-99	비상 복스 통신기
+99	비상 복스 송신기
 100	착용자와 아군은 착용자의 수류탄 {g|Encyclopedia:DamageGlossary}피해{/g}에 면역이 됩니다. 착용자가 자신의 {g|Encyclopedia:Turn}턴{/g}에 처음으로 수류탄을 사용하면 50% 확률로 수류탄을 소모하지 않습니다.
 101	척탄병의 배낭
 102	착용자와 아군은 착용자의 수류탄 {g|Encyclopedia:DamageGlossary}피해{/g}에 면역이 됩니다.
@@ -135,7 +135,7 @@
 135	착용자가 적을 처치할 때마다 전투 종료 시까지 {g|Encyclopedia:HitSequenceGlossary}치명타 확률{/g}이 +5% 증가합니다.
 136	<u>(3 × 착용자의 {g|Encyclopedia:Resolve}결의{/g})</u>
 137	{g|f:c3d6e29e74e440a79cb243e4e93e0501}죽음의 강하{/g}가 정신 피해를 +{uip|Damage|4e13c403d0b2471da1cddbc3bfae039f} 추가로 줍니다. 명중한 각 대상에게 2라운드 동안 피로를 +1중첩 부여합니다.
-138	고공 선회 망토
+138	고위 직조자의 망토
 139	착용자가 {g|f:4d2f2a839d2340388d45cf4cf66c947b}인내{/g}를 사용하면 자신에게 걸린 효과 중 하나를 {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}, {g|Encyclopedia:BleedingEffect}출혈{/g} 순서로 즉시 제거합니다.
 140	약제 처리 망토
 141	착용자가 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}으로 적을 처치할 때마다 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 공격 횟수 제한이 사라집니다. 단, 공격할 때마다 착용자도 <u>최대 {g|Encyclopedia:HitPoints}체력{/g}의 10%</u>만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다.
@@ -171,7 +171,7 @@
 171	착용자의 사이킥 능력이나 사이커 지팡이 공격에 영향을 받은 적 하나당 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 착용자의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 {unit_stat|WarhammerPerception|bonus}% 증가합니다. 중첩됩니다.
 172	전투 사이커 장화
 173	부패의 장화
-174	착용자가 주요 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 착용자의 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 {g|Encyclopedia:LineOfSight}시야{/g} 내 모든 적의 {g|Encyclopedia:Deflection}피해 감소{/g}가 30% 감소합니다.
+174	착용자가 상위 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 착용자의 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 {g|Encyclopedia:LineOfSight}시야{/g} 내 모든 적의 {g|Encyclopedia:Deflection}피해 감소{/g}가 30% 감소합니다.
 175	카스르킨 장화
 176	착용자가 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐{/g} 중이면 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}에 대한 엄폐 효율이 100%가 되지만 범위 공격을 {g|Encyclopedia:DodgeGlossary}회피{/g}할 수 없습니다. 또한 범위 공격으로 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 −50% 감소합니다.\n착용자가 수류탄을 사용해 한 번에 적 3명 이상에게 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시키면 전투당 최초 1회에 한해 이 행동은 {g|Encyclopedia:ActionPoints}행동력{/g}을 소모하지 않습니다.
 177	착용자의 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 착용자 반경 2칸 내의 적 2명 이상에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 줄 때마다 착용자는 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 {g|Encyclopedia:ActionPoints}행동력{/g}을 0 소모하는 {g|f:e7836ee2419b46d68da401547aaf630c}발차기{/g} {g|Encyclopedia:Ability}능력{/g}을 얻습니다.
@@ -204,7 +204,7 @@
 204	순교자의 장화
 205	착용자가 적에게 인접한 칸을 이동할 때도 {g|Encyclopedia:MovementPoints}이동력{/g}을 평소만큼 소모합니다.\n또한 착용자가 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}으로 {g|Encyclopedia:DamageGlossary}피해{/g}를 받을 때마다 자신의 {g|Encyclopedia:Resolve}결의{/g}만큼 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 얻습니다.
 206	착용자의 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 착용자 반경 2칸 내의 적 2명 이상에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주면, {g|Encyclopedia:Round}라운드{/g}당 최초 1회에 한해 착용자가 {g|Encyclopedia:ActionPoints}행동력{/g}을 +2 얻고 해당 공격은 공격 횟수 제한에 포함되지 않습니다. 이후 착용자는 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 {g|Encyclopedia:ImmobilisedEffect}이동 불가{/g} 상태가 됩니다.
-207	제국 해군 돌파병 장화
+207	임페리얼 네이비 돌파병 장화
 208	{g|f:4955b43454f6488f82892e166c76c995}돌진{/g} {g|Encyclopedia:Ability}능력{/g}의 {g|Encyclopedia:ActionPoints}행동력{/g} 소모량이 −1 감소합니다.
 209	공압 장화
 210	착용자가 불타는 칸을 지나가도 {g|Encyclopedia:BurningEffect}화상{/g}을 입지 않습니다.\n착용자가 불타는 칸에 서 있으면 화상을 +3중첩 추가로 부여합니다.
@@ -231,11 +231,11 @@
 231	적이 착용자에게 인접한 칸으로 이동하면 {g|Encyclopedia:Round}라운드{/g}당 최초 1회에 한해 착용자가 즉시 {g|Encyclopedia:MovementPoints}이동력{/g} 3, {g|Encyclopedia:ActionPoints}행동력{/g} 0을 가진 {g|Encyclopedia:ExtraTurn}추가 턴{/g}을 얻습니다.\n이 {g|Encyclopedia:Turn}턴{/g} 동안 착용자는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다.
 232	{g|f:22d6c1b32a6d47f4899a370e28cf16f9}발차기{/g} 능력의 {g|Encyclopedia:ActionPoints}행동력{/g} 소모량이 0이 되고 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|Damage|15ad552f904944b19a7064a81bfcd801} 증가합니다.\n착용자가 {g|Encyclopedia:RangeAreaAttacksGlossary}원거리 무기{/g}로 적을 처치할 때마다 {g|f:22d6c1b32a6d47f4899a370e28cf16f9}발차기{/g} 능력의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 초기화됩니다.
 233	쇄빙 철갑화
-234	위대한 아르눌프여! 영광스러운 아르눌프여!{br}\n그 발걸음에 얼음이 갈라지네,{br}\n오십 길 깊이까지.{br}\n육중한 발을 내리디뎌,{br}\n올파더의 적들을 보내네{br}\n바다 늑대의 먹이로.{br}\n스콜!{br}
+234	위대한 아르눌프여! 영광스러운 아르눌프여!{br}\n그 발걸음에 얼음이 갈라지네,{br}\n오십 길 깊이까지.{br}\n육중한 발을 내리디뎌,{br}\n만물의 아버지의 적들을 보내네{br}\n바다 늑대의 먹이로.{br}\n스콜!{br}
 235	착용자의 {g|Encyclopedia:Turn}턴{/g} 시작 시 해당 {g|Encyclopedia:Round}라운드{/g} 종료 시까지 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +20% 증가합니다.
 236	아드레날린 전투 장화
 237	성계의 흐름
-238	전투 첫 {g|Encyclopedia:Round}라운드{/g}에 착용자가 다음 혜택을 얻습니다:\n-<indent=5%>{g|Encyclopedia:MovementPoints}이동력{/g} +20.</indent>\n-<indent=5%>위협 지역이 착용자의 이동 비용에 영향을 주지 않습니다.</indent>\n-<indent=5%>착용자의 이동이 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다.</indent>
+238	전투 첫 {g|Encyclopedia:Round}라운드{/g}에 착용자가 다음 혜택을 얻습니다:\n-<indent=5%>{g|Encyclopedia:MovementPoints}이동력{/g} +20.</indent>\n-<indent=5%>위협 범위가 착용자의 이동 비용에 영향을 주지 않습니다.</indent>\n-<indent=5%>착용자의 이동이 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다.</indent>
 239	턴당 1회, 착용자가 {g|f:a29aa37a4db3485fb5a0ee7b7515e0dd}피의 맹세{/g}나 {g|f:3774147440ac412a876725b9b2b24682}복수의 맹세{/g}를 사용하면 자신의 턴 종료 시까지 행동력을 0 소모하는 {g|f:9b09708aa0c244a6bc4a8e46d69c5884}질주{/g} 사용 횟수를 +1 얻습니다.\n이 {g|f:9b09708aa0c244a6bc4a8e46d69c5884}질주{/g} 능력을 사용한 후 착용자가 자신의 결의만큼 이동력을 회복합니다.
 240	피 위의 춤
 241	전투 시작 시 착용자가 구급상자와 맹공 소모품의 효과를 재현하는 {g|f:b6e3c9398ea94c75afdbf61633ce2f85}구급상자{/g}와 {g|f:aa74639ee0f34ac7bd5f6f797631bffe}맹공{/g} {g|Encyclopedia:Ability}능력{/g}을 얻습니다. 이 능력은 {g|Encyclopedia:ActionPoints}행동력{/g}을 0 소모하며, 각각 전투당 1회만 사용할 수 있습니다.

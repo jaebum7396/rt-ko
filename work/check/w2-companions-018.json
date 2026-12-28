@@ -2,9 +2,9 @@
 "warnings": [
  {"n": 4, "code": "glossary", "detail": "Get out -> 나가기 not found"},
  {"n": 15, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
- {"n": 42, "code": "glossary", "detail": "Governor Drivestem -> 드리브스템 총독 not found"},
  {"n": 45, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 54, "code": "glossary", "detail": "No Star -> 항성 없음 not found"},
+ {"n": 66, "code": "glossary", "detail": "Anointed -> 기름 부음 받은/기름 부으신/선택하신/선택받은 not found"},
  {"n": 82, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 83, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 92, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
@@ -15,5 +15,6 @@
  {"n": 156, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 164, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 166, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
+ {"n": 177, "code": "glossary", "detail": "the Master -> 주인 not found"},
  {"n": 177, "code": "glossary", "detail": "order -> 명령/교단 not found"}
 ]}

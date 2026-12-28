@@ -17,7 +17,7 @@
 17	나를 따르라
 18	캐릭터가 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않고 {g|Encyclopedia:CareerVanguardGlossary}뱅가드{/g} 주변 반경 2칸 이내에서 자신의 시야에 들어오는 아무 칸으로나 이동할 수 있습니다.
 19	따르겠습니다!
-20	최전선에서 거침없이 전진하며 아군을 이끄는 봉화입니다. {g|Encyclopedia:CareerVanguardGlossary}뱅가드{/g}는 아무리 거센 포화 속에서도 전투의 도가니를 거치며 더욱 강해집니다.\n핵심 역할: 전방 지휘, 방어 지원, {g|Encyclopedia:TemporaryWounds}임시 체력{/g}, 공격 흡수, 공격 대상 전환.
+20	최전선에서 거침없이 전진하며 아군을 이끄는 봉화입니다. {g|Encyclopedia:CareerVanguardGlossary}뱅가드{/g}는 아무리 거센 포화 속에서도 전투의 도가니를 거치며 더욱 강해집니다.\n주요 특화: 전방 지휘, 방어 지원, {g|Encyclopedia:TemporaryWounds}임시 체력{/g}, 공격 흡수, 공격 대상 전환.
 21	뱅가드
 22	{g|Encyclopedia:CareerVanguardGlossary}뱅가드{/g}의 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}이 1 이상이면 {g|Encyclopedia:Parry}막기{/g}와 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +{uip|ParryArmourBonus|62e487f6dc7b4155a35582f33a10d5de}% 증가합니다.
 23	인내의 방패
@@ -98,7 +98,7 @@
 98	이번 {g|Encyclopedia:Turn}턴{/g}에 아크 밀리턴트가 하는 다음 공격은 {g|Encyclopedia:ActionPoints}행동력{/g} 소모가 0이 되며 턴당 공격 횟수 제한에 포함되지 않습니다.\n이 {g|Encyclopedia:Ability}능력{/g}의 비용은 {g|f:7f7d109653f24774939f758d094b8812}다재다능{/g} 4중첩당 행동력이 −1 감소합니다(최소 1).
 99	들불
 100	진지 구축
-101	아크 밀리턴트는 전투 중 다양한 무기와 전투 방식을 자유롭게 조합하는 강력한 전쟁의 달인입니다. {g|Encyclopedia:MeleeAttacksGlossary}근접{/g}전이든 원거리전이든, 그 사이 어떤 전투든 최고의 기량을 발휘하며 싸움이 이어질수록 더욱 강해집니다.\n핵심 역할: 다재다능, 넓은 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}, 자신 강화, 무기 세트 교체, 군중 제어.
+101	아크 밀리턴트는 전투 중 다양한 무기와 전투 방식을 자유롭게 조합하는 강력한 전쟁의 달인입니다. {g|Encyclopedia:MeleeAttacksGlossary}근접{/g}전이든 원거리전이든, 그 사이 어떤 전투든 최고의 기량을 발휘하며 싸움이 이어질수록 더욱 강해집니다.\n주요 특화: 다재다능, 넓은 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}, 자신 강화, 무기 세트 교체, 군중 제어.
 102	아크 밀리턴트
 103	아크 밀리턴트가 직전 공격과 다른 유형의 공격을 할 때마다 다재다능 중첩을 얻습니다. 공격 유형은 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}, {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} 공격(단일 대상 또는 {g|Encyclopedia:BurstAttacksGlossary}연사{/g}), 근접 범위 공격, 원거리 범위 공격, 원거리 연사로 구분합니다.\n아크 밀리턴트는 다재다능 중첩당 근접술과 사격술이 +3 증가합니다.\n다재다능이 4중첩 이상이면 아크 밀리턴트가 주는 피해가 +<u>(10 + 근접술 {g|Encyclopedia:Bonus}보너스{/g})</u>% 또는 +<u>(10 + 사격술 보너스)</u>% 중 높은 값만큼 증가합니다.
 104	다재다능
@@ -185,50 +185,50 @@
 185	지배
 186	<u>(5 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
 187	<u>의지력 저항 판정 불이익</u>
-188	이단적 — 신도
-189	이단 — 추종자
-190	이단적 — 신봉자
-191	이단적 — 광신도
-192	이단 — 광신자
-193	교조적 — 신도
-194	교조주의 — 추종자
-195	교조 — 헌신자
-196	교조적 — 광신도
-197	교조적 — 광신자
-198	인습타파 — 신도
-199	인습타파 — 추종자
-200	인습타파 — 신봉자
-201	인습타파 — 광신도
-202	인습타파 — 광신자
-203	로그 트레이더와 아군이 전투 자극제나 구급상자를 사용한 뒤 소모하지 않을 확률이 +20% 증가합니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신도 -//
+188	이단적 — 추종자
+189	이단적 — 신봉자
+190	이단적 — 헌신자
+191	이단적 — 광신자
+192	이단적 — 광신도
+193	교조적 — 추종자
+194	교조적 — 신봉자
+195	교조적 — 헌신자
+196	교조적 — 광신자
+197	교조적 — 광신도
+198	인습타파 — 추종자
+199	인습타파 — 신봉자
+200	인습타파 — 헌신자
+201	인습타파 — 광신자
+202	인습타파 — 광신도
+203	로그 트레이더와 아군이 전투 자극제나 구급상자를 사용한 뒤 소모하지 않을 확률이 +20% 증가합니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 추종자 -//
 204	자원 보존
-205	전투의 첫 {g|Encyclopedia:Round}라운드{/g} 동안 로그 트레이더의 일행 전원은 적을 처치하면 25% 확률로 {g|Encyclopedia:ActionPoints}행동력{/g} 1을 회복합니다. 단, 이 효과가 발동하면 즉시 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이 일어납니다.\n공격과 {g|Encyclopedia:Ability}능력{/g}의 재사용 대기시간은 초기화되지 않습니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단{/g} — 추종자 -//
+205	전투의 첫 {g|Encyclopedia:Round}라운드{/g} 동안 로그 트레이더의 일행 전원은 적을 처치하면 25% 확률로 {g|Encyclopedia:ActionPoints}행동력{/g} 1을 회복합니다. 단, 이 효과가 발동하면 즉시 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이 일어납니다.\n공격과 {g|Encyclopedia:Ability}능력{/g}의 재사용 대기시간은 초기화되지 않습니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신봉자 -//
 206	약자 섬멸
-207	모든 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이 로그 트레이더 일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 −<u>(1~5)</u> 감소시키는 대신 +<u>(2~10)</u> 증가시킵니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 신봉자 -//
+207	모든 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이 로그 트레이더 일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 −<u>(1~5)</u> 감소시키는 대신 +<u>(2~10)</u> 증가시킵니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 헌신자 -//
 208	워프의 선물
-209	전투당 1회, 로그 트레이더가 자신을 포함한 아군 하나를 선택하여 2{g|Encyclopedia:Round}라운드{/g} 동안 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 +20 {g|Encyclopedia:Bonus}보너스{/g}를 부여할 수 있습니다. {g|Encyclopedia:CommonStatusesGlossary}효과{/g}가 끝나면 대상은 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 됩니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도 -//
+209	전투당 1회, 로그 트레이더가 자신을 포함한 아군 하나를 선택하여 2{g|Encyclopedia:Round}라운드{/g} 동안 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 +20 {g|Encyclopedia:Bonus}보너스{/g}를 부여할 수 있습니다. {g|Encyclopedia:CommonStatusesGlossary}효과{/g}가 끝나면 대상은 {g|Encyclopedia:ProneEffect}넘어짐{/g} 상태가 됩니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신자 -//
 210	데몬 감응
-211	전장의 모든 무기에 1{g|Encyclopedia:Round}라운드{/g} 동안 워프의 힘이 깃들어 {g|Encyclopedia:DamageGlossary}피해{/g}에 +<u>(5 × {g|Encyclopedia:VeilThickness}베일 손상{/g})</u>% {g|Encyclopedia:Bonus}보너스{/g}를 얻고, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 추가로 +<u>(5 × 베일 손상)</u>% 증가합니다.\n전투당 1회만 사용할 수 있습니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단{/g} — 광신자 -//
+211	전장의 모든 무기에 1{g|Encyclopedia:Round}라운드{/g} 동안 워프의 힘이 깃들어 {g|Encyclopedia:DamageGlossary}피해{/g}에 +<u>(5 × {g|Encyclopedia:VeilThickness}베일 손상{/g})</u>% {g|Encyclopedia:Bonus}보너스{/g}를 얻고, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 추가로 +<u>(5 × 베일 손상)</u>% 증가합니다.\n전투당 1회만 사용할 수 있습니다.{br}\n///{g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신도 -//
 212	베일 너머의 힘
-213	로그 트레이더와 아군이 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태가 되는 대신 {g|Encyclopedia:HitPoints}체력{/g} 1로 살아남을 확률이 +10% 증가합니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 신도 -//
+213	로그 트레이더와 아군이 {g|Encyclopedia:UnconsciousEffect}의식 불명{/g} 상태가 되는 대신 {g|Encyclopedia:HitPoints}체력{/g} 1로 살아남을 확률이 +10% 증가합니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 추종자 -//
 214	굳건한 결심
-215	전투의 첫 {g|Encyclopedia:Round}라운드{/g} 동안 로그 트레이더 일행의 모든 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g}가 {g|Encyclopedia:BurningEffect}화상{/g} (10)을 부여합니다. 또한 {g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급당 적이 받는 모든 {g|Encyclopedia:FireDamage}화염 피해{/g}가 +1 증가합니다.{br}\n///교조주의 — 추종자 -//
+215	전투의 첫 {g|Encyclopedia:Round}라운드{/g} 동안 로그 트레이더 일행의 모든 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g}가 {g|Encyclopedia:BurningEffect}화상{/g} (10)을 부여합니다. 또한 {g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급당 적이 받는 모든 {g|Encyclopedia:FireDamage}화염 피해{/g}가 +1 증가합니다.{br}\n///교조적 — 신봉자 -//
 216	화염 정화
-217	{g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 포함하여 로그 트레이더와 아군이 소모하는 모든 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −20% 감소합니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조{/g} — 헌신자 -//
+217	{g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 포함하여 로그 트레이더와 아군이 소모하는 모든 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −20% 감소합니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 헌신자 -//
 218	구원의 길
-219	전투당 1회, 로그 트레이더가 자신을 포함한 아군 하나를 선택할 수 있습니다. 대상의 모든 무기 공격이 1{g|Encyclopedia:Round}라운드{/g} 동안 적의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신도 -//
+219	전투당 1회, 로그 트레이더가 자신을 포함한 아군 하나를 선택할 수 있습니다. 대상의 모든 무기 공격이 1{g|Encyclopedia:Round}라운드{/g} 동안 적의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자 -//
 220	꿰뚫는 결의
-221	다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 로그 트레이더가 데몬과 제노스의 모든 공격에 면역이 되며, 반경 5칸 이내의 모든 데몬과 제노스가 로그 트레이더를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼습니다.\n전투당 1회만 사용할 수 있습니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자 -//
+221	다음 {g|Encyclopedia:Turn}턴{/g} 시작 시까지 로그 트레이더가 데몬과 제노스의 모든 공격에 면역이 되며, 반경 5칸 이내의 모든 데몬과 제노스가 로그 트레이더를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼습니다.\n전투당 1회만 사용할 수 있습니다.{br}\n///{g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신도 -//
 222	그분의 뜻을 행하는 도구
-223	로그 트레이더와 무작위 아군 둘이 <u>(각자의 {g|Encyclopedia:Resolve}결의{/g})</u>만큼 임시 {g|Encyclopedia:HitPoints}체력{/g}을 얻은 상태로 전투를 시작합니다.{br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 신도 -//
+223	로그 트레이더와 무작위 아군 둘이 <u>(각자의 {g|Encyclopedia:Resolve}결의{/g})</u>만큼 임시 {g|Encyclopedia:HitPoints}체력{/g}을 얻은 상태로 전투를 시작합니다.{br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 추종자 -//
 224	포성 너머로
-225	모든 전투의 첫 {g|Encyclopedia:Round}라운드{/g}에 로그 트레이더와 아군이 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<u>(2 + 로그 트레이더의 {g|Encyclopedia:SoulMarkHope}인습타파{/g} 등급)</u>만큼 추가로 얻습니다.{br}\n///인습타파 — 추종자 -//
+225	모든 전투의 첫 {g|Encyclopedia:Round}라운드{/g}에 로그 트레이더와 아군이 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<u>(2 + 로그 트레이더의 {g|Encyclopedia:SoulMarkHope}인습타파{/g} 등급)</u>만큼 추가로 얻습니다.{br}\n///인습타파 — 신봉자 -//
 226	지휘의 달인
-227	로그 트레이더와 아군이 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 때 소모하는 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 30 감소합니다.{br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 신봉자 -//
+227	로그 트레이더와 아군이 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 때 소모하는 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 30 감소합니다.{br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 헌신자 -//
 228	용기와 강철
-229	전투당 1회, 로그 트레이더가 아군 하나를 선택할 수 있습니다. 선택한 아군은 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 소모하지 않고 즉시 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 수 있습니다.\n영웅적 행동의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 남아 있는 아군에게는 적용되지 않습니다.{br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도 -//
+229	전투당 1회, 로그 트레이더가 아군 하나를 선택할 수 있습니다. 선택한 아군은 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 소모하지 않고 즉시 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}을 사용할 수 있습니다.\n영웅적 행동의 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 남아 있는 아군에게는 적용되지 않습니다.{br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신자 -//
 230	잠재력 초월
-231	아군의 공격이 다른 아군에게 {g|Encyclopedia:HitSequenceGlossary}명중{/g}할 수 있다면 가능한 경우 해당 아군은 이를 {g|Encyclopedia:DodgeGlossary}회피{/g}합니다. 아군을 대상으로 삼을 수 있고 {g|Encyclopedia:ResistanceTest}저항 판정{/g}이 있는 아군의 모든 {g|Encyclopedia:Ability}능력{/g}에 대해 아군은 저항에 성공합니다. {br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신자 -//
+231	아군의 공격이 다른 아군에게 {g|Encyclopedia:HitSequenceGlossary}명중{/g}할 수 있다면 가능한 경우 해당 아군은 이를 {g|Encyclopedia:DodgeGlossary}회피{/g}합니다. 아군을 대상으로 삼을 수 있고 {g|Encyclopedia:ResistanceTest}저항 판정{/g}이 있는 아군의 모든 {g|Encyclopedia:Ability}능력{/g}에 대해 아군은 저항에 성공합니다. {br}\n///{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 광신도 -//
 232	탁월함
 233	{g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +10% 증가합니다.
 234	프라이토르의 도움

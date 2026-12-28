@@ -25,7 +25,7 @@
 25	총잡이
 26	자이는 지능 기반 {g|Encyclopedia:Skills}기술{/g}에 {g|Encyclopedia:WarhammerFellowship}친화력{/g}과 {g|Encyclopedia:WarhammerIntelligence}지능{/g} 중 더 높은 능력치를 사용할 수 있습니다. 또한 실패한 {g|Encyclopedia:SkillCommerce}상업{/g} {g|Encyclopedia:Test}판정{/g}을 다시 시도할 수 있습니다(판정마다 시도 횟수 +1).
 27	정정당당은 사절
-28	로그 트레이더의 {g|Encyclopedia:Reputation}평판{/g} 레벨에 따라 자이가 추가 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다:\n-<indent=5%><i>드루수스파</i>: 모든 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 +<u>(평판 레벨)</u>, {g|Encyclopedia:SkillLoreImperium}지식(제국){/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>탐험가들</i>: {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillTechUse}기술 활용{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>카스발리카 임무단</i>: {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillCommerce}상업{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>보이드 공동체</i>: {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g} 확률에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillCoercion}위협{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>임페리얼 네이비</i>: {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐 효율{/g}에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillPersuasion}설득{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>
+28	로그 트레이더의 {g|Encyclopedia:Reputation}평판{/g} 레벨에 따라 자이가 추가 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다:\n-<indent=5%><i>드루수스 교단</i>: 모든 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 +<u>(평판 레벨)</u>, {g|Encyclopedia:SkillLoreImperium}지식(제국){/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>탐험가들</i>: {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillTechUse}기술 활용{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>카스발리카 임무단</i>: {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillCommerce}상업{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>보이드 공동체</i>: {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타{/g} 확률에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillCoercion}위협{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>\n-<indent=5%><i>임페리얼 네이비</i>: {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐 효율{/g}에 +<u>(평판 레벨)</u>%, {g|Encyclopedia:SkillPersuasion}설득{/g}에 +<u>(2 × 평판 레벨)</u>.</indent>
 29	콜드 트레이더의 수완
 30	에오건이 {uip|AbilityRange|823b70d6ab9349b2a1e2b1bbbe4798e2}칸 이내의 아군에게 {g|f:e6926d919c6d4246b1feb2ff8d7611fc}전류장{/g} 효과를 부여합니다. 해당 아군은 에오건의 공격에 면역이 되며, 일부 유형의 공격은 항상 무작위 적에게 도탄됩니다.\n<i>이 능력을 사용하려면 에오건에게 {g|f:ad5bda1047bf4e4dafa278f87d07c5ad}위치 에너지{/g}가 최소 <b>1중첩</b> 있어야 하며, 사용 후 해당 중첩이 제거됩니다.</i>
 31	전류장
@@ -272,9 +272,9 @@
 272	인가 사이커 — 파이로맨서
 273	생틱 계열 사이커는 황금 옥좌와의 연결을 다스려 신성한 힘으로 아군을 지원하고 데몬과 이단자를 물리칩니다.
 274	인가 사이커 — 생틱
-275	인가 사이커 — 텔레패스
-276	텔레패스는 자신의 정신과 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 함께 사용하여 적의 정신을 현혹하고 지배하며 파괴합니다.
-277	인가 사이커 — 텔레패스
+275	인가 사이커 — 텔레파스
+276	텔레파스는 자신의 정신과 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 함께 사용하여 적의 정신을 현혹하고 지배하며 파괴합니다.
+277	인가 사이커 — 텔레파스
 278	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} 보너스 / 2)</u>
 279	사이커가 <b>각인된 영혼</b> {g|Encyclopedia:Ability}능력{/g}을 얻습니다. {g|Encyclopedia:ActionPoints}행동력{/g}은 소모하지 않지만 사이커에게 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 25%만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 가합니다.\n이 능력 사용 후 다음으로 사용하는 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}은 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이나 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으키지 않으며 {g|Encyclopedia:VeilThickness}베일{/g}을 손상시키지 않습니다.
 280	각인된 영혼
@@ -309,7 +309,7 @@
 309	아군이 전투 중 처음으로 사이커의 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g} 대상이 되면 전투 종료 시까지 해당 아군의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}과 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g}이 +10 증가합니다.
 310	조언과 인도
 311	추방자의 길을 택하고 자발적으로 크래프트월드를 떠나 우주를 방랑하며 탐험하는 아수리안의 자손입니다. 추방자는 생존의 달인이자 노련한 명사수로, 멀리서 사냥감을 처치하는 방식을 선호합니다.
-312	아수랴니 추방자
+312	아수리아니 추방자
 313	[{g|Encyclopedia:Test}시험용{/g} 강화 효과] 불사
 314	[{g|Encyclopedia:Test}시험용{/g} 강화 효과] 불사
 315	[시험용 강화 효과] 불사

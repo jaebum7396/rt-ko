@@ -3,6 +3,7 @@
  {"n": 5, "code": "length", "detail": "ratio 0.24 (ko 8 / en 34 chars, allowed 0.25-1.60)"},
  {"n": 6, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
  {"n": 12, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 23, "code": "glossary", "detail": "Deliverance -> 구원/해방 not found"},
  {"n": 26, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 29, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 67, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},

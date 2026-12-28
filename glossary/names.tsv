@@ -347,7 +347,7 @@ Desperate Rush	필사의 돌격	name|w1
 Dictionary	사전	name|w1
 Disciple of Pain	고통의 제자	name|w1
 Disintegrator Cannon	디스인티그레이터 캐논	name|w1
-Dodge penalty	<u>회피 불이익</u>	name|w1
+Dodge penalty	회피 불이익	name|w1
 Dogmatic — Fanatic	교조적 — 광신자	name|w1
 Dogmatic — Follower	교조적 — 추종자	name|w1
 Dual-Weapon Combat	쌍수 무기 전투	name|w1
@@ -355,7 +355,7 @@ Efficient Disintegration	효율적인 분해	name|w1
 Elite Chainsword	정예 체인소드	name|w1
 Energy Integration	에너지 통합	name|w1
 Enforcer Helmet	인포서 헬멧	name|w1
-Enforcer Neophyte	인포서 네오파이트	name|w1
+Enforcer Neophyte	집행관 네오파이트	name|w1
 Enhanced Augmetics	강화 기계 보철	name|w1
 Enhanced Durability	강화된 내구성	name|w1
 Enhanced Optics	강화 광학 장치	name|w1
@@ -434,7 +434,7 @@ Improved Webber	개량형 웨버	name|w1
 In Drusus's Footsteps	드루수스의 발자취를 따라	name|w1
 In Footsteps of Death	죽음의 발자취	name|w1
 Incinerator	소각자	name|w1
-Inquisitor Enforcer	이단심문관 인포서	name|w1
+Inquisitor Enforcer	이단심문관 집행관	name|w1
 Inquisitor's Command	이단심문관의 명령	name|w1
 Inquisitor's Decree	이단심문관의 칙령	name|w1
 Inquisitor's Tenet	이단심문관의 신조	name|w1
@@ -532,8 +532,8 @@ Power Fist	파워 피스트	name|w1
 Power From Pain	고통에서 오는 힘	name|w1
 Power Generator	발전기	name|w1
 Power Grips	역장 손아귀	name|w1
-Power Strike	역장 타격	name|w1
-Power Swing	역장 휘두르기	name|w1
+Power Strike	파워 타격	name|w1
+Power Swing	파워 휘두르기	name|w1
 Precise Attack	정확한 공격	name|w1
 Prey Scanner	사냥감 탐지기	name|w1
 Primary Target	주 표적	name|w1
@@ -841,7 +841,7 @@ Bloody Mess	피범벅	name|w1
 Bloody Pact	피의 맹약	name|w1
 Bloody Rampage	피의 광란	name|w1
 Bloody Requiem	피의 진혼곡	name|w1
-Bloody Sacrament	피의 성례	name|w1
+Bloody Sacrament	피의 성사	name|w1
 Bloody Trail	핏빛 자취	name|w1
 Bloody Vengeance	피의 복수	name|w1
 Bloody Vigil	피의 철야	name|w1
@@ -890,8 +890,8 @@ Characteristic Training: Willpower	능력치 훈련: 의지력	name|w1
 Characteristic and Skill Tests	능력치 및 기술 판정	name|w1
 Charge Distribution	전하 분배	name|w1
 Charred Ruins	불에 탄 폐허	name|w1
-Chartist's Monocle	차티스트의 단안경	name|w1
-Chartist's Pendant	차티스트의 펜던트	name|w1
+Chartist's Monocle	칙허 상인의 단안경	name|w1
+Chartist's Pendant	칙허 상인의 펜던트	name|w1
 Chirurgeon Medikit	외과의 구급상자	name|w1
 Chirurgeon Ward	외과 병동	name|w1
 Chronicles of the Koronus Expanse	코로누스 공역 연대기	name|w1
@@ -977,7 +977,7 @@ Deadly Stimulants	치명적인 자극제	name|w1
 Deadly Talons	치명적인 발톱	name|w1
 Death Cult of the Reaper Emperor	수확자 황제의 죽음 교단	name|w1
 Decision consequences:	결정의 결과:	name|w1
-Deck Enforcer	갑판 인포서	name|w1
+Deck Enforcer	갑판 집행관	name|w1
 Defensive Aggression	방어적 공격성	name|w1
 Defensive Boots	방어 장화	name|w1
 Defensive Comrade	수호하는 전우	name|w1
@@ -985,7 +985,7 @@ Defensive Manoeuvre	방어 기동	name|w1
 Defensive Manoeuvres	방어 기동	name|w1
 Deluxe Edition	디럭스 에디션	name|w1
 Desperate Measure Used	필사의 결단 사용함	name|w1
-Destroy Shuttle	셔틀 파괴	name|w1
+Destroy Shuttle	왕복선 파괴	name|w1
 Destroyed Ship	파괴된 함선	name|w1
 Devastating Attack	파괴적 공격	name|w1
 Dimensional Corridor	차원 통로	name|w1
@@ -1111,8 +1111,8 @@ Forceful Genestealer	강력한 진스틸러	name|w1
 Forceful Push	강력한 밀치기	name|w1
 Forceful Slam	강력한 내려치기	name|w1
 Forge World — Analytics Implants	포지 월드 — 분석 이식물	name|w1
-Forge World — Locomotion Augments	포지 월드 — 이동 신체 개조물	name|w1
-Forge World — Subskin Augments	포지 월드 — 피하 신체 개조물	name|w1
+Forge World — Locomotion Augments	포지 월드 — 이동 신체 보강물	name|w1
+Forge World — Subskin Augments	포지 월드 — 피하 신체 보강물	name|w1
 Founder's Pack	개척자 팩	name|w1
 Frenzy Injection	광란 주입	name|w1
 Frozen Armour	동결 장갑	name|w1
@@ -1188,9 +1188,9 @@ Herald of Corruption	타락의 전령	name|w1
 Herald of the King of Distortion	왜곡의 왕의 전령	name|w1
 Heroic Inspiration — Assign Objective	영웅의 고무 — 목표 지정	name|w1
 Hidden Advantage	숨겨진 우위	name|w1
-High Spinner Armour	고위 실잣는 자의 갑옷	name|w1
-High Spinner Cloak	고공 선회 망토	name|w1
-High Spinner Gloves	고위 방적자 장갑	name|w1
+High Spinner Armour	고위 직조자의 갑옷	name|w1
+High Spinner Cloak	고위 직조자의 망토	name|w1
+High Spinner Gloves	고위 직조자의 장갑	name|w1
 His Light Bearer	그분의 빛을 전하는 자	name|w1
 Holy Inquisition Presence	신성 이단심문소의 위압	name|w1
 Holy Power Armour	성스러운 파워 아머	name|w1
@@ -1291,7 +1291,7 @@ Long Splinter Rifle	장형 스플린터 라이플	name|w1
 Lost Energy	에너지 손실	name|w1
 Machine Spirit Absolute	절대 기계령	name|w1
 Machine Spirit Vaultlet	기계령 소형 보관고	name|w1
-Macro-Cannon Chamber	마크로 캐논 포실	name|w1
+Macro-Cannon Chamber	매크로 캐논 포실	name|w1
 Mad Calibration: Blessing of Nurgle	광기의 조율: 너글의 축복	name|w1
 Magnarail Lance	마그나레일 랜스	name|w1
 Magus Patron	마구스 후원자	name|w1
@@ -1343,7 +1343,7 @@ Mysterious Sliver	신비로운 조각	name|w1
 Mysterious Xenos	수수께끼의 제노스	name|w1
 Navigator Monocle	내비게이터 단안경	name|w1
 Navigators and Warp Travel	내비게이터와 워프 항해	name|w1
-Navy Breacher Boots	제국 해군 돌파병 장화	name|w1
+Navy Breacher Boots	임페리얼 네이비 돌파병 장화	name|w1
 Necron Artefacts	네크론 유물	name|w1
 Necron Ring	네크론 고리	name|w1
 Needle Pistol	니들 피스톨	name|w1
@@ -1362,7 +1362,7 @@ Oasis V	오아시스 V	name|w1
 Obelisk Hyperphase	오벨리스크 하이퍼페이즈	name|w1
 Obelisk Protection	오벨리스크 보호	name|w1
 Obstruct Vision — Soaring	시야 방해 — 비상	name|w1
-Oculus Ignis	오쿨루스 이그니스	name|w1
+Oculus Ignis	오큘러스 이그니스	name|w1
 Offensive Follow	공격적인 추종	name|w1
 Officer's Chainsword	장교의 체인소드	name|w1
 Officer's Medikit	장교용 구급상자	name|w1
@@ -1495,7 +1495,7 @@ Sanctified Restart	축성된 재가동	name|w1
 Sanctified Slayer	성스러운 살육자	name|w1
 Sanctified Staff	축성된 지팡이	name|w1
 Sanctioned Psyker — Pyromancer	인가 사이커 — 파이로맨서	name|w1
-Sanctioned Psyker — Telepath	인가 사이커 — 텔레패스	name|w1
+Sanctioned Psyker — Telepath	인가 사이커 — 텔레파스	name|w1
 Saturnine-Pattern Class 5 Engine	새터나인 패턴 5급 엔진	name|w1
 Scanner Mechadendrite	탐지용 메카덴드라이트	name|w1
 Scorching Retribution	불타는 응징	name|w1
@@ -1559,8 +1559,8 @@ Solutio Tertius	솔루티오 테르티우스	name|w1
 Solve Simulacrum	시뮬라크룸 해독	name|w1
 Space Wolf Cremator	스페이스 울프 소각병	name|w1
 Sparks of the Greater Flame	거대한 불길의 불씨	name|w1
-Spinner's Blade	회전자의 칼날	name|w1
-Spirit Stones	영혼석	name|w1
+Spinner's Blade	직조자의 칼날	name|w1
+Spirit Stones	스피릿 스톤	name|w1
 Spontaneous Mutation	자발적 돌연변이	name|w1
 Spot of Apathy	무기력의 지점	name|w1
 Sslyth Greatsword	슬리스 대검	name|w1
@@ -1569,9 +1569,9 @@ Staff of Gravity Control	중력 제어의 지팡이	name|w1
 Staff of House Cassini	카시니 가문의 지팡이	name|w1
 Staff of House Orsellio	오셀리오 가문의 지팡이	name|w1
 Staff of Orsellio Guardian	오셀리오 수호자의 지팡이	name|w1
-Staff of Orsellio Novator	오셀리오 노베이터의 지팡이	name|w1
+Staff of Orsellio Novator	노베이터 오셀리오의 지팡이	name|w1
 Staff of Unseen Chains	보이지 않는 사슬의 지팡이	name|w1
-Standard-Issue Munitorum Sapper Shovel	뮤니토룸 표준 지급 공병삽	name|w1
+Standard-Issue Munitorum Sapper Shovel	무니토룸 표준 지급 공병삽	name|w1
 Static Charge	정전기 충전	name|w1
 Static Field	정전기장	name|w1
 Steady Hand II	흔들림 없는 손 II	name|w1
@@ -1706,9 +1706,9 @@ Weapon Personalisation	무기 개인화	name|w1
 Weapon Skill +5	근접술 +5	name|w1
 Well-Maintained Sniper Rifle	잘 관리된 저격소총	name|w1
 Well-Maintained Stub Revolver	잘 관리된 스터브 리볼버	name|w1
-Wild Khymera	야생 키메라	name|w1
+Wild Khymera	야생 카이메라	name|w1
 Willpower Advancement	의지력 향상	name|w1
-Winterscale Enforcer	윈터스케일 인포서	name|w1
+Winterscale Enforcer	윈터스케일 집행관	name|w1
 Wisdom Extractor	지혜 추출자	name|w1
 Witch Collector	마녀 수집가	name|w1
 Witch Staff	마녀의 지팡이	name|w1
@@ -1788,7 +1788,7 @@ Abrupt Emergence	돌연한 출현	name|w1
 Absolute Efficiency	절대적 효율	name|w1
 Absolute Loyalty	절대 충성	name|w1
 Absorbed Matter	흡수한 물질	name|w1
-Abyss Spinner Gloves	심연의 방적자 장갑	name|w1
+Abyss Spinner Gloves	심연의 직조자 장갑	name|w1
 Abyssal Boon	심연의 은총	name|w1
 Abyssal Conduit	심연의 도관	name|w1
 Accelerated Regeneration	가속 재생	name|w1
@@ -1926,7 +1926,7 @@ Assortment of Drukhari Barbed Needles	드루카리 갈고리 바늘 모음	name|
 Assured Analysis	확실한 분석	name|w1
 Astartes Combat Knife	아스타르테스 전투 단검	name|w1
 Astartes Power Boots	아스타르테스 파워 장화	name|w1
-Astartes Power Gloves	아스타르테스 역장 장갑	name|w1
+Astartes Power Gloves	아스타르테스 파워 장갑	name|w1
 Astartes Power Sword	아스타르테스 파워 소드	name|w1
 Astartes Storm Bolter	아스타르테스 스톰 볼터	name|w1
 Astartes Typhoon Bolter	아스타르테스 타이푼 볼터	name|w1
@@ -1934,12 +1934,12 @@ Astra Militarum Commander	아스트라 밀리타룸 지휘관	name|w1
 Astral Currents	성계의 흐름	name|w1
 Astronomican Regalia	아스트로노미칸 의장	name|w1
 Astropath Briefs	아스트로패스 보고	name|w1
-Asuryani Outcast	아수랴니 추방자	name|w1
-Asuryani Vessel	아수랴니 함선	name|w1
+Asuryani Outcast	아수리아니 추방자	name|w1
+Asuryani Vessel	아수리아니 함선	name|w1
 At the Speed of Thought	생각만큼 빠르게	name|w1
 Audacity of Janus" Torpedo Launchers	"야누스의 대담함" 어뢰 발사관	name|w1
 Augmentation Launch	신체 개조 장치 가동	name|w1
-Augmented Fission Core	신체 개조된 핵분열 코어	name|w1
+Augmented Fission Core	증강 핵분열 코어	name|w1
 Augmetic Overdrive	신체 보강물 과출력	name|w1
 Augmetics Cult	기계 보철 교단	name|w1
 Augmetics Manufactorum	기계 보철 매뉴팩토룸	name|w1
@@ -2062,7 +2062,7 @@ Bloodhound Staff	추적견의 지팡이	name|w1
 Bloodied Claw Cruiser	피 묻은 발톱 순양함	name|w1
 Bloodletter Soulbinder	블러드레터 영혼결속자	name|w1
 Bloodseeker Klaive	피를 좇는 클레이브	name|w1
-Bloodspun Spinner's Breastplate	피로 엮은 실잣는 자의 흉갑	name|w1
+Bloodspun Spinner's Breastplate	피로 엮은 직조자의 흉갑	name|w1
 Bloodthirster	블러드써스터	name|w1
 Bloodthirsty Marksman	피에 굶주린 사격수	name|w1
 Bloodthirsty Roar	피에 굶주린 포효	name|w1
@@ -2242,7 +2242,7 @@ Cogni-Simulacrum EF-Ultima-Octodecimum	코그니 시뮬라크룸 EF-울티마-�
 Cognisance Fleet Tech-Squadron	코그니전스 함대 기술 전대	name|w1
 Cognitive Optimisation	인지 최적화	name|w1
 Cold Trader's Acumen	콜드 트레이더의 수완	name|w1
-Collection of Blasphemous Litanies	불경한 연도 모음집	name|w1
+Collection of Blasphemous Litanies	불경한 기도문 모음집	name|w1
 Collision Calculations	충돌 계산	name|w1
 Colossal Cleaver	거대한 식칼	name|w1
 Combat Composite Ship Plating	전투용 복합 함선 장갑판	name|w1
@@ -2526,7 +2526,7 @@ Echopulse	반향 펄스	name|w1
 Ecstasiums for the Nobility	귀족을 위한 황홀궁	name|w1
 Ecstatic Summon	황홀한 소환	name|w1
 Ectoplasm Burst	엑토플라즘 연사	name|w1
-Ectoplasma Cannon	엑토플라즈마 캐논	name|w1
+Ectoplasma Cannon	엑토플라스마 캐논	name|w1
 Educated Labour	교육받은 노동력	name|w1
 Efficient Breacher's Armour	고효율 돌파병 갑옷	name|w1
 Elastic Gloves	탄성 장갑	name|w1
@@ -2549,7 +2549,7 @@ Emboldened by Bloodshed	유혈의 고양	name|w1
 Embrace the Machine	기계 수용	name|w1
 Embroidered Cloak	자수 망토	name|w1
 Emerald Cherub Ring	에메랄드 케룹 반지	name|w1
-Emergency Vox-Casters	비상 복스 통신기	name|w1
+Emergency Vox-Casters	비상 복스 송신기	name|w1
 Emergency Warp Jump	긴급 워프 도약	name|w1
 Empathic Blast	공감 폭발	name|w1
 Empathic Obliterator	공감 말살자	name|w1
@@ -2574,7 +2574,7 @@ Energy Feast	에너지 향연	name|w1
 Energy Multiplier	에너지 증폭기	name|w1
 Enfeeble	쇠약	name|w1
 Enforce Reality	현실 강화	name|w1
-Enforcer Light Carapace Gloves	집행관 경량 카라페이스 아머 장갑	name|w1
+Enforcer Light Carapace Gloves	인포서 경량 카라페이스 아머 장갑	name|w1
 Engine Failure	엔진 고장	name|w1
 Engine Jaws	엔진 아가리	name|w1
 Engine Malfunction	엔진 이상	name|w1
@@ -2641,8 +2641,8 @@ Extermination Protocol	섬멸 프로토콜	name|w1
 External Power Block	외부 전원 장치	name|w1
 Extra Flight Control Cogitators	추가 비행 통제 코기테이터	name|w1
 Extraction Node	적출 노드	name|w1
-Extractium Ignifera	엑스트랙티움 이그니페라	name|w1
-Extractium Metallica	엑스트랙티움 메탈리카	name|w1
+Extractium Ignifera	익스트랙티움 이그니페라	name|w1
+Extractium Metallica	익스트랙티움 메탈리카	name|w1
 Extrapolation-Influenced	외삽의 영향	name|w1
 Eyeburst	안구 폭발	name|w1
 Eyes of Joyeuse	주아외즈의 눈	name|w1
@@ -2994,7 +2994,7 @@ Impenetrable Shroud	불가침의 장막	name|w1
 Imperial Universe-Class Mass Conveyor	제국 유니버스급 대형 수송선	name|w1
 Implacable Tempest	멈추지 않는 폭풍	name|w1
 Imprinted Words	각인된 말	name|w1
-Improved Enforcer Light Carapace	개량 집행관 경량 카라페이스 아머	name|w1
+Improved Enforcer Light Carapace	개량 인포서 경량 카라페이스 아머	name|w1
 Improved Heavy Rock Saw	개량형 중형 암석 절단톱	name|w1
 Improvised Strategy	즉흥 전략	name|w1
 Impulse Boots	추진 장화	name|w1
@@ -3042,7 +3042,7 @@ Innate Resilience	타고난 회복력	name|w1
 Innate Vulnerability	타고난 약점	name|w1
 Inner Prayers	내면의 기도	name|w1
 Inorganic Nature	무기물의 본성	name|w1
-Inquisition Enforcer	이단심문소 인포서	name|w1
+Inquisition Enforcer	이단심문소 집행관	name|w1
 Inquisition Executor	이단심문소 집행자	name|w1
 Inquisition Flotilla	이단심문소 소함대	name|w1
 Inquisition Medikit	이단심문소 구급상자	name|w1
@@ -3120,7 +3120,7 @@ Keen Mind	예리한 지성	name|w1
 Keep Your Distance	거리 유지	name|w1
 Key Element	핵심 요소	name|w1
 Khaine's Revenge	케인의 복수	name|w1
-Khymera Fiend	흉악한 키메라	name|w1
+Khymera Fiend	흉악한 카이메라	name|w1
 Kill the Light	빛을 죽여라	name|w1
 Killing Edge — Second Weapon	살육의 칼날 — 두 번째 무기	name|w1
 Kinesiostatic Shield	운동 정지 방패	name|w1
@@ -3132,7 +3132,7 @@ Krieg Gas Grenade	크리그 가스 수류탄	name|w1
 L'esse'tes Sorrowseeker	레세테스 소로우시커	name|w1
 Lacerated Soul	찢긴 영혼	name|w1
 Lacrimas Rubinus	라크리마스 루비누스	name|w1
-Lady Xue's Ritual Blade	슈에 부인의 의식용 검	name|w1
+Lady Xue's Ritual Blade	쉬에 부인의 의식용 검	name|w1
 Lair in the Void	공허의 소굴	name|w1
 Lance Reload	랜스 재장전	name|w1
 Large Medikit	대형 구급상자	name|w1
@@ -3181,7 +3181,7 @@ Life-Draining Sword	생명력 흡수의 검	name|w1
 Lifeless World	생명 없는 행성	name|w1
 Lifetime of Scars	평생의 흉터	name|w1
 Light Carapace Scale Armour	경량 카라페이스 비늘 갑옷	name|w1
-Light Spinner's Breastplate	실잣는 자의 경량 흉갑	name|w1
+Light Spinner's Breastplate	직조자의 경량 흉갑	name|w1
 Light of the Emperor	황제의 빛	name|w1
 Lightbringers	빛을 전하는 자들	name|w1
 Lightning Arc (Desperate Measure)	번개 줄기 (필사의 결단)	name|w1
@@ -3198,7 +3198,7 @@ Liquefying Spray	액화 분사	name|w1
 Liquid Flames	액체 화염	name|w1
 Liquifier Grenade	액화 수류탄	name|w1
 Listen to Me, Scum!	내 말을 들어라, 쓰레기들아!	name|w1
-Litanies of Faith	신앙의 연도	name|w1
+Litanies of Faith	신앙의 기도문	name|w1
 Litany of Empyrean Fury	엠피리언 격노의 기도문	name|w1
 Liturgy of Insulation	절연의 기도	name|w1
 Live, Fiends!	살아남아라, 괴물들아!	name|w1
@@ -3252,7 +3252,7 @@ Marksman Rifle	명중수 소총	name|w1
 Marner's Road	마르너의 길	name|w1
 Mars-Pattern Class 3 "Typhoon" Engine	화성 패턴 3급 "태풍" 엔진	name|w1
 Marshal's Armour of the Koronus Expanse	코로누스 공역 원수의 갑옷	name|w1
-Marshal's Helmet of the Koronus Expanse	코로누스 공역 집행관장의 헬멧	name|w1
+Marshal's Helmet of the Koronus Expanse	코로누스 공역 원수의 헬멧	name|w1
 Martial Art	무술	name|w1
 Martyr's Bone Charm	순교자의 뼈 부적	name|w1
 Mask of Whispers	속삭임의 가면	name|w1
@@ -3342,7 +3342,7 @@ Muzzle Velocity	총구 속도	name|w1
 Mystic Ward	신비의 수호	name|w1
 Natural Armour	천연 방어도	name|w1
 Nauseating Regeneration	역겨운 재생	name|w1
-Navy Swashbuckler's Coat	제국 해군 쾌검사의 외투	name|w1
+Navy Swashbuckler's Coat	임페리얼 네이비 쾌검사의 외투	name|w1
 Nazrakhei's Avenger	나즈라케이의 복수자	name|w1
 Nebuloscope	성운 관측기	name|w1
 Necrodermis Instability	네크로더미스 불안정	name|w1
@@ -3646,7 +3646,7 @@ Rapid-Fire Autogun	속사 오토건	name|w1
 Rapturous Whip	황홀경의 채찍	name|w1
 Rare Cloth Dyes	희귀 직물 염료	name|w1
 Ravenous Frenzy	굶주린 광란	name|w1
-Ravor's Medikit	라보르의 구급상자	name|w1
+Ravor's Medikit	레이보르의 구급상자	name|w1
 Ray of Degradation	붕괴의 광선	name|w1
 Razor Claws	면도날 발톱	name|w1
 Reactivator Armour	재가동 갑옷	name|w1
@@ -3659,7 +3659,7 @@ Ready to Serve	봉사할 준비	name|w1
 Reality Breach	현실 균열	name|w1
 Reality Quake	현실의 격동	name|w1
 Reality Rift	현실 균열	name|w1
-Reanimation Disabled	재생 불가	name|w1
+Reanimation Disabled	리애니메이션 불가	name|w1
 Reaper Cape	수확자의 망토	name|w1
 Rebel's Sniper Rifle	반란군의 저격소총	name|w1
 Rebels' Commander	반란군 지휘관	name|w1
@@ -3685,7 +3685,7 @@ Reinforced Kabalite Armour	강화 카발라이트 아머	name|w1
 Reinforced Phase Oscillator	강화 위상 발진기	name|w1
 Reinforced Servo Drive	강화 서보 구동장치	name|w1
 Reinforced Tempestus Carapace	강화 템페스투스 카라페이스 아머	name|w1
-Reinforced Voidsman Armour	강화 공허선 선원 갑옷	name|w1
+Reinforced Voidsman Armour	강화 공허 선원 갑옷	name|w1
 Reject the Flesh 1	육신 거부 1	name|w1
 Reject the Flesh 2	육신 거부 2	name|w1
 Reject the Flesh 3	육신 거부 3	name|w1
@@ -3774,7 +3774,7 @@ Saboteur's Gloves	파괴 공작원의 장갑	name|w1
 Saboteur's Helmet	파괴 공작원의 헬멧	name|w1
 Sacrament of Light	빛의 성사	name|w1
 Sacramental Chalice	성찬 성배	name|w1
-Sacraments of Energy	에너지의 성례	name|w1
+Sacraments of Energy	에너지의 성사	name|w1
 Sacred Comet	성스러운 혜성	name|w1
 Sacred Connections	신성한 인맥	name|w1
 Sacred Flame	성스러운 화염	name|w1
@@ -3922,7 +3922,7 @@ Skilled Beastmaster	숙련된 비스트마스터	name|w1
 Skilled Fighter	숙련된 전사	name|w1
 Skirmish Protocols	교전 프로토콜	name|w1
 Skirmisher Boots	유격병 장화	name|w1
-Skjald's Furs	스캴드의 모피	name|w1
+Skjald's Furs	스칼드의 모피	name|w1
 Skullcrushers	두개골 분쇄기	name|w1
 Skulls for the Skull Throne	해골 옥좌에 해골을	name|w1
 Sky Hunter Mk I	하늘 사냥꾼 마크 I	name|w1
@@ -3938,7 +3938,7 @@ Slough of Despair	절망의 수렁	name|w1
 Slowed (Space Combat)	감속 (우주전)	name|w1
 Slowing Shot	감속 사격	name|w1
 Slug Shot	슬러그 사격	name|w1
-Small Plasma Macro-Cannon	소형 플라스마 마크로 캐논	name|w1
+Small Plasma Macro-Cannon	소형 플라스마 매크로 캐논	name|w1
 Smashing Blow	분쇄 타격	name|w1
 Smuggler's Cache	밀수꾼의 은닉처	name|w1
 Smugglers' Vaults	밀수꾼의 창고	name|w1
@@ -3990,7 +3990,7 @@ Stabilising Gauntlets	안정화 건틀릿	name|w1
 Stable Routes	안정된 항로	name|w1
 Stacking the Deck	승부수 쌓기	name|w1
 Staff of Shock and Awe	충격과 공포의 지팡이	name|w1
-Staff of the Orsellio Regent	오셀리오 섭정의 지팡이	name|w1
+Staff of the Orsellio Regent	섭정 오셀리오의 지팡이	name|w1
 Staff of the Righteous Pyre	정의로운 장작더미의 지팡이	name|w1
 Staggering Jolt	휘청이는 전격	name|w1
 Staggering Shot	비틀거리는 사격	name|w1
@@ -4159,7 +4159,7 @@ Tesseract Labyrinth	테서랙트 미궁	name|w1
 Test of Wills	의지의 시험	name|w1
 Thanatophobia Zone	죽음 공포증 구역	name|w1
 Thasserian Fever	타세리안 열병	name|w1
-Thassertium Buboes	타세르튬 종기	name|w1
+Thassertium Buboes	타세르티움 종기	name|w1
 Thermal Multi-Melta	열 멀티 멜타	name|w1
 Thermodynamic Protocol	열역학 프로토콜	name|w1
 They Shall Weep	저들은 울부짖으리라	name|w1
@@ -4266,7 +4266,7 @@ Twisted Doom	뒤틀린 파멸	name|w1
 Twisting Path	뒤틀린 길	name|w1
 Twists of Fate	운명의 변덕	name|w1
 Two-Handed Axe	양손 도끼	name|w1
-Tychon's Diplomacy	타이콘의 외교	name|w1
+Tychon's Diplomacy	티콘의 외교	name|w1
 Types of Negative Effects	해로운 효과의 종류	name|w1
 Tyrant of Janus	야누스의 폭군	name|w1
 Unbearable Itching	견딜 수 없는 가려움	name|w1
@@ -4318,7 +4318,7 @@ Unshakeable Tenet	흔들림 없는 교리	name|w1
 Unsleeping Eye	잠들지 않는 눈	name|w1
 Unstable Flamer	불안정한 플레이머	name|w1
 Unstable Reactors	불안정한 반응로	name|w1
-Untainted Sacrament	때 묻지 않은 성례	name|w1
+Untainted Sacrament	때 묻지 않은 성사	name|w1
 Untamed Power	길들지 않은 역장	name|w1
 Untargetable	조준 불가	name|w1
 Until My Dying Breath	마지막 숨결까지	name|w1
@@ -4476,11 +4476,11 @@ Zero-Sum Lens	영점 렌즈	name|w1
 [C-Delphim Pattern] Omnissian Axe	[C-델핌 패턴] 옴니시아의 도끼	name|w1
 [Civitas Pattern] Autogun	[시비타스 패턴] 오토건	name|w1
 [Daemon World Origin] Chaos Enforcer Carapace	[데몬 월드 출신] 카오스 인포서 카라페이스 아머	name|w1
-[Death World Origin] Enforcer Light Carapace	[데스 월드 출신] 집행관 경량 카라페이스 아머	name|w1
+[Death World Origin] Enforcer Light Carapace	[데스 월드 출신] 인포서 경량 카라페이스 아머	name|w1
 [Death World Origin] Light Flak Armour	[데스 월드 출신] 경량 플랙 아머	name|w1
 [Drusus Prime Pattern] Shotgun	[드루수스 프라임 패턴] 샷건	name|w1
 [Forge World Origin] Skitarii Ranger Armour	[포지 월드 출신] 스키타리 레인저 갑옷	name|w1
-[Hive World Origin] Voidsmen Armour	[하이브 월드 출신] 공허선 선원 갑옷	name|w1
+[Hive World Origin] Voidsmen Armour	[하이브 월드 출신] 공허 선원 갑옷	name|w1
 [Kiava Gamma Pattern] Omnissian Axe	[키아바 감마 패턴] 옴니시안 액스	name|w1
 [Mezoa-Pattern] Astartes Bolt Pistol	[메조아 패턴] 아스타르테스 볼트 피스톨	name|w1
 [Orthlack-Pattern] Stub Revolver	[오르슬락 패턴] 스터브 리볼버	name|w1

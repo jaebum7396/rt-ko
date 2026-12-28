@@ -2,6 +2,7 @@
 "warnings": [
  {"n": 6, "code": "glossary", "detail": "Does it Hurt? -> 아프냐? not found"},
  {"n": 6, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 60, "code": "glossary", "detail": "Canvas -> 캔버스 not found"},
  {"n": 75, "code": "glossary", "detail": "Expanse -> 공역 not found"},
  {"n": 77, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
  {"n": 90, "code": "glossary", "detail": "Power -> 파워/위력 not found"},

@@ -27,7 +27,8 @@ Rules implemented (docs/PIPELINE.md is the contract):
              since the 1.7 template); else the --dialog-map speaker; Cue_* or a quoted line without one -> ?; else -.
   terms    : glossary/*.tsv rows (english, korean, note) whose english term is in the chunk text (case-insensitive,
              word boundary).  *.w1.tsv (common words that are game terms) only for chunks without w2-* text; voices.tsv
-             and *_speakers.tsv are per-speaker tables and never read as terms.
+             and *_speakers.tsv are per-speaker tables and never read as terms, unify.tsv and split_ok.tsv are spelling
+             rules (tools/unify.py, tools/term_split.py) and not read either.
   extras   : terms_candidates.tsv count = link tags (encyclopedia) | exact-case phrase occurrences in all text (name) |
              occurrences in w2-* text, >= 5 (proper).  speakers.tsv covers Strings speakers of chunked lines.
 """
@@ -436,7 +437,8 @@ class Glossary(object):
         lines = [ln.rstrip('\r') for ln in read_text(path).split('\n')]
         lines = [ln for ln in lines if ln.strip() and not ln.startswith('#')]
         header = bool(lines) and lines[0].split('\t')[0].strip().lower().startswith('english')
-        if (fn == 'voices.tsv' and not header) or fn.endswith('_speakers.tsv'):       # per-speaker / who-says-it tables
+        if (fn == 'voices.tsv' and not header) or fn.endswith('_speakers.tsv') \
+                or fn in ('unify.tsv', 'split_ok.tsv'):            # per-speaker / who-says-it tables, spelling rules
             return
         for ln in lines[1 if header else 0:]:
             cells = ln.split('\t')

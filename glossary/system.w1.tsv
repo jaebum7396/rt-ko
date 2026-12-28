@@ -52,7 +52,7 @@ Executioner	처형자	ability|translated|high
 test	판정	system|translated|high
 Enginseer	엔진시어	setting|community|high
 Heretical	이단적	system|namu:Warhammer 40,000: Rogue Trader/등장인물|high
-Asuryani	아수랴니	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
+Asuryani	아수리아니	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Dogmatic	교조적	system|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Coercion	위협	system|translated|high
 Fury	격노	system|translated|high
@@ -66,7 +66,7 @@ Kharael	카라엘	setting|translit|low
 Claws	발톱	item|translated|high
 Commander	지휘관	setting|translated|high
 Logic	논리	system|translated|high
-Maw	아가리	item|translated|mid
+Maw	대아귀	item|translated|mid
 staggered	비틀거림	system|translated|high
 Demolition	폭파	system|translated|high
 Focus	집중	ability|translated|high
@@ -91,7 +91,7 @@ Inspect	조사	system|translated|high
 Axe	도끼	item|translated|high
 dodges	회피	system|style|high
 Froscher	프로셔	setting|translit|mid
-Drusians	드루수스파	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
+Drusians	드루수스 교단	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 turns	턴	system|translated|high
 characteristic	능력치	system|translated|high
 effect	효과	system|translated|high
@@ -130,7 +130,7 @@ Onslaught	맹공	item|translated|high
 Nihel	니헬	setting|translit|mid
 Cardinal	추기경	setting|translated|high
 Quartermaster	보급관	setting|translated|high
-Voidsman	공허선 선원	setting|translated|high
+Voidsman	공허 선원	setting|translated|high
 Crusade	성전	other|translated|high
 Swarm	군집	ability|translated|mid
 dorsal	상부	system|translated|high
@@ -181,7 +181,7 @@ implants	이식물	item|translated|high
 hull	선체	system|translated|high
 Augur	오거	setting|community|mid
 Body	몸/시체	other|style|high
-Augments	신체 개조물	setting|translated|high
+Augments	신체 보강물	setting|translated|high
 Pirates	해적	setting|translated|high
 Melting	융해	system|translated|high
 Dash	질주	ability|translated|high
@@ -283,7 +283,7 @@ blocks	방어	system|translated|mid
 reloads	재장전	system|translated|high
 salvo	일제 발사	system|translated|high
 Guidance	인도	ability|translated|high
-Macro-Cannon	마크로 캐논	item|community|high
+Macro-Cannon	매크로 캐논	item|community|high
 Stain	얼룩	setting|translated|mid
 Efficiency	효율	system|translated|high
 Commoner	평민	setting|translated|high
@@ -360,7 +360,7 @@ Fervour	열의	ability|translated|high
 Insatiable	끝없는 갈증	item|translated|mid
 Jailer	간수	setting|translated|high
 Premonition	예감	ability|translated|high
-Assassins	어쌔신	ability|community|mid
+Assassins	어새신	ability|community|mid
 blocked	차단	system|translated|mid
 recaf	레카프	item|style|high
 Officers	오피서	ability|style|high
@@ -382,9 +382,9 @@ Path	길	setting|translated|mid
 auspexes	오스펙스	item|community|mid
 manufactorums	매뉴팩토룸	setting|community|mid
 tithe	십일조	setting|community|high
-vox-caster	복스 캐스터	item|community|high
+vox-caster	복스 송신기	item|community|high
 collision	충돌	system|translated|high
-psy-focus	사이킥 집중기	item|translated|mid
+psy-focus	사이킥 집중 매개체	item|translated|mid
 Rending	절단	system|translated|mid
 decay	부패	system|translated|mid
 hitting	명중	system|translated|high
@@ -408,7 +408,7 @@ servitorise	서비터로 개조	setting|translated|high
 sorcery	주술	setting|community|mid
 stimulants	자극제	item|translated|high
 vox-bead	소형 통신기	item|translated|high
-vox-casters	복스 통신기	item|translated|high
+vox-casters	복스 송신기	item|translated|high
 vox-line	복스 통신 회선	setting|translated|high
 vox-net	복스 통신망	setting|translated|high
 vox-synth	복스 음성 합성기	item|translated|mid
@@ -418,7 +418,7 @@ Materium	마테리움	setting|community|high
 Power	파워/위력	system|style|high
 Sisterhood	수녀회	setting|translated|high
 Thee	당신	other|translated|mid
-Waystones	영혼석	item|community|mid
+Waystones	웨이스톤	item|community|mid
 concussion	뇌진탕	system|translated|high
 dodging	회피	system|style|high
 fires	함내 화재	system|translated|high

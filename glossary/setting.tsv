@@ -105,7 +105,7 @@ Exalt-117	이그졸트-117	setting|translit|mid
 Santiel's Pride	산티엘의 긍지	setting|translated|mid
 Mercatum Tabula Officiale	메르카툼 타불라 오피키알레	setting|translit|low
 Archmagos Amarnat	아치마고스 아마르나트	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
-Genetor Ferrenz	제네터 페렌츠	setting|community|mid
+Genetor Ferrenz	제네토르 페렌츠	setting|community|mid
 Imperial Guard	임페리얼 가드	setting|community|high
 Keykeross	케이케로스	setting|translit|low
 Sire	시조	setting|translated|mid
@@ -170,7 +170,7 @@ Solomorne Anthar	솔로몬 안타르	setting|namu:Warhammer 40,000: Rogue Trader
 Vedka Dunawski	베드카 두나프스키	setting|translit|low
 House Winterscale	윈터스케일 가문	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Knight	기사	setting|translated|high
-Master Helmsman Ravor	수석 조타수 레이보르	setting|translit|low
+Master Helmsman Ravor	조타수장 레이보르	setting|translit|low
 Cold Traders	콜드 트레이더	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Merov Regiment	메로브 연대	setting|translit|mid
 Emperor's Tarot	황제의 타로	setting|community|high
@@ -210,7 +210,7 @@ Cinerus Maleficum	시네루스 말레피쿰	setting|translit|low
 Chaos Space Marine	카오스 스페이스 마린	setting|community|high
 Bloodstained Proselytes	피로 물든 개종자들	setting|translated|mid
 God-Emperor Himself	신황제 폐하 친히	setting|style|high
-Isimond Sauerback	이시몬드 사우어백	setting|translit|low
+Isimond Sauerback	이시몬드 자우어바크	setting|translit|low
 Governor Drivestem	드라이브스템 총독	setting|translit|low
 Lord" Molles	영주" 몰레스	setting|translit|low
 Zacchary Weisz	재커리 바이스	setting|translit|low
@@ -266,11 +266,11 @@ Riven Sky	리븐 스카이	setting|translit|low
 Emperor's Angels	황제의 천사들	setting|community|high
 Saint Argenta	성녀 아젠타	setting|style|high
 Hive World	하이브 월드	setting|community|high
-Explorator Cognisance Fleet	익스플로레이터 탐지 함대	setting|translated|low
+Explorator Cognisance Fleet	익스플로레이터 코그니전스 함대	setting|translated|low
 Imperial Knight	임페리얼 나이트	setting|community|high
 Felek Orsellio	펠렉 오셀리오	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Infinity Circuit	인피니티 서킷	setting|community|high
-Furibundus System	퓨리분두스 항성계	setting|translit|mid
+Furibundus System	푸리분두스 항성계	setting|translit|mid
 Master Werserian	버세리안 님	setting|style|high
 Master Bellardo	벨라르도 선생	setting|translit|mid
 Navigator House	내비게이터 가문	setting|style|high
@@ -316,7 +316,7 @@ Abel Haneumann	아벨 하네이만	setting|style|mid
 Archon Yremeryss	아콘 이리므리스	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Fortress World	포트리스 월드	setting|community|high
 Cult of Saint Drusus	성 드루수스 교단	setting|translated|high
-Lord Inquisitor Calcazar	수석 이단심문관 칼카자르	setting|namu:이단심문관(Warhammer 40,000)|high
+Lord Inquisitor Calcazar	로드 인퀴지터 칼카자르	setting|namu:이단심문관(Warhammer 40,000)|high
 Lord Winterscale	윈터스케일 경	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Tear of Solar	솔라의 눈물	setting|translated|mid
 Master of Ordnance	병기장	setting|translated|mid
@@ -328,7 +328,7 @@ Proctor Solomorne Anthar	프록터 솔로몬 안타르	setting|namu:Warhammer 40
 industrial world	공업 행성	setting|translated|high
 Mistress Tlass	틀라스 님	setting|style|high
 Erbreght ap Daeff	에르브레히트 아프 다에프	setting|translit|low
-Vizsier of the Bloodspun Web	피로 짠 거미줄의 고문관	setting|translated|low
+Vizsier of the Bloodspun Web	피로 엮은 망의 고문관	setting|translated|low
 Maimed Hunter	불구가 된 사냥꾼	setting|translated|mid
 Word Bearer	워드 베어러	setting|community|high
 Protector of Mankind	인류의 수호자	setting|translated|high
@@ -336,7 +336,7 @@ Dark One	어둠의 존재	setting|translated|low
 Valancius Voidship	발란시우스 공허선	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|mid
 Explorator Fleet	익스플로레이터 함대	setting|community|mid
 Genestealer Cult	진스틸러 컬트	setting|community|high
-Medicae Officer	군의관	setting|translated|high
+Medicae Officer	의무관	setting|translated|high
 Great Beacon	위대한 봉화	setting|translated|mid
 Tervantias the Archmachinator	고위계획자 테르반티아스	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Hallowed Electrodynamic Cenobium	신성 전기역학 수도원	setting|translated|mid
@@ -348,7 +348,7 @@ Prefect Vultur	감독관 불투르	setting|translit|low
 Sanguinius	생귀니우스	setting|community|high
 Doleful Host	비탄의 군세	setting|translated|low
 Prefect Enumerator	수석 집계관	setting|translated|low
-Genetor Extremis Eogunn Februs	제네토르 익스트레미스 에오건 페브루스	setting|translit|mid
+Genetor Extremis Eogunn Februs	제네토르 엑스트레미스 에오건 페브루스	setting|translit|mid
 Servitude Imperpituis	세르비투데 임페르피투이스	setting|translit|low
 The Maw	대아귀	setting|translated|low
 Haemonculus Tervantias	해몬쿨루스 테르반티아스	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|mid
@@ -396,9 +396,9 @@ Emperor's Mercy	황제의 자비	setting|style|high
 Seneschal Voigtvir	집사장 보이트비어	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Blood Angels	블러드 엔젤	setting|community|high
 Heathen Stars	이교도의 별들	setting|translated|low
-Vizsier Kibellah	비지어 키벨라	setting|translit|low
+Vizsier Kibellah	고문관 키벨라	setting|translit|low
 Captain Walz	발츠 대위	setting|translit|mid
-High Factotum Janris Danrok	수석 집사 잰리스 단록	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
+High Factotum Janris Danrok	하이 팩토텀 잰리스 단록	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Yer Nobleness	나으리	setting|translated|high
 Terra	테라	setting|community|high
 Porta Septentum	포르타 세프텐툼	setting|community|mid
@@ -418,7 +418,7 @@ Captain Hrotko	흐로트코 대위	setting|translit|low
 Master Scalander	스칼란더 경	setting|translit|low
 Wych Cult	위치 컬트	setting|community|high
 Steel Mistress	강철의 여주인	setting|translated|mid
-Captain Klein	클라인 선장	setting|translit|mid
+Captain Klein	클라인 대위	setting|translit|mid
 Navis Nobilite House	나비스 노빌리테 가문	setting|style|high
 Yrliet the Outcast	추방자 이를리엣	setting|style|high
 Mundus Nullius	문두스 눌리우스	setting|translit|mid
@@ -446,13 +446,13 @@ Final Order	최종 명령	setting|translated|mid
 Seneschal Abelard Werserian	아벨라드 버세리안 집사장	setting|style|high
 Zeta-42//33-Mu	제타-42//33-뮤	setting|translit|high
 Gorgorius Falt	고르고리우스 팔트	setting|translit|mid
-Tech-Brother Abel	테크 브라더 아벨	setting|translit|mid
+Tech-Brother Abel	기술 형제 아벨	setting|translit|mid
 Ladyship Incendia Chorda	인센디아 초르다 님	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Aviorus	아비오루스	setting|translit|mid
 Drill Sergeant Jovakha	조바카 훈련교관	setting|translit|low
 Raeth-Tawi	레쓰 타위	setting|translit|low
 Lady Elina	엘리나 님	setting|translit|mid
-Trader von Valancius	폰 발렌시우스 로그 트레이더	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
+Trader von Valancius	폰 발란시우스 로그 트레이더	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Edytka	에디트카	setting|translit|low
 Master of Ceremonies	의전관	setting|translated|high
 Captain Sargona	사르고나 함장	setting|translit|low
@@ -489,18 +489,18 @@ Kaela Mensha Khaine	카엘라 멘샤 케인	setting|community|high
 Star God	별의 신	setting|community|high
 She Who Thirsts	목마른 그녀	setting|namu:슬라네쉬|high
 Astropath Zacchary Weisz	아스트로패스 재커리 바이스	setting|translit|low
-First Spinner	수석 방적자	setting|translated|low
+First Spinner	수석 직조자	setting|translated|low
 Ladyship Theodora von Valancius	테오도라 폰 발란시우스 님	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Novator of House Orsellio	오셀리오 가문의 노베이터	setting|style|high
 Lord Secundas	세쿤다스 경	setting|translit|mid
 Ultrequisitors	울트레퀴지터	other|translit|low
-Aaronto Orsellio	아아론토 오셀리오	setting|translit|low
+Aaronto Orsellio	아론토 오셀리오	setting|translit|low
 Fiery Messenger	불꽃의 전령	setting|translated|mid
 Kappa Thread	카파 노선	setting|translated|low
 Navis Imperialis	나비스 임페리알리스	setting|community|high
 Shrieker	비명꾼	setting|translated|mid
 The Harvester	수확자	setting|translated|mid
-Void Dock Alpha-Rho	공허 부두 알파 로	setting|translated|mid
+Void Dock Alpha-Rho	알파 로 공허 부두	setting|translated|mid
 Branek Zarkov	브라네크 자르코프	setting|translit|low
 Footfall's Shadow Quarters	풋폴의 그림자 구역	setting|translated|mid
 Lieutenant Vent	벤트 중위	setting|translit|mid
@@ -511,7 +511,7 @@ Rebel Trooper	반란군 병사	setting|translated|high
 Silence of Mer-Segrit	메르-세그리트의 침묵	setting|translit|low
 The Hermitage	은둔처	setting|translated|high
 Changer of Ways	변화의 설계자	setting|community|high
-Genetor Majoris Ferrenz	제네터 마요리스 페렌츠	setting|translit|mid
+Genetor Majoris Ferrenz	제네토르 마요리스 페렌츠	setting|translit|mid
 Logisticar Theta	로지스티카르 세타	setting|translit|low
 Poisonous Whisper	독의 속삭임	setting|translated|low
 The Mirror	거울	setting|translated|mid
@@ -542,7 +542,7 @@ Tertius Quart	테르티우스 콰르트	setting|translit|low
 Astartia Werserian	아스타르티아 버세리안	setting|translit|mid
 Burning Worlds	불타는 행성	setting|translated|high
 Sergeant Janur	자누르 병장	setting|translit|mid
-Factotum Janris Danrok	집사 잰리스 단록	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|mid
+Factotum Janris Danrok	팩토텀 잰리스 단록	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|mid
 Immortal Emperor	불멸의 황제	setting|translated|high
 Merov Penal Regiment	메로브 형벌 연대	setting|translit|mid
 Theobald Orsellio	테오발드 오셀리오	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
@@ -556,7 +556,7 @@ The Deepest Tunnels	최심부 터널	setting|translated|high
 Barkhag Kingdom	바르카그 왕국	setting|translit|low
 Highest Favour	지고의 은총	setting|translated|mid
 Lady von Valancius	폰 발란시우스 님	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
-Proctor Yeager	감찰관 예거	setting|translit|low
+Proctor Yeager	프록터 예거	setting|translit|low
 A Favour	부탁	other|translated|high
 Kelermorph	켈러모프	setting|namu:진스틸러 컬트|high
 Mattis Erebis	마티스 에레비스	setting|translit|mid
@@ -564,7 +564,7 @@ Odaenathus XI	오다에나투스 11	setting|translit|mid
 Arch-Militant Izdrig Batoshski	아크 밀리턴트 이즈드리그 바토슈스키	setting|translit|low
 Heartless Man	무정한 자	setting|translated|mid
 Koronus Conclave	코로누스 평의회	setting|translated|mid
-Orsellio Prophecy System	오셀리오 예언 체계	setting|style|mid
+Orsellio Prophecy System	오셀리오의 예언 항성계	setting|style|mid
 Winterscale's Realm	윈터스케일의 영지	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|mid
 Fortis Porta	포르티스 포르타	setting|translit|mid
 Toto the Vulture	독수리 토토	setting|translit|mid
@@ -584,7 +584,7 @@ System Speculo	스페쿨로 성계	setting|translit|mid
 The High Throne	드높은 옥좌	other|translated|mid
 Council of Archons	아콘 의회	setting|translated|high
 Incendia Bastaal-Chorda	인센디아 바스탈 초르다	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
-Lord Inquisitor Xavier Calcazar	수석 이단심문관 이그제이비어 칼카자르	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
+Lord Inquisitor Xavier Calcazar	로드 인퀴지터 이그제이비어 칼카자르	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Skull God	해골신	setting|translated|high
 Dahr-Impulse VI	다르 임펄스 6호	setting|translit|low
 Season Pass	시즌 패스	other|translated|high
@@ -610,12 +610,12 @@ Great Pref	위대한 프레프	setting|translit|low
 Jerrycan Denz	제리캔 덴즈	setting|translit|low
 Master Tervantias	테르반티아스 님	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|mid
 Ulfar Everlost	울파르 에버로스트	setting|translit|mid
-Chartist Captain Austerius Thorfast	차티스트 선장 아우스테리우스 토르파스트	setting|translit|low
+Chartist Captain Austerius Thorfast	칙허 상선 선장 아우스테리우스 토르파스트	setting|translit|low
 Necron Lord	네크론 로드	setting|community|high
-Prefect Inscribia Vultur	프리펙트 인스크리비아 불투르	setting|translit|mid
+Prefect Inscribia Vultur	감독관 인스크리비아 불투르	setting|translit|mid
 Vespiadas	베스피아다스	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Altar of Change	변화의 제단	setting|translated|high
-Great Regent Aaronto	대섭정 아아론토	setting|translit|low
+Great Regent Aaronto	대섭정 아론토	setting|translit|low
 Kas Bellardo	카스 벨라르도	setting|translit|mid
 Master Voigtvir	보이트비어 님	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 Vistenza Janus Vyatt	비스텐자 야누스 비아트	setting|translit|low
@@ -643,11 +643,11 @@ sacred tithe	성스러운 십일조	setting|translated|high
 warp storm	워프 폭풍	setting|community|high
 32nd Merov Regiment	메로브 제32연대	setting|translit|low
 Aestimare rating	아에스티마레 등급	setting|translit|low
-Asuryan	아슈리안	setting|community|high
+Asuryan	아수리안	setting|community|high
 Chaos Gods	카오스 신	setting|community|high
 Genetors	제네토르	setting|translit|low
 Kasballican	카스발리카의	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
-Navy	제국 해군	setting|community|high
+Navy	임페리얼 네이비	setting|community|high
 Sister Messima	시스터 메시마	setting|translit|low
 Something is raging in the warp	워프에서 무언가가 날뛰고 있다	other|translated|high
 TestEntry	테스트 항목	other|translated|high

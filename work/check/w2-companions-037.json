@@ -1,5 +1,7 @@
 {"errors": [],
 "warnings": [
+ {"n": 7, "code": "glossary", "detail": "Out of the Dark -> 어둠 밖으로 not found"},
+ {"n": 15, "code": "glossary", "detail": "Out of the Dark -> 어둠 밖으로 not found"},
  {"n": 64, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 89, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 108, "code": "glossary", "detail": "Body -> 몸/시체 not found"},

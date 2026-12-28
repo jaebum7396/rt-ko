@@ -1,7 +1,9 @@
 {"errors": [],
 "warnings": [
+ {"n": 12, "code": "glossary", "detail": "Message -> 전언/메시지 not found"},
  {"n": 15, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 26, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 27, "code": "glossary", "detail": "Let Them Come -> 덤비게 두어라 not found"},
  {"n": 68, "code": "glossary", "detail": "A Favour -> 부탁 not found"},
  {"n": 73, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 131, "code": "glossary", "detail": "Power -> 파워/위력 not found"},

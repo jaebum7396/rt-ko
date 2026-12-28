@@ -26,7 +26,7 @@
 26	인가 사이커는 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}을 일으킬 확률이 감소합니다(−20%).
 27	염동력 군율 (기본 역장 — 맹습)
 28	대상에게 <u>({uip|MinDamage|fa305ba4e2aa48f394608d1ccfc6d385}~{uip|MaxDamage|fa305ba4e2aa48f394608d1ccfc6d385})</u>의 {g|Encyclopedia:DamageGlossary}피해{/g}를 줍니다.
-29	정신감응 군율 (기본 능력 — 사이킥 비명)
+29	텔레파시 군율 (기본 능력 — 사이킥 비명)
 30	이 캐릭터는 위험하고 통제되지 않는 비인가 사이커입니다.\n이 캐릭터가 사용하는 모든 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}은 5% 확률로 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으키며, 사이커의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +1 높은 것으로 적용됩니다.
 31	비인가 사이커
 32	<u>(1 + {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
@@ -222,8 +222,8 @@
 222	<u>(5 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
 223	대상이 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다. 성공하면 사이커의 다음 턴 시작 시까지 {g|Encyclopedia:BlindedEffect}실명{/g} 상태만 적용됩니다.\n{g|Encyclopedia:Test}판정{/g}에 실패하면 실명 상태가 되고, 실명으로 감소하는 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −{uip|StatPenalty|8c86972daac142fea33bb3bc5c84396c}의 추가 불이익이 적용됩니다. 또한 매 턴 종료 시 의지력 저항 판정을 해야 합니다. 처음 성공하면 실명 상태만 남고, 두 번째로 성공하면 실명 효과가 해제됩니다.
 224	감각 박탈
-225	정신감응자는 타인의 정신에 접촉하고 통제하는 데 특화된 사이커입니다. 생각 하나만으로 적의 이성을 무너뜨리고, 정신이 마비될 만큼 극심한 공포를 불러일으키거나, 희생자의 정신을 장악하여 생각과 행동을 꼭두각시처럼 조종할 수 있습니다.
-226	정신감응
+225	텔레파스는 타인의 정신에 접촉하고 통제하는 데 특화된 사이커입니다. 생각 하나만으로 적의 이성을 무너뜨리고, 정신이 마비될 만큼 극심한 공포를 불러일으키거나, 희생자의 정신을 장악하여 생각과 행동을 꼭두각시처럼 조종할 수 있습니다.
+226	텔레파시
 227	사이커가 <b>여진</b> 이외의 수단으로 {g|Encyclopedia:MentalDamage}정신 피해{/g}를 줄 때마다, 대상이 자신의 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시 해당 피해의 절반만큼 정신 {g|Encyclopedia:DamageGlossary}피해{/g}를 입습니다.
 228	여진
 229	사이커에게 한 번이라도 {g|Encyclopedia:DamageGlossary}피해{/g}를 입은 적은 전투 종료 시까지 해당 사이커에 대한 모든 {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 −20의 {g|Encyclopedia:Penalty}불이익{/g}을 받습니다.
@@ -255,7 +255,7 @@
 255	죽음의 환영
 256	{g|Encyclopedia:CareerBladedancerGlossary}블레이드 댄서{/g}가 적 하나를 지목하여 처단을 맹세합니다. 선택한 적을 향한 블레이드 댄서의 다음 공격은 {g|Encyclopedia:DodgeGlossary}회피{/g}하거나 막을 수 없습니다. 이 공격으로 대상을 처치하면 {g|Encyclopedia:HitPoints}체력{/g}을 +{uip|Heal|590c990c1d684fd09ae883754d28a8ac} 회복하고, {g|Encyclopedia:ActionPoints}행동력{/g} +1과 이번 {g|Encyclopedia:Turn}턴{/g}의 추가 공격 1회를 얻습니다.\n이 {g|Encyclopedia:Ability}능력{/g}은 턴당 여러 번 사용할 수 있지만, {g|Encyclopedia:ActionPoints}행동력{/g} +1과 추가 공격은 {g|Encyclopedia:Round}라운드{/g}당 한 번만 얻습니다.
 257	피의 맹세
-258	블레이드댄서는 빠르고 치명적인 검의 달인으로, 신속한 연속 타격에 특화되어 있으며 체력 일부를 희생해 근접 전투 능력을 강화할 수 있습니다. 막기와 회피로 적의 공격을 피하거나 적이 반격하기 전에 빠르게 자리를 옮기며 싸웁니다. 원거리 공격까지 막아낼 수 있습니다.\n주요 분야: 근접, 검, 이동, 회피, 막기.
+258	블레이드댄서는 빠르고 치명적인 검의 달인으로, 신속한 연속 타격에 특화되어 있으며 체력 일부를 희생해 근접 전투 능력을 강화할 수 있습니다. 막기와 회피로 적의 공격을 피하거나 적이 반격하기 전에 빠르게 자리를 옮기며 싸웁니다. 원거리 공격까지 막아낼 수 있습니다.\n주요 특화: 근접, 검, 이동, 회피, 막기.
 259	블레이드 댄서
 260	블레이드 댄서가 원하는 방향을 바라보고 즉시 턴을 종료합니다. 다음 턴 시작 시까지 이동하지 않고 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}을 {g|Encyclopedia:DodgeGlossary}회피{/g}할 수 있으며, 모든 강제 이동에 면역이 됩니다. 또한 선택한 방향에서 오는 공격에 대한 {g|Encyclopedia:Parry}막기{/g}가 +20% 증가하고, 인접한 아군을 향한 공격도 막을 수 있습니다. <b>칼날의 장막</b> 효과를 받는 동안에는 해당 방향에서 오는 원거리 공격도 막을 수 있습니다(원거리 범위 공격 제외). 원거리 공격의 막기 확률은 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}과 같은 방식으로 계산하며, 이때 공격자의 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}은 해당 공격의 {g|Encyclopedia:HitSequenceGlossary}명중률{/g}과 같은 것으로 취급합니다. 이렇게 공격을 막으면 선택한 방향의 적 하나에게 튕겨낼 수 있습니다. 튕겨낼 확률은 해당 공격에 대한 블레이드 댄서의 막기 확률의 절반입니다.\n! 이 {g|Encyclopedia:Ability}능력{/g}은 검을 장비해야 사용할 수 있습니다.
 261	칼날의 장막

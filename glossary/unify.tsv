@@ -1,0 +1,219 @@
+# 표기 통일표 (RTKO-46). 옛 표기(정규식) · 새 표기 · 조건(영어 줄에 맞아야 하는 정규식, 없으면 -) · 영어 이름과 고른 까닭
+# tools/unify.py가 위에서 아래로 적용하고, 받침이 달라지면 뒤 조사도 바꾼다. "용어집" = glossary의 확정 표기, 나머지는 패치에서 많이 쓴 쪽
+# --- 사람
+솔로모른	솔로몬	-	Solomorne · 용어집
+에오(?:군|간)|이오(?:건|간|군)	에오건	-	Eogunn · 용어집
+몬카이	몬케이	-	mon-keigh
+단로크	단록	-	Danrok · 용어집
+라보르|레이버(?=$|[^가-힣]|[은는이가을를의에도와과께님])	레이보르	Ravor	Ravor · 용어집
+사우어백|자우어바흐	자우어바크	-	Sauerback · 용어집
+잔리스|얀리스	잰리스	-	Janris · 용어집
+쿤라드	쿤래드	-	Kunrad · 용어집
+보이트비르	보이트비어	-	Voigtvir · 용어집
+두나브스키	두나프스키	-	Dunavski · Dunawski
+야누르	자누르	Janur	Janur
+유베나	유벤나	-	Juvenna
+가프라크	가프락	-	Gaprak
+야스파르|자스파(?!르)	재스퍼	Jaspar	Jaspar
+캴할라|캬할라|키알할라	키얄할라	-	Kjalhalla
+릴레탄|릴레아산	릴레아탄	-	Lilaethan
+에비스	에이비스	Aebys	Aebys
+모르트	모트	\bMort\b	Mort
+그라이토|글레이토	글라이토	-	Glaito
+야루브	자루브	Jarub	Jarub
+스칼란데르	스칼란더	-	Scalander
+시피오네	스키피오네	Scipione	Scipione
+테오발트	테오발드	-	Theobald
+에트바터	에트바테르	-	Aett-Vater
+코넬리우스	코르넬리우스	-	Cornelius
+궤돈	그웨돈	-	Gwedon
+요카스타	조카스타	Jocasta	Jocasta
+비젠차	비스텐자	Vistenza	Vistenza
+슈에	쉬에	\bXue	Xue
+레타르드	레타드	-	Lettard
+흐로쇼바치	크로쇼바치	-	Khroshovach
+(?<!드)루카(?!리)	루하	Lukha	Lukha
+스타인	슈타인	\bStein\b	Stein
+마아타시	마타시	-	Maatashi
+바크발	바흐발	-	Bakhval
+에어드리그	에르드리그	-	Aerdrig
+(?<![가-힣])자비에(?:르|(?! ))|(?<![가-힣])자비에(?= 칼카자르)	이그제이비어	Xavier	Xavier · 용어집(뒤가 띄어진 "자비에 감사"는 mercy)
+(?<!아)에지라에쉬|에지레이시|에이즈라에쉬	아에지라에쉬	-	Aezyrraesh
+타이콘	티콘	Tychon	Tychon
+지[ -]?라 탈라르	지라 탈라르	Zi-Ra	Zi-Ra Tallar
+워텐	보르텐	Worten	Worten
+캐스(?!터|트|케|팅)	카스	\bCass\b	Cass
+아아론토	아론토	Aaronto	Aaronto · 용어집 Regent Aaronto
+신들?과 말하는 [이자]	신들과-말하는-이	Speaks-With-Gods	Speaks-With-Gods
+(?<!['‘])빌'(?=[가-힣])	빌 	Vil'	Vil' · 키벨라가 이름 앞에 붙이는 말은 띄어 쓴다
+빌자이	빌 자이	Vil'	Vil'Jae
+(?<!['‘])베니'(?=[가-힣])	베니 	Veni'	Veni'
+(?<!['‘])도민'(?=[가-힣{])	도민 	Domin'|DOMIN'	Domin' · {name} 앞도 띄어 쓴다
+(?<!['‘])(?:아미크'|아믹'?) ?(?=솔로몬|아벨라드|아젠타)	아미크 	Amic'	Amic'
+안베르들|안베르스|안베르(?!냐)	앤버스	Anver	Anvers · 갱단 이름
+안베르	앤버	Anver|ANVER	Anver · 갱단원 한 사람과 유닛 이름
+# --- 직함 · 무리
+수석 이단심문관	로드 인퀴지터	Lord Inquisitor	Lord Inquisitor · 용어집
+수석 집사(?!장)	하이 팩토텀	Factotum	High Factotum · 용어집
+(?<!수석 )집사(?!장)	팩토텀	(?<!High )Factotum	Factotum · 집사장(Seneschal)과 헷갈리지 않게
+수석 조타수(?!장)	조타수장	Master Helmsman	Master Helmsman · 용어집
+마셜	원수	Marshal	Marshal · 용어집 Marshal Strachs
+집행관장	원수	Marshal	Marshal
+프리펙트	감독관	[Pp]refect	Prefect · 용어집 Prefect Vultur
+감찰관	프록터	Proctor	Proctor · 용어집
+비지어|비지에르	고문관	Vizsier	Vizsier
+궁내장	재상	[Cc]hancellor	Chancellor
+동력장	추진기관장	Drivesmaster	Drivesmaster
+테크 브라더	기술 형제	[Tt]ech-[Bb]r	Tech-Brother · 소문자 tech-brother도 기술 형제라 많은 쪽
+선임 배관 관리[인관]|(?:수석|상급) 배관 ?(?:지기|관리인)	선임 배관지기	[Pp]ipewarden	Senior Pipewarden
+배관 관리[인관]	배관지기	[Pp]ipewarden	Pipewarden
+아뎁트(?=$|[^가-힣]|[은는이가을를의에도와과들])	어뎁트	[Aa]dept	Adept · Tech-Adept(아뎁투스는 그대로)
+풋폴 영주	풋폴의 영주	Liege	Liege of Footfall
+인포서(?! ?(?:경량|카라페이스|장화|헬멧|오토캐논|장갑))	집행관	[Ee]nforcer	Enforcer · 사람과 직책은 집행관
+집행관(?= 경량 카라페이스)	인포서	[Ee]nforcer	Enforcer · 장비 이름은 인포서
+(?<!법 )(?<!모르는 이 )집행자	집행관	[Ee]nforcer	enforcer
+아비트레이터|아르비트레이터	아르비테이터	-	Arbitrator · 용어집
+어쌔신	어새신	-	Assassin · 용어집
+아수랴니|아슈리아니	아수리아니	-	Asuryani
+아슈리안	아수리안	-	Asuryan
+드루수스파	드루수스 교단	Drusian	Drusians · 용어집
+말피인	말피아인	Malpian	Malpians · 새 줄 메모(종파 이름은 말피아파)
+(?:엔진|기계) (?:반달(?!족)|파괴자)	엔진 반달족	Engine Vandal	Engine Vandals
+반달들	반달족	Vandal	Vandals
+망치 수도회	해머 교단	Order of the Hammer	Order of the Hammer
+슈리커	비명꾼	Shrieker	Shriekers · 용어집
+드로버	몰이꾼	-	Drover
+양육자	봉양자	Nourisher	Nourishers
+리콜리거|인양꾼|수거꾼|회수꾼	레콜리거	[Rr]ecolliger	recolliger
+제국 해군	임페리얼 네이비	Navy	Imperial Navy · 용어집(출신 이름 해군 장교는 그대로)
+탐지 함대	코그니전스 함대	Cognisance	Cognisance Fleet · 용어집
+갈증 컬트	갈증 교단	Cult of the Fatal Thirst	Cult of the Fatal Thirst
+뮤니토룸	무니토룸	-	Munitorum
+오피키오	오피시오	Officio	Officio
+메디카이	메디카에	Medicae	Medicae
+레펜티아	리펜티아	Repentia	Repentia
+아레벤인|아레벤니안	아레베니안	-	Arebennian
+칼릭시안	칼릭시스	Calixian	Calixian · 용어집
+피로 짠 거미줄	피로 엮은 망	Bloodspun Web	Bloodspun Web · 용어집
+(?<!늙은 )실(?:을 )?잣는 (?:자|이)(?!들은\\n)	직조자	[Ss]pinner	Spinner · 피로 엮은 망의 교단원(하급 · 고위 · 수석 직조자)
+방적자|회전자|직조사	직조자	[Ss]pinner	Spinner
+실 ?잣는 놈들	직조자 놈들	[Ss]pinner	spinners
+고공 선회 망토	고위 직조자의 망토	High Spinner	High Spinner Cloak
+고위 직조자(?= 장갑)	고위 직조자의	High Spinner	High Spinner Gloves
+# --- 곳
+퓨리분두스	푸리분두스	-	Furibundus
+세노비움	수도원	Cenobium	Cenobium · 용어집
+상층로	상층 대로	Upperway	Upperway
+오셀리오 예언 체계	오셀리오의 예언 항성계	Orsellio Prophecy	Orsellio Prophecy System
+마누팍토룸|제조소|제조 ?공장	매뉴팩토룸	[Mm]anufactorum	Manufactorum · 용어집
+# --- 종족말 · 신앙
+여명의 아이	새벽의 아이	Child of the Dawn	Child of the Dawn
+효울다|욜다|효르다	횰다	[Hh]jolda	hjolda
+올파더|만유의 아버지|만인의 아버지	만물의 아버지	Allfather	Allfather · 용어집
+물질계	마테리움	(?<!Im)\b[Mm]aterium	Materium
+스캴드	스칼드	[Ss]kjald	skjald
+아마리카르	암마리카르	[Aa]mmaricar	ammaricar
+(?<![가-힣])스론	쓰론	[Tt]hrone	Throne
+# --- 기계교
+제네터	제네토르	-	Genetor
+익스트레미스	엑스트레미스	-	Extremis
+로기스	로지스	-	Logis
+아쉬마그	아슈마그	-	Ashmag
+안드로베타 파이	안드로베타-파이	-	Androbeta-Phi
+알파-로	알파 로	Alpha-Rho	Alpha-Rho
+헤레테크	헤레텍	^(?!.*[Hh]eretech).*[Hh]eretek	heretek(사람) · heretech(기술)는 헤레테크 그대로
+헤러텍	헤레텍	-	heretek
+기술 이단자	헤레텍	[Hh]eretek	heretek
+이진법 (?:언어|기계어)|이진법|이진어|바이너리어?	바이너릭	[Bb]inharic	binharic · 이름표
+이진음	바이너릭 음	[Bb]inharic	binharic
+이진 성가 (?=코드|문자열)	바이너릭 	[Bb]inharic	binharic
+이진 성가(?=로 쓰인)	바이너릭	[Bb]inharic	binharic
+이진(?= 성가| 논리)	바이너릭	[Bb]inharic	binharic
+데이터 (?:저장고|성물함)	데이터 크립트	[Dd]ata-?[Cc]rypt	data-crypt
+갈바니(?= 찬가)	갈바닉	Galvanic Hymn	Galvanic Hymn
+갈바닉(?= 전지)	갈바니	[Gg]alvanic cell	galvanic cell
+# --- 물건 · 규칙 낱말
+아다만틴	아다만티움	[Aa]damant	adamantium
+마크로 캐논	매크로 캐논	-	macro-cannon
+드리베스템	드라이브스템	-	Drivestem
+에델스라드	에델쓰라드	-	Edelthrad
+아스파이스	아스피스	Aspyce	Aspyce
+에프리트	이프리트	-	Efreet
+타세르튬	타세르티움	-	thassertium
+아마글라스	아머글라스	-	armaglass
+텔레패스|정신감응자	텔레파스	[Tt]elepath	telepath
+정신감응	텔레파시	[Tt]elepathy	Telepathy
+알타르 템플룸	알타르-템플룸	-	Altar-Templum
+엑스테르미나투스	익스터미나투스	-	Exterminatus
+그노테크	그노텍	-	Gnotec
+헤몬쿨루스	해몬쿨루스	-	Haemonculus
+이모탈리움	이모르탈리움	-	Immortalium
+포텐티아	포텐시아	-	Potentia
+옵스큐루스	옵스큐러스	Obscurus	Obscurus
+코기코르	코지코르	Cogicor	Cogicor
+오쿨루스	오큘러스	Oculus	Oculus
+옵티메이트	옵티마테스	Optimate	Optimates
+키메라	카이메라	Khymera	Khymera · 키메라 전차와 다른 짐승
+탁티카	택티카	-	Tactica
+엑스트랙티움	익스트랙티움	-	Extractium
+사이 포커스|사이킥 집중기	사이킥 집중 매개체	[Pp]sy-[Ff]ocus	psy-focus
+소생(?= 프로토콜)	리애니메이션	[Rr]eanimation	Reanimation Protocol · 용어집
+호위함	프리깃	[Ff]rigate	frigate
+플라즈마	플라스마	-	plasma
+역장(?= 장갑)	파워	Power Gloves	Power Gloves
+신체 개조물	신체 보강물	[Aa]ug(?:ment|metic)	augment · augmetic(시술 이름 Augmentation은 신체 개조 그대로)
+위력 등급	위력 수준	[Pp]ower [Ll]evel	power level
+영혼석	스피릿 스톤	[Ss]pirit [Ss]tone|[Tt]he (?:first )?stones?\b	spirit stone · 용어집(같은 장면에서 the stones로 받는 말도)
+선견자의 길	예지자의 길	Path of the Seer	Path of the Seer
+현실 공간	현실 우주	[Rr]ealspace	realspace
+(?:통신|콤|컴) ?비드	통신 구슬	[Cc]omm?-?[Bb]ead	comm-bead
+복스 격자	복스 그릴	-	vox-grille
+복스 ?(?:캐스터|발신기|송수신기|통신기)	복스 송신기	[Vv]ox-? ?[Cc]aster	vox-caster
+복스 기지국?	복스 통신소	[Vv]ox[- ][Ss]tation	vox-station
+유형 (?=행성|식민지)	형벌 	[Pp]enal	penal world · penal colony
+형벌 부대	형벌 군단	[Pp]enal [Ll]egion	penal legion
+모노리스	거석	[Mm]onolith	monolith
+회의체|콘클라베	평의회	[Cc]onclave	conclave
+연도문|(?<![가-힣])연도	기도문	[Ll]itan	litany · "연도"는 연도(year)로 읽힌다
+성례	성사	[Ss]acrament	sacrament
+원자로	반응로	[Rr]eactor	reactor
+사칭범	사칭자	[Ii]mpost[oe]r	impostor
+# --- 해병문학체판에서 더 찾은 것과 남은 갈림
+피의 (?:점술사|예언자)	피의 점술가	[Bb]lood [Ss]cryer	blood scryer
+미요드	묘드	-	mjod
+루스	러스	\bRuss\b	Russ(펜리스의 프라이마크) · DLC 4의 루스(Ruthe)는 다른 사람
+공허선원	공허 선원	-	voidsman
+함선원	공허 선원	[Vv]oids(?:m|wom)[ae]n	voidsman(crew를 옮긴 함선원은 그대로)
+공허선 선원	공허 선원	^(?!.*[Vv]oidship crew).*[Vv]oidsm[ae]n	voidsman(voidship crew를 옮긴 공허선 선원은 그대로)
+나락|협곡|캐즘|균열 지[구대]	심연	\bChasm\b	the Chasm(코모라의 구역)
+무정함|하트리스	무정호	\bHeartless\b	The Heartless(함선)
+(공역의?(?: 새로운)?) 수호자	\1 감시자	[Ww]arden of the (?:Koronus )?Expanse	Warden of the Expanse
+상선대	상선단	Merchant Fleet	Merchant Fleet
+늙은 낸	낸 할멈	Old Nan	Old Nan
+오클루딩 스피어	차폐 구체	Occluding Sphere	Occluding Sphere
+공허 부두 알파 로	알파 로 공허 부두	Void Dock	Void Dock Alpha-Rho
+4번 (?:창고|보급고)	제4창고	\bDepot\b	Depot Four
+황제이자 시조	시조 황제	Emperor-Progenitor	Emperor-Progenitor
+도미니	도민들	\bDomini\b	Domini(Domin 도민의 여럿)
+표준 생산 (?:설계|양식|조립체)|표준 설계 구조체	표준 템플릿 구조체	Standard Template Construct	Standard Template Construct
+아치 마고스	아치마고스	-	Archmagos
+이단 공학자	헤레텍	[Hh]eretek	heretek
+장례식 사제	채플린	\bChaplain\b	Chaplain(풋폴에서 그 이름으로 통하는 사람. 이름표가 채플린)
+정거장 관리인	정거장의 수호자	[Kk]eepers?\b	Keeper of the Station(유락 V)
+(펠렉|테오발드) 관리인	\1 수호자	\bKeeper (?:Felek|Theobald)	Keeper Felek · Keeper Theobald(유락 V의 두 수호자)
+최후의 명령	최종 명령	Final Order	Final Order(세베리안의 명령)
+불멸자의 (?:사원|성전)	불멸자의 신전	[Tt]emple of the Undying	temple of the Undying One
+인큐비	인큐버스	Incubi	Incubi(Incubus의 여럿) · 용어집
+카발 전사	카발라이트	Kabalite	Kabalite · 용어집
+두나프스키 병참장교	병참장교 두나프스키	Quartermaster Dunawski	Captain-Quartermaster Dunawski
+베드카 두나프스키 병참장교	병참장교 베드카 두나프스키	Vedka Dunawski	Captain-Quartermaster Vedka Dunawski
+(?<!불에 )그을린 타두아	불에 그을린 타두아	Taddua the Scorched	Taddua the Scorched · 이름표
+사무관|재무관|사무장	팩토텀	(?<!High )\bFactotum\b	Factotum
+거대한 포식자	위대한 포식자	Great Devourer	Great Devourer
+장난꾼 쌍둥이	사기꾼 쌍둥이	Trickster Twins	Trickster Twins
+요바하	조바카	Jovakha	Jovakha
+카밀 레기아스	카미유 레기아스	Camille	Camille Regias
+천둥 폐	썬더렁	Thunderlung	Ulfar Thunderlung
+진압대원	집행관	[Ee]nforcer	enforcer(사람 · 직책) · 무리를 부르는 진압대는 손으로 집행관들로 고쳤다
+군의관|의무 장교|의료 장교	의무관	[Mm]edicae [Oo]fficer|(?:venerable|experienced) medicae|a medicae ready	medicae officer. 이름표(의무관 · 의무관 마리우스 · 보조 의무관)와 수석 의무관에 맞춘다. 군의관은 chirurgeon · surgeon(군의관 루하)
+(?:핵심|주요) (?:분야|역할)(?=:)	주요 특화	Core focus	아키타입 설명의 Core focus, 용어집

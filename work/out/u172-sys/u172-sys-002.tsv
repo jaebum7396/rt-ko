@@ -223,7 +223,7 @@
 223	이 효과가 중첩될 때마다 키벨라의 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>5</b>% 증가합니다. {g|f:d700cb52455249ffa88e2d39c4c31ec1}망자{/g} 표식이 있는 대상에게는 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배로 적용됩니다.
 224	불멸
 225	첫 대상을 처치해도 {g|f:08fdd4b49f5941a7bc446e659af94149}불멸 혹은 망자{/g}가 끝나지 않습니다. 대신 새로운 적 <b>3</b>명을 대상으로 지정합니다.
-226	실잣는 자의 발걸음
+226	직조자의 발걸음
 227	"선홍빛 물결이여, 솟구쳐라!"
 228	마라자이가 인접한 무작위 대상(아군 포함)에게 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 {uip|Attacks|e955823f54d24088ae1fdefe88d3684d}회 합니다. 검을 두 자루 장비했다면 대신 각 검으로 {uip|DualAttack|e955823f54d24088ae1fdefe88d3684d}회씩 공격합니다. 이 {g|Encyclopedia:Ability}능력{/g}은 {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않는 근접 {g|Encyclopedia:BurstAttacksGlossary}연사{/g} 공격이며, 검을 장비해야 사용할 수 있습니다.\n공격할 때마다 마라자이 자신에게는 항상 {g|Encyclopedia:BleedingEffect}출혈{/g}이 +<b>3</b>단계 부여되고, 대상에게는 {g|Encyclopedia:DamageGlossary}피해{/g}를 주었을 때만 부여됩니다. 이 출혈은 해당 대상의 기존 출혈 단계에 더해집니다.
 229	더없이 절묘한 고통

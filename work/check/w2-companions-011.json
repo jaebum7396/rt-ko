@@ -1,7 +1,6 @@
 {"errors": [],
 "warnings": [
  {"n": 4, "code": "glossary", "detail": "order -> 명령/교단 not found"},
- {"n": 16, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 41, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 90, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 93, "code": "glossary", "detail": "order -> 명령/교단 not found"},
@@ -9,5 +8,6 @@
  {"n": 97, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 99, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 111, "code": "glossary", "detail": "The Path -> 길 not found"},
+ {"n": 124, "code": "glossary", "detail": "Through the Pain -> 고통을 뚫고 not found"},
  {"n": 126, "code": "glossary", "detail": "Power -> 파워/위력 not found"}
 ]}

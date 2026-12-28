@@ -1,8 +1,5 @@
 {"errors": [],
 "warnings": [
- {"n": 3, "code": "glossary", "detail": "Cognisance Fleet -> 코그니선스 함대 not found"},
- {"n": 6, "code": "glossary", "detail": "Cognisance Fleet -> 코그니선스 함대 not found"},
- {"n": 15, "code": "glossary", "detail": "Cognisance Fleet -> 코그니선스 함대 not found"},
  {"n": 46, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
  {"n": 51, "code": "glossary", "detail": "A Favour -> 부탁 not found"},
  {"n": 72, "code": "glossary", "detail": "order -> 명령/교단 not found"},
@@ -14,6 +11,7 @@
  {"n": 101, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 102, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
  {"n": 102, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 104, "code": "glossary", "detail": "Message -> 전언/메시지 not found"},
  {"n": 108, "code": "glossary", "detail": "Look around -> 주변 살펴보기 not found"},
  {"n": 114, "code": "glossary", "detail": "order -> 명령/교단 not found"},
  {"n": 115, "code": "glossary", "detail": "People -> 사람들/인구 not found"},

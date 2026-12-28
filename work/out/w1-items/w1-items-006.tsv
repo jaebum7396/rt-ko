@@ -47,7 +47,7 @@
 47	아키오테크 장치 조각
 48	정신 반응 보석
 49	정신 반응 보석
-50	영혼석
+50	스피릿 스톤
 51	프랙탈 파편
 52	초다각형 렌즈
 53	공허 코일
@@ -62,12 +62,12 @@
 62	앙주빈 성전 훈장
 63	성유를 바른 순결의 인장 밀랍병
 64	골동품 레지사이드 세트
-65	신체 개조된 핵분열 코어
+65	증강 핵분열 코어
 66	보조 플라스마 저장장치
 67	초충전 플라스마 축적기
 68	탄도 진정 자동 성유물함
 69	내장 교반 바퀴
-70	불경한 연도 모음집
+70	불경한 기도문 모음집
 71	정화된 볼트 탄창
 72	로가의 서 사본
 73	광대역 찬송 송출기
@@ -118,7 +118,7 @@
 118	보석으로 장식한 시계
 119	라스건 광학 변환 모듈
 120	라스제 칼날
-121	신앙의 연도
+121	신앙의 기도문
 122	저용량 연료 탱크
 123	기계령 소형 보관고
 124	자기부상 추진기
@@ -260,7 +260,7 @@
 260	데스 컬트 파워 블레이드
 261	데스 컬트 패턴
 262	파워 블레이드
-263	회전자의 칼날
+263	직조자의 칼날
 264	이 칼날로는 범위 공격만 할 수 있습니다. 기회 공격도 범위 공격으로 수행합니다.
 265	비애의 칼날
 266	<u>(10 + 2 × {g|Encyclopedia:WarhammerAgility}민첩{/g} 보너스)</u>
@@ -329,7 +329,7 @@
 329	사냥용 소총
 330	명사수 소총
 331	사용자와 인접한 적 하나당 이 무기가 가하는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +2 증가합니다. 이 무기에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 적은 1{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 할 수 없습니다.
-332	뮤니토룸 표준 지급 공병삽
+332	무니토룸 표준 지급 공병삽
 333	이 생명체는 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 할 수 없습니다.
 334	방향 감각 상실
 335	산업용 해머
@@ -610,9 +610,9 @@
 610	<i>{g|Encyclopedia:Infusing}주입{/g} (5)</i>: 내비게이터 능력의 대상이 된 아군은 내비게이터의 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 +5 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 보너스는 중첩되며, 중첩될 때마다 내비게이터의 다음 턴까지 지속 시간이 연장됩니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +5</indent>\n<indent=5%>{g|Encyclopedia:WarhammerPerception}지각{/g} +5</indent>
 611	오셀리오 수호자의 지팡이
 612	전투 중 각 내비게이터 능력을 처음 사용할 때 {g|Encyclopedia:ActionPoints}행동력{/g} 소모량이 −1 감소합니다.\n<i>{g|Encyclopedia:Castigating}징벌{/g} (10)</i>: 내비게이터 능력의 대상이 된 적은 내비게이터의 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −10 {g|Encyclopedia:Penalty}불이익{/g}을 받습니다. 이 불이익은 중첩되며, 중첩될 때마다 내비게이터의 다음 턴까지 지속 시간이 연장됩니다.\n<i>{g|Encyclopedia:Infusing}주입{/g} (6)</i>: 내비게이터 능력의 대상이 된 아군은 내비게이터의 다음 턴 종료 시까지 모든 능력치에 +6 {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 보너스는 중첩되며, 중첩될 때마다 내비게이터의 다음 턴까지 지속 시간이 연장됩니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +20</indent>\n<indent=5%>{g|Encyclopedia:WarhammerPerception}지각{/g} +15</indent>
-613	오셀리오 노베이터의 지팡이
+613	노베이터 오셀리오의 지팡이
 614	내비게이터 능력의 대상이 된 적은 다음에 {g|Encyclopedia:PhysicalDamage}물리 피해{/g}를 가하는 공격을 받을 때 +{unit_stat|WarhammerPerception|bonus} 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다.\n<i>{g|Encyclopedia:Castigating}징벌{/g} (7)</i>: 내비게이터 능력의 대상이 된 적은 내비게이터의 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −7 {g|Encyclopedia:Penalty}불이익{/g}을 받습니다. 이 불이익은 중첩되며, 중첩될 때마다 내비게이터의 다음 턴까지 지속 시간이 연장됩니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +5</indent>\n<indent=5%>지각 +10</indent>
-615	오셀리오 섭정의 지팡이
+615	섭정 오셀리오의 지팡이
 616	내비게이터 능력의 대상이 된 적은 다음에 {g|Encyclopedia:PhysicalDamage}물리 피해{/g}를 가하는 공격을 받을 때 +<u>내비게이터의 {g|Encyclopedia:WarhammerPerception}지각{/g} {g|Encyclopedia:Bonus}보너스{/g}</u>만큼 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 받습니다.
 617	내비게이터 능력의 대상이 된 적은 받는 모든 {g|Encyclopedia:DamageGlossary}피해{/g}가 +11% 증가합니다. 이 효과는 최대 {unit_stat|WarhammerPerception|bonus}회 중첩됩니다.\n<i>{g|Encyclopedia:Castigating}징벌{/g} (11)</i>: 내비게이터 능력의 대상이 된 적은 내비게이터의 다음 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −11 {g|Encyclopedia:Penalty}불이익{/g}을 받습니다. 이 불이익은 중첩되며, 중첩될 때마다 내비게이터의 다음 턴까지 지속 시간이 연장됩니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +10</indent>\n<indent=5%>지각 +15</indent>
 618	워프 집중 지팡이

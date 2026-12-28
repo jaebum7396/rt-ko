@@ -94,7 +94,7 @@
 94	고급 아뎁투스 아르비테스 적쇄추
 95	이 무기에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 적은 3{g|Encyclopedia:Turn}턴{/g} 동안 방사선 피폭 효과를 받아 받는 모든 치유량이 50% 감소합니다. 또한 3{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:5617027d4ab7419092156bfadd0fff05}리애니메이션 프로토콜{/g}을 사용할 수 없습니다.
 96	코르푸스카리의 맹세
-97	<u>({g|f:eeecc5cab7b846e8b1478ecfa15ce9bc}열의{/g} 중첩 수 / 10)</u>
+97	<u>({g|f:eeecc5cab7b846e8b1478ecfa15ce9bc}열성{/g} 중첩 수 / 10)</u>
 98	이 볼터의 {g|Encyclopedia:RateOfFire}발사 수{/g}가 +{uip|RoF|b7c0d4663e9c4c01b6a5622aeaf1079e} 증가합니다.
 99	격정의 찬가
 100	이 피스톨은 인접한 적에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 2배 줍니다.
@@ -233,14 +233,14 @@
 233	<u>({g|Encyclopedia:WarhammerAgility}민첩{/g} 보너스 / 2)</u>
 234	이 칼날은 대상에게 걸린 일반 {g|Encyclopedia:NegativeEffectTypesGlossary}해로운 효과{/g} 하나당 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{uip|Damage|0e45284b27f74feb9993195c1ab8933a} 줍니다.
 235	피의 갈증 헤카타리 칼날
-236	{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 추종자가 필요합니다.\n적을 처치할 때마다 사용자는 전투 종료 시까지 {g|Encyclopedia:Resolve}결의{/g} +1을 얻습니다.
+236	{g|Encyclopedia:SoulMarkHope}인습타파{/g} — 신봉자가 필요합니다.\n적을 처치할 때마다 사용자는 전투 종료 시까지 {g|Encyclopedia:Resolve}결의{/g} +1을 얻습니다.
 237	맹세한 수호자
 238	<u>(4 × {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} 보너스)</u>
 239	이 라스건은 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 60%를 초과하는 적에게 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{uip|Damage|71d06b927ac34b68810cdfcac273c221} 줍니다.
 240	멈추지 않는 폭풍
 241	이 플레이머로 제노스와 데몬을 공격하면 공격이 부여하는 {g|Encyclopedia:BurningEffect}화상{/g} 위력이 +20 증가합니다.
 242	불굴의 승리
-243	이 검은 사용자의 {g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급에 따라 다음 효과를 부여합니다:\n-<indent=5%>교조주의 — 추종자: 제노스, 데몬, 사이커의 {g|Encyclopedia:DodgeGlossary}회피{/g}를 무시합니다.</indent>\n-<indent=5%>교조 — 헌신자: 추가로 제노스, 데몬, 사이커의 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시합니다.</indent>\n-<indent=5%>교조적 — 광신도: 추가로 제노스, 데몬, 사이커의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.</indent>
+243	이 검은 사용자의 {g|Encyclopedia:SoulmarkTypesGlossary}신념{/g} — {g|Encyclopedia:SoulMarkFaith}교조적{/g} 등급에 따라 다음 효과를 부여합니다:\n-<indent=5%>교조적 — 신봉자: 제노스, 데몬, 사이커의 {g|Encyclopedia:DodgeGlossary}회피{/g}를 무시합니다.</indent>\n-<indent=5%>교조적 — 헌신자: 추가로 제노스, 데몬, 사이커의 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시합니다.</indent>\n-<indent=5%>교조적 — 광신자: 추가로 제노스, 데몬, 사이커의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}를 무시합니다.</indent>
 244	제노스, 사이커, 카오스의 하수인에게 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +4 증가합니다.
 245	제국의 긍지
 246	이 플레이머의 공격에 명중당한 대상이 자신의 턴 종료 시 화상 상태라면 폭발하여 반경 3칸 이내 모든 적에게 같은 수준의 화상을 부여합니다. 해당 대상은 −15 불이익을 받는 의지력 저항 판정에 실패하면 1라운드 동안 의식 불명 상태가 됩니다.
@@ -287,7 +287,7 @@
 287	이 검의 공격이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}하면 대상에게 2{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:DisturbedEffect}동요{/g} 효과를 부여합니다. 대상이 이미 동요 상태라면 이 공격은 대상에게 추가 {g|Encyclopedia:DamageGlossary}피해{/g}를 +{uip|Damage|75df60d2377a4e8db4848f661885dc98} 줍니다.
 288	귀족의 검
 289	사용자가 받는 정신 피해와 {g|Encyclopedia:WarpDamage}워프 피해{/g}가 75% 감소합니다.
-290	때 묻지 않은 성례
+290	때 묻지 않은 성사
 291	무효화 샷건
 292	장교의 체인소드
 293	제국 장교들이 사용하는 표준 지급 체인소드의 변형으로, 균형이 잘 잡혀 있습니다.
@@ -377,7 +377,7 @@
 377	사용자가 이 무기로 아군을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 해당 아군은 다음 {g|Encyclopedia:Turn}턴{/g} 동안 {g|Encyclopedia:ActionPoints}행동력{/g} +1, {g|Encyclopedia:MovementPoints}이동력{/g} +{uip|MP|e4e4fabc823f464e8b261ca68d33143c}, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g} +{uip|Crit|e4e4fabc823f464e8b261ca68d33143c}%를 얻습니다. 이 보너스는 중첩되지 않습니다.
 378	피의 스승
 379	이 마울로 {g|Encyclopedia:AreaOfEffect}범위 공격{/g}을 하면 연기 구름이 생성됩니다. 해당 범위에 들어오는 모든 개체는 −{uip|Penalty|0eaf58bc6d7d487e8b78c6a2c31bd2fb} 불이익을 받는 {g|Encyclopedia:WarhammerToughness}강인함{/g}, {g|Encyclopedia:WarhammerStrength}근력{/g}, {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}을 합니다.\n-<indent=5%>강인함 {g|Encyclopedia:Test}판정{/g}에 실패하면 대상은 2{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:BlindedEffect}실명{/g} 상태가 됩니다.</indent>\n-<indent=5%>근력 판정에 실패하면 2라운드 동안 {g|Encyclopedia:SlowedEffect}감속{/g} 상태가 됩니다.</indent>\n-<indent=5%>의지력 판정에 실패하면 2라운드 동안 {g|Encyclopedia:DisturbedEffect}동요{/g} 상태가 됩니다.</indent>
-380	피의 성례
+380	피의 성사
 381	매 {g|Encyclopedia:Turn}턴{/g} 이 무기로 사용하는 {g|f:2162ce26f6db4cd1b748a4105c364ddb}폭렬 사격{/g}, {g|f:027e75ab89364049b844a720feca85ec}참혹한 심판{/g}, {g|f:def7164545244af28d52cd38d0502525}이중 슬러그 사격{/g} 중 첫 번째 공격은 {g|Encyclopedia:ActionPoints}행동력{/g}을 1 소모하고 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 추가로 +{uip|Critical Hit Chance|08e2ca4d59134bb58ca1e5fa7221eb58}% 증가합니다.
 382	피의 철야
 383	<u>({g|Encyclopedia:SkillCoercion}위협{/g} / 5)</u>
@@ -426,7 +426,7 @@
 426	이 샷건 공격은 피해를 2배 주고 대상을 5칸 {g|Encyclopedia:PushGlossary}밀어냅니다{/g}. 이 공격의 최소 사거리는 2칸이며 {g|Encyclopedia:Range}유효 사거리{/g}는 14칸입니다.
 427	슬러그 사격
 428	[솔 패턴] 샷건
-429	이 무기에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 대상은 +20 보너스를 받는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 1{g|Encyclopedia:Round}라운드{/g} 동안 심인성 {g|Encyclopedia:Traumas}중상{/g}을 입습니다.
+429	이 무기에 {g|Encyclopedia:HitSequenceGlossary}명중{/g}당한 대상은 +20 보너스를 받는 {g|Encyclopedia:WarhammerWillpower}의지력{/g} {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 1{g|Encyclopedia:Round}라운드{/g} 동안 심신 {g|Encyclopedia:Traumas}외상{/g}을 입습니다.
 430	샤에일의 침묵
 431	아뎁투스 아르비테스 적쇄추
 432	아뎁투스 아르비테스 샷건

@@ -10,7 +10,7 @@
 10	이 {g|Encyclopedia:Ability}능력{/g}은 20칸 미만을 이동하여 {g|Encyclopedia:CareerLeaderGlossary}오피서{/g}에게 도달할 수 있는 아군에게만 사용할 수 있습니다. 오피서가 아군을 즉시 최단 경로로 자신에게 이동시킵니다.\n대상이 {g|f:9c78e44bf8ff44a9afff8370c673c9ad}지휘의 목소리{/g} 효과를 받고 있다면 오피서의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 +{uip|ArmourBonus|19b029e81dae4e418fddfc6d24af3f6a}% 증가합니다. 대상이 오피서와 인접한 상태를 유지하면 {g|f:19b029e81dae4e418fddfc6d24af3f6a}내게로!{/g} 효과가 끝날 때까지 오피서에게 가해지는 모든 공격을 대신 받습니다.
 11	내게로!
 12	오피서
-13	{g|Encyclopedia:CareerLeaderGlossary}오피서{/g}는 {g|Encyclopedia:WarhammerWillpower}의지력{/g}과 {g|Encyclopedia:WarhammerFellowship}친화력{/g}으로 아군의 전투 능력을 높여 전장에서 더욱 위협적인 존재로 만듭니다.\n주요 역할: {g|Encyclopedia:ExtraTurn}추가 턴{/g}, 단일 대상 강화, 아군 구출, {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}.
+13	{g|Encyclopedia:CareerLeaderGlossary}오피서{/g}는 {g|Encyclopedia:WarhammerWillpower}의지력{/g}과 {g|Encyclopedia:WarhammerFellowship}친화력{/g}으로 아군의 전투 능력을 높여 전장에서 더욱 위협적인 존재로 만듭니다.\n주요 특화: {g|Encyclopedia:ExtraTurn}추가 턴{/g}, 단일 대상 강화, 아군 구출, {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}.
 14	아군이 {g|Encyclopedia:TemporaryWounds}임시 체력{/g}을 부여하는 {g|Encyclopedia:CareerLeaderGlossary}오피서{/g}의 {g|Encyclopedia:Ability}능력{/g}이나 {g|Encyclopedia:Talent}재능{/g} 효과를 받을 때마다 해당 아군의 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}가 1라운드 동안 +10% 증가합니다. 중첩되지 않습니다.
 15	경멸의 갑옷
 16	{g|Encyclopedia:CareerLeaderGlossary}오피서{/g}의 {g|Encyclopedia:Ability}능력{/g} 효과를 받는 아군은 오피서의 다음 턴 시작 시까지 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}에 {uip|DamageBonus|e1d30ac6037f43d98bc14c07f1c60cfe}만큼 {g|Encyclopedia:Bonus}보너스{/g}를 얻고, {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}으로 주는 피해가 +{unit_stat|WarhammerFellowship|bonus} 증가합니다.
@@ -107,7 +107,7 @@
 107	{g|Encyclopedia:CareerOverseerGlossary}오버시어{/g}가 {uip|Cells|ef69d99ee41d49f1bef7a6194f78dd38}칸 이내의 사역마에게 즉시 돌진합니다. 아군과 적을 통과할 수 있지만 장애물은 통과할 수 없습니다. 이 이동은 {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 유발하지 않습니다.\n사역마가 {g|f:ec56854df2e84ef196a49079a43b5211}비상{/g} 중인 사이버 이글이라면 대신 오버시어가 +{uip|Cells|ef69d99ee41d49f1bef7a6194f78dd38}의 {g|Encyclopedia:MovementPoints}이동력{/g}을 얻습니다.
 108	합류
 109	<u>(2 + {g|Encyclopedia:CareerOverseerGlossary}오버시어{/g}의 {g|Encyclopedia:WarhammerFellowship}친화력{/g} 보너스)</u>
-110	{g|Encyclopedia:CareerOverseerGlossary}오버시어{/g}는 사역마를 부려 자신의 뜻을 관철하는 전술 전문가입니다. 어떤 사역마를 선택하느냐에 따라 전투 방식이 달라집니다. 사역마마다 아군을 치유하고 보호하거나 정밀한 공격으로 적을 처치하는 등 고유한 능력을 제공합니다. 오버시어와 사역마는 뛰어난 적응력으로 어떤 전장이든 함께 지배할 수 있습니다.\n주요 역할: 사역마 선택, 사역마 조종, 적응력, 지원, 집중 공격.
+110	{g|Encyclopedia:CareerOverseerGlossary}오버시어{/g}는 사역마를 부려 자신의 뜻을 관철하는 전술 전문가입니다. 어떤 사역마를 선택하느냐에 따라 전투 방식이 달라집니다. 사역마마다 아군을 치유하고 보호하거나 정밀한 공격으로 적을 처치하는 등 고유한 능력을 제공합니다. 오버시어와 사역마는 뛰어난 적응력으로 어떤 전장이든 함께 지배할 수 있습니다.\n주요 특화: 사역마 선택, 사역마 조종, 적응력, 지원, 집중 공격.
 111	오버시어
 112	이 생명체가 감히 사이버 이글의 {g|Encyclopedia:CareerOverseerGlossary}오버시어{/g}를 무력화했습니다! 전투 종료 시까지 받는 피해가 +15% 증가하며, {g|Encyclopedia:DodgeGlossary}회피{/g}와 {g|Encyclopedia:Parry}막기{/g}에 성공해도 반드시 다시 판정해야 합니다.
 113	죽음의 전조
