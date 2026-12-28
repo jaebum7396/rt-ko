@@ -1,0 +1,23 @@
+{"errors": [],
+"warnings": [
+ {"n": 5, "code": "glossary", "detail": "The Maw -> 대아귀 not found"},
+ {"n": 10, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 12, "code": "glossary", "detail": "Commanding Voice -> 우렁찬 지휘 not found"},
+ {"n": 25, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 28, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 33, "code": "glossary", "detail": "The Maw -> 대아귀 not found"},
+ {"n": 37, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 38, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 42, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 53, "code": "glossary", "detail": "The Maw -> 대아귀 not found"},
+ {"n": 54, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 68, "code": "glossary", "detail": "The Undying -> 불사 not found"},
+ {"n": 77, "code": "glossary", "detail": "Grim -> 그림 not found"},
+ {"n": 80, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 84, "code": "glossary", "detail": "Canvas -> 캔버스 not found"},
+ {"n": 96, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 123, "code": "glossary", "detail": "Get out -> 나가기 not found"},
+ {"n": 176, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 183, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 256, "code": "glossary", "detail": "Grim -> 그림 not found"}
+]}

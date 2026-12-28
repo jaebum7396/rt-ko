@@ -1,0 +1,12 @@
+{"errors": [],
+"warnings": [
+ {"n": 15, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 16, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 25, "code": "glossary", "detail": "The Undying -> 불사 not found"},
+ {"n": 28, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 53, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 113, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 116, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 119, "code": "glossary", "detail": "Steady Hand -> 흔들림 없는 손 not found"},
+ {"n": 165, "code": "glossary", "detail": "Power -> 파워/위력 not found"}
+]}

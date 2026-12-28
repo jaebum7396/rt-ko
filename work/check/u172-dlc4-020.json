@@ -1,0 +1,18 @@
+{"errors": [],
+"warnings": [
+ {"n": 9, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 10, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 40, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 77, "code": "glossary", "detail": "Asuryan -> 아슈리안 not found"},
+ {"n": 86, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
+ {"n": 88, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
+ {"n": 90, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
+ {"n": 100, "code": "glossary", "detail": "Ricochet -> 도탄 not found"},
+ {"n": 105, "code": "glossary", "detail": "The Maw -> 대아귀 not found"},
+ {"n": 110, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 113, "code": "glossary", "detail": "Look around -> 주변 살펴보기 not found"},
+ {"n": 129, "code": "glossary", "detail": "Canvas -> 캔버스 not found"},
+ {"n": 147, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 150, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 165, "code": "glossary", "detail": "Crushing Blow -> 분쇄의 일격 not found"}
+]}

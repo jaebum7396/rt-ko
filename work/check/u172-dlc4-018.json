@@ -1,0 +1,17 @@
+{"errors": [],
+"warnings": [
+ {"n": 3, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 8, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 15, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
+ {"n": 33, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
+ {"n": 35, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 43, "code": "glossary", "detail": "Under My Protection -> 나의 보호 아래 not found"},
+ {"n": 48, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 56, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 61, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 67, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 77, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
+ {"n": 96, "code": "glossary", "detail": "Something Is Wrong -> 뭔가 이상하다 not found"},
+ {"n": 113, "code": "glossary", "detail": "Anointed -> 기름 부음 받은/기름 부으신/선택하신/선택받은 not found"},
+ {"n": 166, "code": "glossary", "detail": "Master -> 주인/마스터 not found"}
+]}

@@ -1,0 +1,19 @@
+{"errors": [],
+"warnings": [
+ {"n": 1, "code": "glossary", "detail": "The Roar -> 포효 not found"},
+ {"n": 2, "code": "glossary", "detail": "Claudius -> 클라우디우스 not found"},
+ {"n": 13, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 23, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 101, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 119, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 132, "code": "glossary", "detail": "our Beacon -> 우리의 등불 not found"},
+ {"n": 135, "code": "glossary", "detail": "Grim -> 그림 not found"},
+ {"n": 136, "code": "glossary", "detail": "To Me! -> 내게로! not found"},
+ {"n": 160, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 162, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 173, "code": "glossary", "detail": "Share the Spoils -> 전리품 나누기 not found"},
+ {"n": 174, "code": "glossary", "detail": "Growl -> 그로울 not found"},
+ {"n": 188, "code": "glossary", "detail": "The Ripper -> 분쇄자 not found"},
+ {"n": 204, "code": "glossary", "detail": "Bloodstained -> 피투성이 not found"},
+ {"n": 206, "code": "glossary", "detail": "People -> 사람들/인구 not found"}
+]}

@@ -16,7 +16,7 @@
 16	전투 시작 시, 이 대상은 모든 적에게 {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}을 +<b>1</b>중첩 부여하고 적의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 −<b>200</b> 감소시킵니다.\n매 {g|Encyclopedia:Round}라운드{/g}에 이 대상에게 처음으로 {g|Encyclopedia:DamageGlossary}피해{/g}를 준 적은 위험 등급을 +<b>1</b>중첩 얻습니다. 매 라운드 종료 시, 이 대상에게서 가장 멀리 있는 적은 위험 등급을 +<b>1</b>중첩 얻습니다.
 17	위험 평가
 18	{g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g} 효과를 받는 대상에게 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 {uip|pct_min|4eff59299977464db2dcf7f2d507d358}%만큼 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다. {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}이 <b>2</b>중첩이면 {g|Encyclopedia:DamageGlossary}피해{/g}가 {uip|pct_mid|4eff59299977464db2dcf7f2d507d358}%로, <b>3</b>중첩이면 {uip|pct_max|4eff59299977464db2dcf7f2d507d358}%로 증가합니다.\n이 {g|Encyclopedia:Ability}능력{/g}은 거리에 관계없이 항상 {g|Encyclopedia:HitSequenceGlossary}명중{/g}합니다.
-19	갈바닉 요법
+19	전류 요법
 20	모든 환자의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>50</b>%, {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}의 {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 확률{/g}이 +<b>50</b>%, {g|Encyclopedia:HitSequenceGlossary}명중률{/g}이 +<b>50</b>% 증가합니다. <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 지속됩니다.
 21	병동의 폭동
 22	전투 시작 시, 이 대상에게 {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}이 +<b>2</b>중첩 부여됩니다.
@@ -201,7 +201,7 @@
 201	<b>7</b>칸 이상 떨어진 공격자에 대한 집행관의 {g|Encyclopedia:DodgeGlossary}회피{/g}가 +<b>50</b>% 증가합니다.
 202	단련된 반사신경
 203	사이 억제탄
-204	집행관의 원거리 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}은 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}을 −<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 <b>1</b> 감소시킵니다.
+204	집행관의 원거리 {g|Encyclopedia:SingleRangedAttacksGlossary}단발 사격{/g}은 대상의 {g|Encyclopedia:PsyRating}사이 등급{/g}을 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 −<b>1</b> 감소시킵니다.
 205	집행관의 {g|Encyclopedia:OverpenetrationFullGlossary}관통 사격{/g}이 +<b>50</b>% 증가하고, 원거리 공격이 관통 사격 확률과 같은 확률로 {g|Encyclopedia:RicochetFullGlossary}도탄{/g}됩니다.
 206	묘기 사격
 207	캐릭터의 {g|Encyclopedia:WarhammerWillpower}의지력{/g}, {g|Encyclopedia:WarhammerAgility}민첩{/g}, {g|Encyclopedia:WarhammerPerception}지각{/g}이 −{uip|debuff|3ea713b3c6fd4bdaa750d282654919aa} 감소합니다. 중첩됩니다.

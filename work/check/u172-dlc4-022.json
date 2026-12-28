@@ -1,0 +1,18 @@
+{"errors": [],
+"warnings": [
+ {"n": 3, "code": "glossary", "detail": "Sacred Flame -> 성스러운 화염 not found"},
+ {"n": 22, "code": "glossary", "detail": "Spirit Stones -> 영혼석 not found"},
+ {"n": 105, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 107, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 112, "code": "length", "detail": "ratio 0.24 (ko 5 / en 21 chars, allowed 0.25-1.60)"},
+ {"n": 114, "code": "length", "detail": "ratio 0.17 (ko 5 / en 30 chars, allowed 0.25-1.60)"},
+ {"n": 201, "code": "glossary", "detail": "Warrant -> 무역 영장/무역 영장 not found"},
+ {"n": 204, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 204, "code": "glossary", "detail": "PF -> 수익 지수 not found"},
+ {"n": 211, "code": "glossary", "detail": "PF -> 수익 지수 not found"},
+ {"n": 252, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 256, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 259, "code": "glossary", "detail": "To the Imperium -> 제국으로 not found"},
+ {"n": 270, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 291, "code": "glossary", "detail": "Full Attention -> 이목 집중 not found"}
+]}

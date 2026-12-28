@@ -1,0 +1,10 @@
+{"errors": [],
+"warnings": [
+ {"n": 46, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 48, "code": "glossary", "detail": "God-Emperor Himself -> 신황제 폐하 친히 not found"},
+ {"n": 50, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 56, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 64, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 74, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 92, "code": "glossary", "detail": "People -> 사람들/인구 not found"}
+]}

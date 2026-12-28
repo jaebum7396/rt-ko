@@ -1,0 +1,17 @@
+{"errors": [],
+"warnings": [
+ {"n": 1, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 7, "code": "glossary", "detail": "Pattern -> 패턴 not found"},
+ {"n": 10, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 23, "code": "glossary", "detail": "Look around -> 주변 살펴보기 not found"},
+ {"n": 27, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 31, "code": "glossary", "detail": "Exalt -> 이그졸트 not found"},
+ {"n": 35, "code": "glossary", "detail": "Through the Ranks -> 대열을 꿰뚫고 not found"},
+ {"n": 36, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 41, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 63, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 72, "code": "glossary", "detail": "our Beacon -> 우리의 등불 not found"},
+ {"n": 80, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 93, "code": "glossary", "detail": "Anointed -> 기름 부음 받은/기름 부으신/선택하신/선택받은 not found"},
+ {"n": 115, "code": "glossary", "detail": "Sacred Flame -> 성스러운 화염 not found"}
+]}

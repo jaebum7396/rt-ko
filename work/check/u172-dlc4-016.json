@@ -1,0 +1,15 @@
+{"errors": [],
+"warnings": [
+ {"n": 5, "code": "glossary", "detail": "Falling Apart -> 붕괴 not found"},
+ {"n": 31, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 34, "code": "glossary", "detail": "Expanse -> 공역 not found"},
+ {"n": 35, "code": "glossary", "detail": "Sit down -> 앉기 not found"},
+ {"n": 51, "code": "glossary", "detail": "Deathly Afraid -> 죽음의 공포 not found"},
+ {"n": 93, "code": "glossary", "detail": "Go up -> 올라가기 not found"},
+ {"n": 113, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 119, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 142, "code": "glossary", "detail": "Sit down -> 앉기 not found"},
+ {"n": 176, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 194, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 195, "code": "glossary", "detail": "People -> 사람들/인구 not found"}
+]}

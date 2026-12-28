@@ -1,0 +1,19 @@
+{"errors": [],
+"warnings": [
+ {"n": 1, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 4, "code": "glossary", "detail": "Emperor's Will -> 황제의 의지 not found"},
+ {"n": 12, "code": "glossary", "detail": "Get out -> 나가기 not found"},
+ {"n": 37, "code": "glossary", "detail": "Sacred Warrant -> 신성한 무역 영장/신성한 무역 영장 not found"},
+ {"n": 52, "code": "glossary", "detail": "Mercy -> 자비/머시 not found"},
+ {"n": 52, "code": "glossary", "detail": "Navy -> 제국 해군 not found"},
+ {"n": 58, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 70, "code": "glossary", "detail": "Message -> 전언/메시지 not found"},
+ {"n": 75, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 82, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 101, "code": "glossary", "detail": "Good Tidings -> 복음 not found"},
+ {"n": 151, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 154, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 156, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 158, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 195, "code": "glossary", "detail": "Power -> 파워/위력 not found"}
+]}

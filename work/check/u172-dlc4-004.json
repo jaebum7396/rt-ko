@@ -1,0 +1,22 @@
+{"errors": [],
+"warnings": [
+ {"n": 5, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 15, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 24, "code": "glossary", "detail": "Grim -> 그림 not found"},
+ {"n": 42, "code": "length", "detail": "ratio 1.67 (ko 45 / en 27 chars, allowed 0.25-1.60)"},
+ {"n": 110, "code": "glossary", "detail": "Imperial -> 제국의 not found"},
+ {"n": 138, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 149, "code": "glossary", "detail": "Be Smart -> 머리를 써라 not found"},
+ {"n": 170, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 181, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 193, "code": "glossary", "detail": "Growl -> 그로울 not found"},
+ {"n": 194, "code": "glossary", "detail": "Urge to Kill -> 살육 충동 not found"},
+ {"n": 202, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 234, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 268, "code": "glossary", "detail": "The Undying -> 불사 not found"},
+ {"n": 269, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 283, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 287, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 292, "code": "glossary", "detail": "Body -> 몸/시체 not found"},
+ {"n": 309, "code": "glossary", "detail": "Something Is Wrong -> 뭔가 이상하다 not found"}
+]}

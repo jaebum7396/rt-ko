@@ -1,0 +1,14 @@
+{"errors": [],
+"warnings": [
+ {"n": 9, "code": "glossary", "detail": "Raining Blood -> 피의 비 not found"},
+ {"n": 13, "code": "glossary", "detail": "Get out -> 나가기 not found"},
+ {"n": 40, "code": "glossary", "detail": "Growl -> 그로울 not found"},
+ {"n": 53, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 54, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 84, "code": "glossary", "detail": "Get out -> 나가기 not found"},
+ {"n": 84, "code": "glossary", "detail": "fire -> 사격/불/화염 not found"},
+ {"n": 110, "code": "glossary", "detail": "People -> 사람들/인구 not found"},
+ {"n": 154, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 263, "code": "glossary", "detail": "Master -> 주인/마스터 not found"},
+ {"n": 273, "code": "glossary", "detail": "People -> 사람들/인구 not found"}
+]}

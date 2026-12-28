@@ -1,0 +1,17 @@
+{"errors": [],
+"warnings": [
+ {"n": 7, "code": "glossary", "detail": "Grim -> 그림 not found"},
+ {"n": 18, "code": "glossary", "detail": "Mars -> 화성 not found"},
+ {"n": 29, "code": "glossary", "detail": "PF -> 수익 지수 not found"},
+ {"n": 31, "code": "glossary", "detail": "PF -> 수익 지수 not found"},
+ {"n": 35, "code": "glossary", "detail": "PF -> 수익 지수 not found"},
+ {"n": 36, "code": "glossary", "detail": "PF -> 수익 지수 not found"},
+ {"n": 51, "code": "glossary", "detail": "critical damage -> 치명타 피해 not found"},
+ {"n": 55, "code": "glossary", "detail": "speaker -> voice not found"},
+ {"n": 66, "code": "glossary", "detail": "speaker -> voice not found"},
+ {"n": 150, "code": "glossary", "detail": "Look around -> 주변 살펴보기 not found"},
+ {"n": 155, "code": "glossary", "detail": "Look around -> 주변 살펴보기 not found"},
+ {"n": 163, "code": "glossary", "detail": "Power -> 파워/위력 not found"},
+ {"n": 205, "code": "glossary", "detail": "order -> 명령/교단 not found"},
+ {"n": 236, "code": "glossary", "detail": "Power -> 파워/위력 not found"}
+]}
