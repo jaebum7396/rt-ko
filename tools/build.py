@@ -414,8 +414,9 @@ def install_text(date, meta, font=True):
         '     WH40KRT_Data\\StreamingAssets\\Localization',
         '   로 들어가 enGB.json 의 이름을 enGB.json.bak 으로 바꿉니다.',
         "   (확장자가 안 보이면 탐색기 '보기' 메뉴에서 '파일 확장명'을 켭니다.)",
-        '   * 이미 enGB.json.bak 이 있으면 전에 이 패치를 넣은 적이 있다는 뜻입니다. 그 파일이 진짜 원본이니',
-        '     건드리지 말고, 지금의 enGB.json 은 그냥 지웁니다.',
+        '   * 이미 enGB.json.bak 이 있고 그 뒤로 게임이 업데이트되지 않았다면 그 파일이 원본입니다.',
+        '     그대로 두고 지금의 enGB.json 만 지웁니다.',
+        '   * 그 사이 게임이 업데이트됐다면 enGB.json.bak 은 낡은 원본입니다. 지우고 지금의 enGB.json 을 새로 백업합니다.',
         '',
         '4. 파일을 복사합니다.',
         '   (가) 이 압축 파일의 enGB.json  ->  위 Localization 폴더',
@@ -426,8 +427,9 @@ def install_text(date, meta, font=True):
         '        기존 한글패치를 쓰던 PC에는 이미 설치돼 있습니다.',
     ] if font else [
         '   (나) 한글 글꼴 모드가 필요합니다. 기존 한글패치를 쓰던 PC에는 이미 설치돼 있습니다.',
-        '        없다면 https://github.com/geungogma/RogueTrader-KoreanPatch/releases 의 FontKorean.zip 을 받아',
-        '        %s\\ 안에 FontKorean 폴더째 넣습니다.' % UMM_DIR,
+        '        없다면 https://github.com/geungogma/RogueTrader-KoreanPatch/releases 에서 FontKorean.zip 만 받아',
+        '        압축을 풀고, 안에 든 FontKorean 폴더를 아래 폴더에 넣습니다. 폴더가 없으면 게임을 한 번 켰다 끄면 생깁니다.',
+        '        %s\\' % UMM_DIR,
     ]) + [
         '',
         '5. 게임을 켭니다. 언어 설정은 English(영어) 그대로 둡니다.',
@@ -443,7 +445,7 @@ def install_text(date, meta, font=True):
         ' 번역이 사라진 것이니 패치를 다시 넣어야 합니다. 이때 enGB.json.bak 은 낡은 원본이므로 지우고 3번부터 다시 합니다.',
     ]
     if ver:
-        lines.append(' 이 압축 파일은 게임 %s 기준입니다. 새 버전에서 생긴 줄은 들어 있지 않으니, 가능하면 새 버전용 압축 파일을 받아 쓰세요.' % ver)
+        lines.append(' 이 압축 파일은 게임 %s 기준입니다. 더 새로운 게임에 넣으면 새로 생긴 글이 빈칸으로 나오니, 새 버전용 압축 파일을 받아 쓰세요.' % ver)
     return NL.join(lines) + NL
 
 
