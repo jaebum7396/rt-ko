@@ -1,6 +1,6 @@
 1	이 대상에게 적용된 효과의 중첩 수에 따라 서비터가 실시하는 시술이 달라집니다.
 2	위험 등급
-3	<u>효과 발동 기준이 되는 {g|Encyclopedia:HitPoints}체력{/g} 하한값</u>
+3	<u>이 값 미만이면 효과가 발동하는 {g|Encyclopedia:HitPoints}체력{/g} 기준치</u>
 4	이 대상의 {g|Encyclopedia:HitPoints}체력{/g}이 최대 체력의 {uip|hp_threshold|8dedc921f1454282bf5d56dd3b7bc2fd}%만큼 감소할 때마다, 메타외과의를 공격한 대상은 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|Encyclopedia:Stun}기절{/g}하고 <b>30</b>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다. 또한 파티의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 −<b>50</b> 감소하며, 메타외과의는 다른 플랫폼으로 이동합니다. 지속 {g|Encyclopedia:DamageGlossary}피해{/g} 효과로도 이 효과가 발동합니다.\n이 대상의 체력이 {uip|hp_value|8dedc921f1454282bf5d56dd3b7bc2fd} 미만으로 떨어지면 이 효과가 다시 발동합니다.
 5	진정 방전
 6	이 대상의 {g|Encyclopedia:HitPoints}체력{/g}이 이 값 미만으로 떨어지면 효과가 발동합니다.
