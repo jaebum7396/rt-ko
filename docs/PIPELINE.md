@@ -43,7 +43,7 @@
 - 장면 안 순서: 파일 번호 순, 같은 번호면 Cue → Answer.
 
 ## 청크 용어 — `<청크>.terms.tsv`
-`english<TAB>korean<TAB>메모` — glossary/*.tsv 중 영어 용어가 청크 원문에 나오는 것만 (대소문자 무시, 단어 경계). 2차(대화) 청크는 `names.tsv`(1차 결과의 이름)도 넣는다.
+`english<TAB>korean<TAB>메모` — glossary/*.tsv 중 영어 용어가 청크 원문에 나오는 것만 (대소문자 무시, 단어 경계). `*.w1.tsv`(Silence · Echo처럼 흔한 낱말이 게임 용어인 것)는 대화가 없는 청크에만 넣는다. 업데이트에서 새로 정한 용어는 `dlc4.tsv` · `dlc4.w1.tsv`처럼 따로 둔다.
 
 ## 청크 목록 — `work/manifest.json`
 ```json

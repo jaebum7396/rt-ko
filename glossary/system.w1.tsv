@@ -35,7 +35,7 @@ Rebel	반란군	setting|translated|high
 Malice	말리스	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 characteristics	능력치	system|translated|high
 Vanguard	뱅가드	ability|community|high
-Enforcer	인포서	setting|community|high
+Enforcer	집행관/인포서	setting|community|high
 rounds	라운드	system|translated|high
 Edelthrad	에델쓰라드	setting|namu:Warhammer 40,000: Rogue Trader/등장인물|high
 melee	근접	system|translated|high
@@ -233,7 +233,7 @@ Scream	비명	ability|translated|high
 Defender	수호자	item|translated|high
 Grotesque	그로테스크	setting|community|high
 Heretek	헤레텍	setting|namu:Warhammer 40,000: Mechanicus|high
-Echo	에코	setting|translit|high
+Echo	메아리/에코	setting|translit|high
 initiative	우선권	system|translated|high
 Knife	단검	item|translated|high
 Auspex	오스펙스	item|community|high

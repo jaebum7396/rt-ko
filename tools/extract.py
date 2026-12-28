@@ -26,8 +26,8 @@ Rules implemented (docs/PIPELINE.md is the contract):
   speaker  : Answer_* (not SoulMarkShift) -> PLAYER; else the Strings speaker as-is (top level, or under languages_meta
              since the 1.7 template); else the --dialog-map speaker; Cue_* or a quoted line without one -> ?; else -.
   terms    : glossary/*.tsv rows (english, korean, note) whose english term is in the chunk text (case-insensitive,
-             word boundary).  names.tsv only for chunks holding w2-* text; voices.tsv is ignored unless it has an
-             `english` header row (it is a per-speaker table).
+             word boundary).  *.w1.tsv (common words that are game terms) only for chunks without w2-* text; voices.tsv
+             and *_speakers.tsv are per-speaker tables and never read as terms.
   extras   : terms_candidates.tsv count = link tags (encyclopedia) | exact-case phrase occurrences in all text (name) |
              occurrences in w2-* text, >= 5 (proper).  speakers.tsv covers Strings speakers of chunked lines.
 """
@@ -413,8 +413,8 @@ def verify_chunks(chunks, expected):
 # ---------------------------------------------------------------------------------------------- terms
 class Glossary(object):
     """glossary/*.tsv rows (english, korean, note). voices.tsv is a per-speaker table and is only read when it
-    carries an `english` header; names.tsv is used for chunks that hold wave-2 (w2-*) text only, and *.w1.tsv
-    (common English words that are game terms, e.g. "turn") only for chunks without wave-2 text."""
+    carries an `english` header; *.w1.tsv (common English words that are game terms, e.g. "turn") is used only for
+    chunks without wave-2 (w2-*, dialogue) text; every other file, names.tsv included, for all chunks."""
 
     def __init__(self, gdir: str):
         self.rows = []                       # (file, english, korean, note, tokens)
