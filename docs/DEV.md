@@ -3,7 +3,6 @@
 Warhammer 40,000: Rogue Trader 비공식 한글패치. 저장소는 공개이고 게임 영어 원문은 넣지 않는다 (`tools/release.py gate`가 push 전에 확인한다).
 
 - 번역 원칙·말투표·용어집: [STYLE.md](../STYLE.md)
-- 번역: 아스트라(gpt-6-astra, 생각 단계 medium) / 도구·관제·검수: Claude
 
 ## 폴더
 | 경로 | 내용 |
