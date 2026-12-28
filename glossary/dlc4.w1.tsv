@@ -5,9 +5,9 @@ Shattering	분쇄	dlc4|광신도 기술 이름 · 뜻으로 정함
 Restraint	구속	dlc4|메타외과의 효과 이름 · 뜻으로 정함
 Anaesthetised	마취됨	dlc4|효과 이름 · 뜻으로 정함
 Anaesthesia	마취	dlc4|효과 이름 · 뜻으로 정함
-Galvanic Stimulation	갈바닉 자극	dlc4|메타외과의 기술 · 뜻으로 정함
-Galvanic Charge	갈바닉 충전	dlc4|메타외과의 효과 · 뜻으로 정함
-Galvanic Therapy	갈바닉 요법	dlc4|메타외과의 기술 · 뜻으로 정함
+Galvanic Stimulation	전류 자극	dlc4|메타외과의 기술 · 뜻으로 정함
+Galvanic Charge	전류 충전	dlc4|메타외과의 효과 · 뜻으로 정함
+Galvanic Therapy	전류 요법	dlc4|메타외과의 기술 · 뜻으로 정함
 Risk Category	위험 등급	dlc4|메타외과의 효과 · 뜻으로 정함
 Risk Assessment	위험 평가	dlc4|메타외과의 기술 · 뜻으로 정함
 Sedative Discharge	진정 방전	dlc4|메타외과의 기술 · 뜻으로 정함
@@ -104,10 +104,10 @@ Unstable Generator	불안정한 발전기	dlc4|우주전 상태 · 뜻으로 정
 Worn Systems	낡은 체계	dlc4|우주전 상태 · 뜻으로 정함
 Shield Generator Malfunction	실드 발생기 고장	dlc4|우주전 상태 · 뜻으로 정함
 Empyrean Rift	엠피리언 균열	dlc4|지역 효과 · 뜻으로 정함
-Death Denied	거부된 죽음	dlc4|에오건 광기 기술 · 뜻으로 정함
-Voice of Hubris	오만의 목소리	dlc4|자이 광기 기술 · 지금 패치 Voice of Command = 지휘의 목소리와 맞춤
+Death Denied	거부된 죽음	dlc4|에오건 광기 능력 · 뜻으로 정함
+Voice of Hubris	오만의 목소리	dlc4|자이 광기 능력 · 지금 패치 Voice of Command = 지휘의 목소리와 맞춤
 Voice of Hysteria	광란의 목소리	dlc4|자이 광기 효과 · 뜻으로 정함
-Way of the Changer	설계자의 길	dlc4|우랄론 광기 기술 · 지금 패치 Changer of Ways = 변화의 설계자와 맞춤
+Way of the Changer	설계자의 길	dlc4|우랄론 광기 능력 · 지금 패치 Changer of Ways = 변화의 설계자와 맞춤
 Change the Way	길의 변화	dlc4|우랄론 효과 · 뜻으로 정함
 Unending Choir	끝없는 성가대	dlc4|함선 랜스 포대 이름 · 뜻으로 정함
 Blood for the Blood God!	피의 신께 피를!	dlc4|지금 패치 표기

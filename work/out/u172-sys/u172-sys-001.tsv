@@ -30,7 +30,7 @@
 30	후광 분출
 31	<i>이 {g|Encyclopedia:Ability}능력{/g}은 추가로 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Cost|0a082390814b4300b9478b8d05ebc933} 소모하며, 기적술사의 체력이 부족하면 사용할 수 없습니다.</i>\n기적술사가 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 방출하여 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안의 적에게 {g|f:25ad946b76504c7c9636bf090604b013}후광 성향{/g}에 따른 효과 중 하나를 무작위로 적용합니다.\n기적술사의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 높을수록 이 능력의 효과가 강해집니다.
 32	후광 분출: 저주
-33	기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 <b>4</b>가지 성향 중 하나를 띠며, 성향에 따라 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g} 시 발휘하는 효과가 결정됩니다.\n-<indent=5%>{g|f:a295984819cf4810941db2a426d06c78}작열{/g}</indent>\n-<indent=5%>{g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}</indent>\n-<indent=5%>{g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}</indent>\n-<indent=5%>{g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}</indent>\n{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용하면, {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향이 해당 능력의 계통에 맞는 성향으로 바뀝니다. 해당 계통에 맞는 성향이 없으면 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향은 {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}이 됩니다.
+33	기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 <b>4</b>가지 성향 중 하나를 띠며, 성향에 따라 {g|f:0a082390814b4300b9478b8d05ebc933}분출{/g} 시 발휘하는 효과가 결정됩니다.\n-<indent=5%>{g|f:a295984819cf4810941db2a426d06c78}작열{/g}</indent>\n-<indent=5%>{g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}</indent>\n-<indent=5%>{g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}</indent>\n-<indent=5%>{g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}</indent>\n{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용하면, {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향이 해당 능력의 계열에 맞는 성향으로 바뀝니다. 해당 계열에 맞는 성향이 없으면 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향은 {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}이 됩니다.
 34	후광 성향
 35	기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}은 항상 기적술사를 둘러싸며, {g|f:25ad946b76504c7c9636bf090604b013}후광 성향{/g}에 따라 아군과 적 모두에게 영향을 줍니다.\n{g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 기본 반경은 <b>1</b>칸이며, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 <b>1</b>, <b>5</b>, <b>15</b>에 도달할 때마다 +<b>1</b>칸 증가합니다.
 36	후광
@@ -44,7 +44,7 @@
 44	스텔라의 타고난 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}은 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}입니다.
 45	타고난 후광: 작열
 46	<u>({g|Encyclopedia:WarhammerWillpower}의지력{/g} / 3)</u>
-47	착용자가 {g|Encyclopedia:WarhammerStrength}근력{/g} +{uip|Bonus|416ad21144b64bf3aa23f813ac5ce97a}을 얻습니다.
+47	착용자의 {g|Encyclopedia:WarhammerStrength}근력{/g}이 +{uip|Bonus|416ad21144b64bf3aa23f813ac5ce97a} 증가합니다.
 48	내면의 힘
 49	<b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 기적술사의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}을 바꿀 수 없습니다.
 50	내면의 안정
@@ -71,7 +71,7 @@
 71	기적술사는 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 반경에 따라 다음 {g|Encyclopedia:Characteristic}능력치{/g}가 +{uip|Stat|c1165fb06760416685b67b09fb60056b} 증가합니다.\n-<indent=5%>반경이 <b>2</b>이면 {g|Encyclopedia:WarhammerToughness}강인함{/g}</indent>\n-<indent=5%>반경이 <b>3</b>이면 {g|Encyclopedia:WarhammerPerception}지각{/g}</indent>\n-<indent=5%>반경이 <b>4</b>이면 {g|Encyclopedia:WarhammerWillpower}의지력{/g}</indent>
 72	등불
 73	<u>(1 + {g|Encyclopedia:PsyRating}사이 등급{/g} / 2)</u>
-74	사이커가 공격형 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때, 해당 능력의 계통과 일치하는 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에 있으면 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +{uip|PR|c39c2620d35e4632afdf9b998ee8ca89} 높은 것으로 효과를 계산합니다. {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g} 성향의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서는 이 {g|Encyclopedia:Bonus}보너스{/g}가 −<b>1</b> 감소합니다.
+74	사이커가 공격형 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때, 해당 능력의 계열과 일치하는 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에 있으면 {g|Encyclopedia:PsyRating}사이 등급{/g}이 +{uip|PR|c39c2620d35e4632afdf9b998ee8ca89} 높은 것으로 효과를 계산합니다. {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g} 성향의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서는 이 {g|Encyclopedia:Bonus}보너스{/g}가 −<b>1</b> 감소합니다.
 75	공명하는 후광
 76	기적술사 자신을 제외한 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 대상이 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다, 그 대상이 아군이면 기적술사가 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}을, 적이면 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}를 사용합니다.
 77	메아리
@@ -279,7 +279,7 @@
 279	{g|Encyclopedia:AreaOfEffect}범위 공격{/g}이 광신도의 아군에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주지 않습니다.
 280	사슬 풀린 징벌 (강화 IV)
 281	사용자가 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g} +<b>30</b>을 얻습니다. 대상의 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|61998fd36b714968b58b4af0b8a9ac03} 회복시키고, {g|Encyclopedia:BleedingEffect}출혈{/g}, {g|Encyclopedia:BurningEffect}화상{/g}, {g|Encyclopedia:ToxinEffect}중독{/g}을 제거합니다.
-282	청종자의 연고
+282	청종자의 성유
 283	청종자의 의식에 따라 축성한 붕대와 기름입니다. 붕대를 감기 전에 상처에 기름을 바르고 신황제께 바치는 기도문을 읊으십시오.
 284	<u>(12 + {g|Encyclopedia:SkillMedicae}의술{/g} / 5)</u>
 285	{g|f:02bbec6a7773452290ef100df8b4e74b}설계자의 길{/g}이 활성화되어 있으면 우랄론은 {g|f:2bc161a3ab8f4377acfb7b317cc790d2}길의 변화{/g} +<b>9</b>중첩을 추가로 얻습니다.\n그렇지 않으면 파티가 모든 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 잃고, 우랄론이 잃은 원동력만큼 {g|Encyclopedia:HitPoints}체력{/g}을 회복합니다.\n! 전투당 1회만 사용할 수 있습니다.
@@ -390,7 +390,7 @@
 390	추방자의 두건
 391	주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +{uip|res|e8c39b5f9d9441faa1b41799f50b76c6}% 증가합니다.
 392	보스트로야의 격노
-393	<b>기본 방어구 속성</b>: {g|Encyclopedia:Resolve}결의{/g} +<b>3</b>, {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐 효율{/g} −<b>20</b>%.
+393	<b>방어구 기본 속성</b>: {g|Encyclopedia:Resolve}결의{/g}가 +<b>3</b> 증가하고 {g|Encyclopedia:DetailsOfTheCoverGlossary}엄폐 효율{/g}이 −<b>20</b>% 감소합니다.
 394	{g|Encyclopedia:Parry}막기{/g} 또는 {g|Encyclopedia:BlockChance}방패 막기{/g}에 성공하면 착용자가 {g|f:e5dbc7365859487ab4743cc95bcbe8c1}보스트로야의 격노{/g} 중첩을 얻어 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 증가합니다. 최대 <b>5</b>회 중첩됩니다.
 395	보스트로야 모자
 396	적이 착용자 주위 반경 <b>3칸</b> 안에 진입하면 적의 이동이 중단됩니다. 이어서 착용자가 {g|f:4955b43454f6488f82892e166c76c995}돌진{/g}으로 적을 공격하고 그 적의 {g|Encyclopedia:PriorityTarget}우선 표적{/g}이 됩니다.\n이 효과는 다른 유닛의 {g|Encyclopedia:Turn}턴{/g}에만 작동하며 {g|Encyclopedia:Round}라운드{/g}당 한 번만 발동합니다.
@@ -416,7 +416,7 @@
 416	<u>15 + (3 × {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급)</u>
 417	착용자가 부여하는 {g|Encyclopedia:BurningEffect}화상{/g} 단계가 +{uip|Burning|7399c4f9ce9b4a5d8e5e7fd5395e9f1c} 증가합니다. 착용자의 플레이머 공격과 부여한 모든 화상의 {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 +{uip|Pen|7399c4f9ce9b4a5d8e5e7fd5395e9f1c}% 증가합니다.
 418	<u>({g|Encyclopedia:SkillLoreWarp}지식(워프){/g} / 3)</u>
-419	<u>착용자가 보유한 바이오맨시 계통의 {g|Encyclopedia:Talent}재능{/g}과 능력 수</u>
+419	<u>착용자가 보유한 생체술 계열의 {g|Encyclopedia:Talent}재능{/g}과 능력 수</u>
 420	착용자가 데몬에게 주는 피해가 +{uip|Base|3ea576fc362643c6bad2aa2cfe575b64}% 증가하고, 데몬에게 받는 피해가 −{uip|Base|3ea576fc362643c6bad2aa2cfe575b64}% 감소합니다.\n착용자가 이단심문소의 수행원이면 데몬을 상대로 공격의 기본 피해와 {g|Encyclopedia:Deflection}피해 감소{/g}가 추가로 +{uip|Heinrix|3ea576fc362643c6bad2aa2cfe575b64} 증가합니다.
 421	<u>(9 + {g|Encyclopedia:SoulMarkCorruption}이단적{/g} 등급)</u>
 422	필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신자\n아군의 {g|Encyclopedia:HitPoints}체력{/g}이 회복될 때마다 착용자가 체력을 {uip|Heal|def5bfa5b1a947f6a1764029f06b58f1} 회복합니다.\n착용자의 체력이 회복될 때마다 전투 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}가 +9 증가합니다.

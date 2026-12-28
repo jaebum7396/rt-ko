@@ -7,10 +7,10 @@
 7	이 대상은 스스로 이동할 수 없으며 강제 이동에 면역입니다. 레일을 따라 다른 플랫폼으로 이동할 때만 위치가 바뀝니다.
 8	레일 위에서
 9	메타외과의가 쓰러진 서비터 <b>2</b>기를 {g|Encyclopedia:HitPoints}체력{/g} {uip|hp|03d55ee9697f4d398e09e2dfd3841b4c}% 상태로 되살립니다.
-10	갈바닉 자극
-11	이 대상은 이 효과를 <b>2</b>중첩 소모하여 {g|f:03d55ee9697f4d398e09e2dfd3841b4c}갈바닉 자극{/g}을 사용할 수 있습니다.
-12	갈바닉 충전
-13	이 대상은 매 {g|Encyclopedia:Turn}턴{/g} 시작 시와 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 받을 때마다 {g|f:457b87afe46a4e1c9903a617f94bdba9}갈바닉 충전{/g}을 +<b>1</b>중첩 얻습니다. {g|f:457b87afe46a4e1c9903a617f94bdba9}갈바닉 충전{/g}을 <b>2</b>중첩 소모하여 {g|f:03d55ee9697f4d398e09e2dfd3841b4c}갈바닉 자극{/g}을 사용할 수 있습니다.
+10	전류 자극
+11	이 대상은 이 효과를 <b>2</b>중첩 소모하여 {g|f:03d55ee9697f4d398e09e2dfd3841b4c}전류 자극{/g}을 사용할 수 있습니다.
+12	전류 충전
+13	이 대상은 매 {g|Encyclopedia:Turn}턴{/g} 시작 시와 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 받을 때마다 {g|f:457b87afe46a4e1c9903a617f94bdba9}전류 충전{/g}을 +<b>1</b>중첩 얻습니다. {g|f:457b87afe46a4e1c9903a617f94bdba9}전류 충전{/g}을 <b>2</b>중첩 소모하여 {g|f:03d55ee9697f4d398e09e2dfd3841b4c}전류 자극{/g}을 사용할 수 있습니다.
 14	물러서!
 15	이 대상의 {g|Encyclopedia:MovementPoints}이동력{/g}이 +<b>3</b>, {g|Encyclopedia:HitSequenceGlossary}명중률{/g}이 +<b>50</b>%, {g|Encyclopedia:ArmourPenetration}방어 관통{/g}이 +<b>20</b>% 증가합니다.
 16	전투 시작 시, 이 대상은 모든 적에게 {g|f:d68a3716797348e6baf140d509d65c58}위험 등급{/g}을 +<b>1</b>중첩 부여하고 적의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}을 −<b>200</b> 감소시킵니다.\n매 {g|Encyclopedia:Round}라운드{/g}에 이 대상에게 처음으로 {g|Encyclopedia:DamageGlossary}피해{/g}를 준 적은 위험 등급을 +<b>1</b>중첩 얻습니다. 매 라운드 종료 시, 이 대상에게서 가장 멀리 있는 적은 위험 등급을 +<b>1</b>중첩 얻습니다.
@@ -87,11 +87,11 @@
 87	강철의 공물
 88	데몬이 부여한 지속 피해 효과가 두 배의 피해를 줍니다.
 89	고통의 공물
-90	데몬은 적을 죽일 때마다 {g|f:a5439107077d4d54ba51dca5e74773d5}피에 취함{/g}을 +<b>1</b>중첩 얻습니다.\n{g|f:a5439107077d4d54ba51dca5e74773d5}피에 취함{/g}이 일정 중첩에 도달하면 데몬은 다음 효과를 얻습니다.\n-<indent=5%><b>2</b>중첩: {g|f:2651db33d60d4662b62cf7298ecd1b5a}불의 공물{/g}</indent>\n-<indent=5%><b>4</b>중첩: {g|f:319a0edce44e4d89a1f92fabc04b38dd}고통의 공물{/g}</indent>\n-<indent=5%><b>6</b>중첩: {g|f:51b91ebb5040401eb089d955768f71be}강철의 공물{/g}</indent>
+90	데몬은 적을 처치할 때마다 {g|f:a5439107077d4d54ba51dca5e74773d5}피에 취함{/g}을 +<b>1</b>중첩 얻습니다.\n{g|f:a5439107077d4d54ba51dca5e74773d5}피에 취함{/g}이 일정 중첩에 도달하면 데몬은 다음 효과를 얻습니다.\n-<indent=5%><b>2</b>중첩: {g|f:2651db33d60d4662b62cf7298ecd1b5a}불의 공물{/g}</indent>\n-<indent=5%><b>4</b>중첩: {g|f:319a0edce44e4d89a1f92fabc04b38dd}고통의 공물{/g}</indent>\n-<indent=5%><b>6</b>중첩: {g|f:51b91ebb5040401eb089d955768f71be}강철의 공물{/g}</indent>
 91	피의 갈증
 92	이 데몬은 <b>2</b>{g|Encyclopedia:Round}라운드{/g} 동안 지속되는 {g|Encyclopedia:BurningEffect}화상{/g} 구역을 만듭니다. 이 구역에 들어가거나 효과가 적용될 때 구역 안에 있는 대상은 {g|Encyclopedia:ArmourPenetration}방어 관통{/g} <b>20</b>%가 적용된 <u>(14~20)</u>의 {g|Encyclopedia:FireDamage}화염 피해{/g}를 받고, <b>3</b>라운드 동안 화상 (<b>6</b>) 상태가 됩니다.
 93	불의 공물
-94	이 대상은 공격 후에도 {g|Encyclopedia:MovementPoints}이동력{/g}을 사용할 수 있습니다. 한 {g|Encyclopedia:Turn}턴{/g}에 처음으로 함교 {g|Encyclopedia:CareerLeaderGlossary}장교{/g}를 죽이면 추가 공격을 얻고 이동력을 회복합니다.
+94	이 대상은 공격 후에도 {g|Encyclopedia:MovementPoints}이동력{/g}을 사용할 수 있습니다. 한 {g|Encyclopedia:Turn}턴{/g}에 처음으로 함교 {g|Encyclopedia:CareerLeaderGlossary}장교{/g}를 처치하면 추가 공격을 얻고 이동력을 회복합니다.
 95	집요한 사냥
 96	스텔라는 영구적으로 {g|f:53da287e9101424fa65b564370b6ea44}어둠 상태{/g}에 빠져 벗어날 수 없습니다.
 97	완전히 부서진 자
@@ -112,7 +112,7 @@
 112	피할 수 없는 운명
 113	전투 종료 시까지 범위 내에서 데몬이 아닌 모든 대상의 {g|Encyclopedia:WarhammerStrength}근력{/g}과 {g|Encyclopedia:WarhammerAgility}민첩{/g}이 −{uip|StatPenalty|0fd6606266b245d19127ff2bf44e0d52} 감소합니다. 이 대상들이 받는 피해도 +{uip|DamageBonus|0fd6606266b245d19127ff2bf44e0d52}% 증가합니다.
 114	데몬이 내린 쇠약
-115	대상은 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시 강제로 광기 기술을 사용합니다.
+115	대상은 다음 {g|Encyclopedia:Turn}턴{/g} 시작 시 강제로 광기 능력을 사용합니다.
 116	정신 고문
 117	전장에 있는 다른 모든 대상의 위치를 무작위로 뒤섞습니다.
 118	판 위의 한 수
@@ -255,7 +255,7 @@
 255	이 대상에게 내비게이터 능력이 {g|Encyclopedia:HitSequenceGlossary}명중{/g}할 때마다 다른 모든 적의 {g|f:446903e36b11420e8c9b19d8f7c5f226}물감층{/g} 효과가 −<b>1</b>중첩 제거되고, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 +<b>3</b> 증가합니다.\n이 대상이 죽으면 다른 모든 적의 {g|f:446903e36b11420e8c9b19d8f7c5f226}물감층{/g} 중첩이 전부 제거됩니다.
 256	겹겹이 쌓인 물감
 257	서로 다른 두 공격자가 이 대상에게 공격을 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 다른 모든 적의 {g|f:446903e36b11420e8c9b19d8f7c5f226}물감층{/g} 효과가 −<b>1</b>중첩 제거되고, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 +<b>3</b> 증가합니다.\n효과가 발동하면 공격자 집계가 초기화됩니다.
-258	카시아는 {g|f:be5daea42edd4452a7e306ef3bcdc116}그저 내비게이터일 뿐{/g} 광기 {g|Encyclopedia:Ability}기술{/g}의 효과를 받으며, 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 바라보는 방향으로 {g|f:b932b545f5d8460ab562b0003294e775}눈꺼풀 없는 응시{/g}를 사용합니다.
+258	카시아는 {g|f:be5daea42edd4452a7e306ef3bcdc116}그저 내비게이터일 뿐{/g} 광기 {g|Encyclopedia:Ability}능력{/g}의 효과를 받으며, 자신의 매 {g|Encyclopedia:Turn}턴{/g} 시작 시 바라보는 방향으로 {g|f:b932b545f5d8460ab562b0003294e775}눈꺼풀 없는 응시{/g}를 사용합니다.
 259	통제 불능의 시선
 260	{g|Encyclopedia:VeilThickness}베일 손상{/g}이 <b>20</b>일 때 이 대상에게 {g|Encyclopedia:DamageGlossary}피해{/g}를 주면 데몬이 소환됩니다.
 261	베일의 균열
@@ -396,7 +396,7 @@
 396	유탄 발사기의 사거리가 +<b>4</b> 증가합니다.\n유탄 발사기로 발사한 수류탄의 기본 피해가 +<b>4</b> 증가합니다.
 397	달아오른 탄약
 398	<u>(2 × {g|Encyclopedia:PsyRating}사이 등급{/g})</u>
-399	사용자가 적을 죽일 때마다 전투 종료 시까지 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 +{uip|BonusWS|4638b9112ea241a5a600d31729e4456f} 증가합니다. 중첩됩니다.
+399	사용자가 적을 처치할 때마다 전투 종료 시까지 {g|Encyclopedia:WarhammerWeaponSkill}근접술{/g}이 +{uip|BonusWS|4638b9112ea241a5a600d31729e4456f} 증가합니다. 중첩됩니다.
 400	타오르는 분노
 401	다른 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} 무기와 함께 장비하면 사용자의 근접 {g|Encyclopedia:BlockChance}방패 막기 확률{/g}이 +<b>10</b>% 증가합니다. 다른 무기가 타격 무기라면 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배가 됩니다.\n이 효과에서 방패는 근접 무기로 간주하지 않습니다.
 402	왼주먹
@@ -412,7 +412,7 @@
 412	최후의 일격
 413	착용자가 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿음{/g} 상태이며 기적술사가 아니라면, 이 무기의 공격은 {g|Encyclopedia:DodgeGlossary}회피{/g}하거나 {g|Encyclopedia:Parry}막기{/g}로 저지할 수 없습니다.
 414	<u>사용자의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 50%</u>
-415	사용자의 {g|Encyclopedia:HitPoints}체력{/g}이 {uip|Treshold|cde71d9efb2b4cb0bfc58a9b517db7b7} 미만이면 이 무기로 공격할 때 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b> 감소합니다.\n필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자:\n사용자가 제노스나 데몬을 죽이면 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 추가 공격을 얻습니다.
+415	사용자의 {g|Encyclopedia:HitPoints}체력{/g}이 {uip|Treshold|cde71d9efb2b4cb0bfc58a9b517db7b7} 미만이면 이 무기로 공격할 때 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b> 감소합니다.\n필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자:\n사용자가 제노스나 데몬을 처치하면 자신의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 추가 공격을 얻습니다.
 416	황제의 주먹
 417	<u>전투 중 {g|Encyclopedia:BurningEffect}화상{/g} 상태인 대상 수(사용자 제외)</u>
 418	이 무기의 공격은 대상에게 {g|Encyclopedia:BurningEffect}화상{/g} (<b>9</b>)을 부여합니다.\n필요 조건: {g|Encyclopedia:SoulMarkCorruption}이단적{/g} — 광신자:\n대신 사용자는 전투 시작 시 {g|f:bfd16b48acff48a3a8a5b7b8a7d4df0e}영원한 불꽃{/g} 효과를 얻고, 자신의 매 {g|Encyclopedia:Turn}턴{/g} 종료 시 {g|Encyclopedia:HitPoints}체력{/g}을 {uip|Heal|326c8da3c7d54defa0c2782a7df8343e} 회복합니다.
@@ -435,9 +435,9 @@
 435	사용자가 저주받은 자들의 행렬에 있는 동안, 이 무기는 두 배의 피해를 줍니다.
 436	{g|f:89a5e9b5b3474ca983f281080df591fb}플라스마 과충전 (범위 공격){/g}이나 {g|f:82803da5f76946629b952a337b143294}플라스마 과충전 (추가 피해){/g}의 사격마다 {g|f:2a5d173c50af4cfd86eb00b12848b450}플라스마 폭발{/g}이 발동합니다.\n{g|f:2a5d173c50af4cfd86eb00b12848b450}플라스마 폭발{/g}은 사용자 주변 반경 <b>3칸</b> 내 모든 유닛에게 {g|Encyclopedia:HitSequenceGlossary}명중{/g}합니다. 명중당한 다른 모든 유닛은 폭발로 받는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>50</b>% 증가합니다. 사용자가 받는 폭발 피해는 −<b>50</b>% 감소합니다.
 437	"바알의 태양" 아스타르테스 플라스마 피스톨
-438	<i>{g|Encyclopedia:Devastating}파괴적{/g} (<b>9</b>)</i>: 매 {g|Encyclopedia:Turn}턴{/g}에 처음 사용하는 공격형 내비게이터 능력은 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 발생하지 않으며, {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다. 같은 턴에 해당 능력을 두 번째로 사용하거나 다른 공격형 내비게이터 능력을 사용하면 모든 대상에게 +<b>9</b>의 추가 피해를 주고, 내비게이터에게도 <b>9</b>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.\n<i>{g|Encyclopedia:Infusing}주입{/g} (<b>9</b>)</i>: 내비게이터 능력의 대상이 된 아군은 내비게이터의 다음 턴 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 +<b>9</b> {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 보너스는 중첩되며, 중첩될 때마다 지속 시간이 내비게이터의 다음 턴까지 연장됩니다.\n<i>{g|Encyclopedia:Castigating}징벌{/g} (<b>9</b>)</i>: 내비게이터 능력의 대상이 된 적은 내비게이터의 다음 턴 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −<b>9</b> 불이익을 받습니다. 이 불이익은 중첩되며, 중첩될 때마다 지속 시간이 내비게이터의 다음 턴까지 연장됩니다.
+438	<i>{g|Encyclopedia:Devastating}파괴적{/g} (<b>9</b>)</i>: 매 {g|Encyclopedia:Turn}턴{/g} 처음 사용하는 공격형 내비게이터 능력은 {g|Encyclopedia:Cooldown}재사용 대기시간{/g}이 적용되지 않으며 {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않습니다. 같은 턴에 이 능력을 두 번째로 사용하거나 다른 공격형 내비게이터 능력을 사용하면 모든 대상에게 +<b>9</b>의 추가 피해를 주고, 내비게이터에게도 <b>9</b>의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 줍니다.\n<i>{g|Encyclopedia:Infusing}주입{/g} (<b>9</b>)</i>: 내비게이터 능력의 대상이 된 아군은 내비게이터의 다음 턴 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 +<b>9</b> {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다. 이 보너스는 중첩되며, 중첩될 때마다 지속 시간이 내비게이터의 다음 턴까지 연장됩니다.\n<i>{g|Encyclopedia:Castigating}징벌{/g} (<b>9</b>)</i>: 내비게이터 능력의 대상이 된 적은 내비게이터의 다음 턴 종료 시까지 모든 {g|Encyclopedia:Characteristic}능력치{/g}에 −<b>9</b> 불이익을 받습니다. 이 불이익은 중첩되며, 중첩될 때마다 지속 시간이 내비게이터의 다음 턴까지 연장됩니다.
 439	뒤틀린 길의 지팡이
-440	이 지팡이(위력 수준 <b>20</b>)의 사용자는 <b>죽음의 환영</b> 능력을 얻습니다. 이 능력의 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}과 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g} 버전도 사용할 수 있습니다. 위력 수준은 이 능력의 피해에 영향을 줍니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +<b>20</b>.</indent>\n<indent=5%>{g|Encyclopedia:WarhammerFellowship}친화력{/g} +<b>10</b>.</indent>
+440	이 지팡이(위력 수준 <b>20</b>)의 사용자는 <b>죽음의 환영</b> 능력을 얻습니다. 이 능력은 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}과 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g}으로도 사용할 수 있습니다. 위력 수준은 이 능력의 피해에 영향을 줍니다.\n<indent=5%>{g|Encyclopedia:WarhammerWillpower}의지력{/g} +<b>20</b>.</indent>\n<indent=5%>{g|Encyclopedia:WarhammerFellowship}친화력{/g} +<b>10</b>.</indent>
 441	이 효과의 중첩마다 제국의 위세로 하는 공격의 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>2</b>, {g|Encyclopedia:CritChancesAndCritDamageGlossary}치명타 피해{/g}가 +<b>5</b>% 증가합니다.
 442	제국의 선물
 443	이 검으로 {g|Encyclopedia:HitSequenceGlossary}명중{/g}시킬 때마다 사용자는 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 동안 {g|f:4c6ab510301f423fa5f19803be5428f3}제국의 선물{/g}을 +<b>1</b>중첩 얻습니다. 새로 중첩될 때마다 모든 중첩의 지속 시간이 갱신됩니다. 최대 <b>5</b>회 중첩됩니다.\n필요 조건: {g|Encyclopedia:SoulMarkFaith}교조적{/g} — 광신자:\n사용자의 {g|f:4c6ab510301f423fa5f19803be5428f3}제국의 선물{/g}이 <b>5</b>중첩인 동안, 이 검의 모든 공격이 주는 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>100</b>% 증가하고, 대상 주변 반경 <b>2칸</b> 내의 다른 모든 제노스와 데몬은 대상이 받은 피해의 <b>10</b>%만큼 {g|Encyclopedia:FireDamage}화염 피해{/g}를 받습니다. 이 화염 피해는 {g|Encyclopedia:WarhammerArmourGlossary}방어도{/g}와 {g|Encyclopedia:Deflection}피해 감소{/g}를 무시합니다.

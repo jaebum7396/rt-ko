@@ -19,7 +19,7 @@
 19	착용자의 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}일 때, 착용자를 제외하고 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 대상은 페릴 오브 더 워프로 받는 피해가 두 배로 증가하며, 그 효과에 대한 판정에 성공해도 다시 굴려야 합니다.
 20	절망의 반지
 21	<u>({g|Encyclopedia:SkillLoreImperium}지식(제국){/g} / 2)</u>
-22	착용자가 장비한 방어구는 방어도와 {g|Encyclopedia:Deflection}피해 감소{/g}를 제공하지 않습니다. 착용자는 +{uip|Armour|51121d6d4ceb464db5f4a69cc9d92679}% 방어도를 얻습니다.
+22	착용자가 장비한 방어구는 방어도와 {g|Encyclopedia:Deflection}피해 감소{/g}를 제공하지 않습니다. 착용자의 방어도가 +{uip|Armour|51121d6d4ceb464db5f4a69cc9d92679}% 증가합니다.
 23	<u>15 + (5 × {g|Encyclopedia:SoulMarkFaith}교조적{/g} 단계)</u>
 24	착용자는 중화기로 주는 피해가 +{uip|Damage|dd3999d764154173bb18fe11636bee1a}% 증가하고, 중화기 {g|Encyclopedia:Reload}재장전{/g}에 드는 {g|Encyclopedia:ActionPoints}행동력{/g}이 −<b>1</b> 감소합니다.
 25	착용자가 적에게 피해를 주지 않은 동안에는 {g|Encyclopedia:Turn}턴{/g} 시작 시 {g|Encyclopedia:MovementPoints}이동력{/g}을 +<b>10</b> 얻고, {g|Encyclopedia:AttackOfOpportunityFullGlossary}기회 공격{/g}을 무시하며, 위협 지역을 통과할 때 추가 이동력을 소모하지 않습니다.
@@ -38,7 +38,7 @@
 38	{g|f:eee557ad43424730967029f9b661ef1e}오만의 목소리{/g}가 활성화된 동안, {g|f:9c78e44bf8ff44a9afff8370c673c9ad}지휘의 목소리{/g}를 사용할 때마다 자이는 <b>2</b>{g|Encyclopedia:Round}라운드{/g} 동안 추가로 {g|Encyclopedia:WarhammerFellowship}친화력{/g} +<b>10</b>과 {g|Encyclopedia:WarhammerBallisticSkill}사격술{/g} +<b>10</b>을 얻습니다.
 39	감언의 반지
 40	착용자가 적에게 {g|Encyclopedia:ShockDamage}감전 피해{/g}를 줄 때마다 착용자가 주는 감전 {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>10</b>% 증가합니다. 최대 3회 중첩됩니다.
-41	갈바닉 요법의 반지
+41	전류 요법의 반지
 42	착용자를 {g|Encyclopedia:PriorityTarget}우선 표적{/g}으로 삼은 적 하나당 착용자는 모든 능력치에 +<b>3</b> {g|Encyclopedia:Bonus}보너스{/g}를 얻습니다.
 43	불굴의 기도문
 44	이 사이커가 다음에 사용하는 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}은 {g|Encyclopedia:PsychicPhenomena}사이킥 현상{/g}이나 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}를 일으키지 않습니다.
@@ -46,10 +46,10 @@
 46	전투당 1회 {g|f:da03f19745d448b5a7c8e4d33a283f37}멜타 작열 사격{/g}을 발사할 수 있는 경이로운 반지형 소형 무기입니다. 이 공격은 방어도와 피해 감소를 무시합니다.
 47	캐릭터의 설득이 +10 증가합니다.
 48	"기적술사의 말이 옳소. 우리가 관여해서는 안 되오."
-49	"신황제께서 양 떼에게 내리시는 시련에는 반드시 뜻이 있습니다. 그분의 뜻이 이루어지는 것을 막지 마십시오. 이 일이 백성들의 영혼을 성장시킬 비옥한 토양이 되게 하십시오. 저는 그분의 이름으로 신앙과 의로운 행실이 풍성한 결실을 맺도록 기도하겠습니다."
+49	"신황제께서 양 떼에게 내리시는 시련에는 반드시 뜻이 있습니다. 그분의 뜻이 이루어지는 것을 막지 마십시오. 이 일이 신민들의 영혼을 성장시킬 비옥한 토양이 되게 하십시오. 저는 그분의 이름으로 신앙과 의로운 행실이 풍성한 결실을 맺도록 기도하겠습니다."
 50	"그렇다면 그분의 섭리가 온전히 이루어지기를 기도합시다."
 51	"스텔라의 말에 동의하오. 내 보호령에서 이단에 대한 답은 오직 불뿐이오."
-52	"베르나르트 님은 정신이 흐려지는 것은 신앙이 흔들리는 징조라고 늘 말씀하셨습니다. 수호자 {name}, 백성들이 이단의 유혹에 빠지지 않게 하십시오. 이단에 물든 자들을 축복받은 정화의 불길로 치유하십시오. 그들의 죽음이 의심하는 자들에게 참된 길을 보여 줄 것입니다."
+52	"베르나르트 님은 정신이 흐려지는 것은 신앙이 흔들리는 징조라고 늘 말씀하셨습니다. 수호자 {name}, 신민들이 이단의 유혹에 빠지지 않게 하십시오. 이단에 물든 자들을 축복받은 정화의 불길로 치유하십시오. 그들의 죽음이 의심하는 자들에게 참된 길을 보여 줄 것입니다."
 53	"무심한 자들은 맹렬히 타오르는 불길에서 질책을 듣고, 흔들리는 자들은 이단자들의 비명에 두려움을 느끼며, 불타는 육신의 열기는 의로운 자들의 얼굴에 흐르는 눈물을 말릴 것입니다."
 54	"기적술사의 계시를 말피아인들에게 설명하시오."
 55	"필로피메네스의 추종자들은 교만에 눈이 멀었고, 마음에는 시기심이 가득합니다. 그분께서 오직 합당한 자에게만 신성한 은사를 내리신다는 것을 모르는 것입니까? 이 다툼은 불청객들에게 불길한 징조입니다. 그들의 신앙은 약합니다. 공역의 가장 외진 곳으로 가 그분의 말씀을 전해야 합니다. 그래야만 영혼의 순결을 되찾을 수 있습니다."
@@ -63,7 +63,7 @@
 63	"그분의 빛을 담은 연약한 그릇에 권력을 맡기는 것은 무모합니다. 에클레시아키가 빈틈없이 감독하지 않으면 맑은 목소리는 추종자들을 파멸로 이끌고 큰 혼란을 일으킬 수 있습니다. 교단의 사제들에게 넘기십시오. 그들은 새로 발견한 기적을 지혜롭게 활용할 지식을 갖추고 있습니다."
 64	"현명한 결정입니다, 수호자 {name}. 그분의 은총을 경솔하게 낭비해서는 안 됩니다."
 65	"스텔라의 말이 옳소. 이단심문소는 그분의 뜻을 집행하고 있으니, 우리도 따라야 하오."
-66	"그분 앞에서 회개할 기회를 거부해서는 안 됩니다. 이것이 그분의 은총을 뜻한다는 것을 모르시겠습니까? 백성들은 죄를 고백하고 용서를 구하는 기도를 올려야 합니다."
+66	"그분 앞에서 회개할 기회를 거부해서는 안 됩니다. 이것이 그분의 은총을 뜻한다는 것을 모르시겠습니까? 신민들은 죄를 고백하고 용서를 구하는 기도를 올려야 합니다."
 67	"의로운 삶의 길은 험난하지만, 황금 옥좌 아래로 이어지는 길은 그뿐입니다."
 68	"기적술사의 말을 들었을 것이오. 표식이 새겨진 자들에게 화형을 선고하오."
 69	"전에도 이런 일을 본 적이 있습니다. 공역의 어느 행성에서 기이한 표식이 새겨진 노동자들이 발견되었습니다. 행성 총독은 오랜 조사를 벌이기로 했습니다. 총독의 사냥개들이 악의 근원을 추적하는 사이 반란이 일어났습니다. 이단 교단이 행성을 죄악의 심연으로 몰아넣을 뻔했습니다. 때로 이단은 풀어야 할 수수께끼가 아니라 행동하라는 부름입니다. 더 늦기 전에 악인들의 머리 위로 불을 쏟아부으십시오."
@@ -127,7 +127,7 @@
 127	서보 커터가 사격하여 <b>1</b>라운드 동안 대상의 무기 하나를 비활성화하고 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}을 감소시킵니다.
 128	서보 모터 아나테마 편대
 129	심우주 오거 배열
-130	공허선 무기에 조준 데이터를 제공하여 명중률 <b>85</b>%와 치명타 확률 <b>10</b>%를 부여합니다.\n{g|Encyclopedia:LanceWeaponSpace}랜스 무기{/g}나 {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}으로 공격하면 <b>65</b>% 확률로 추가 사격을 얻습니다.
+130	공허선 무기에 조준 정보를 제공하여 명중률 <b>85</b>%와 치명타 확률 <b>10</b>%를 부여합니다.\n{g|Encyclopedia:LanceWeaponSpace}랜스 무기{/g}나 {g|Encyclopedia:MacroCannonsSpace}매크로 캐논{/g}으로 공격하면 <b>65</b>% 확률로 추가 사격을 얻습니다.
 131	이 함선은 턴 시작 시 {g|f:ed4b6b9fdd574738aea94e37d35f5061}"끝없는 성가대" 랜스 포대{/g}로 인한 직접 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 받고, 이 효과는 제거됩니다.\n이 효과가 발동하기 전에 이 함선에 공격이 명중할 때마다 효과의 피해가 기본 피해의 +<b>50</b>%만큼 증가합니다.
 132	잔향
 133	{g|Encyclopedia:DirectHitSpace}직격{/g}하면 대상에게 {g|f:80cf425b5ab24bdcb93a49b27d1543c5}잔향{/g}을 부여합니다. 대상의 다음 턴 시작 시 잔향이 발동하여 <u>(15~25)</u>의 직접 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 주고 제거됩니다.\n효과가 발동하기 전에 공격이 명중할 때마다 잔향의 피해가 기본 피해의 +<b>50</b>%만큼 증가합니다. 최대 <b>5</b>회 중첩됩니다.
@@ -135,11 +135,11 @@
 135	"두 번째 태양" 랜스 포대
 136	좁은 {g|Encyclopedia:FiringArcSpace}사격각{/g} 안에서 선택한 적에게 <u>(50~60)</u>의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 주는 장거리 {g|Encyclopedia:LanceWeaponSpace}랜스 무장{/g}입니다.\n{g|Encyclopedia:FlagshipSpace}기함{/g}의 턴 종료 시 이 무기는 재장전한 뒤 사격각 내에서 무작위로 선택한 대상을 다시 사격합니다.
 137	벨라칸 패턴 보이드 실드
-138	겔러 필드가 공격에 적응하여 모든 실드 구역의 최대 방호력이 +<b>20</b>% 증가합니다.
+138	겔러 필드가 공격에 적응하여 모든 보호막 구역의 최대 보호막 강도가 +<b>20</b>% 증가합니다.
 139	역장 적응
-140	각 구역에 <b>100</b>의 방호력을 제공합니다.\n{g|Encyclopedia:FlagshipSpace}기함{/g}이 공격받을 때마다 <b>3</b>라운드 동안 모든 구역의 최대 실드 강도가 +<b>20</b>% 증가합니다.
+140	각 구역에 <b>100</b>의 보호막을 제공합니다.\n{g|Encyclopedia:FlagshipSpace}기함{/g}이 공격받을 때마다 <b>3</b>라운드 동안 모든 구역의 최대 보호막 강도가 +<b>20</b>% 증가합니다.
 141	스티기스 패턴 멜타 어뢰 발사관
-142	멜타 탄두를 탑재한 어뢰를 일제 사격합니다. 각 어뢰는 {g|Encyclopedia:DirectHitSpace}직격{/g} 시 <b>32</b>의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 주며, 빗나가면 근접 신관으로 폭발하여 1칸 범위에 <b>21</b>의 피해를 줍니다.\n이 어뢰는 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}과 명중률이 더 높습니다.
+142	멜타 탄두를 탑재한 어뢰를 일제 사격합니다. 각 어뢰는 {g|Encyclopedia:DirectHitSpace}직격{/g}하면 <b>32</b>의 {g|Encyclopedia:SpaceBattleDamageGlossary}피해{/g}를 주고, 빗나가면 근접 신관으로 폭발하여 1칸 범위에 <b>21</b>의 피해를 줍니다.\n이 어뢰는 {g|Encyclopedia:ManoeuvrabilitySpace}기동성{/g}과 명중률이 더 높습니다.
 143	일제 사격 후 {g|Encyclopedia:TorpedoLaunchersSpace}어뢰 발사관{/g}을 재충전하고 있습니다. 다음 턴 시작 시 어뢰가 보충되지 않으며, 어뢰 발사관을 사용하는 능력을 사용할 수 없습니다.
 144	어뢰 발사관 재장전 중
 145	이 함선은 버려진 함선을 나포하기 위해 직선으로 비행합니다.
@@ -161,8 +161,8 @@
 161	유탄 발사기 재장전
 162	유탄 발사기는 특수한 무기입니다. 자체 탄창 없이 사용자의 빠른 사용 슬롯에 장착한 수류탄을 발사합니다. 수류탄은 여전히 손으로 던질 수 있지만, 유탄 발사기를 쓰면 더 멀리 날릴 수 있으며 효과가 강화되기도 합니다.\n{g|Encyclopedia:DamageGlossary}피해{/g}와 {g|Encyclopedia:ArmourPenetration}방어 관통{/g}은 유탄 발사기 자체가 아니라 발사하는 수류탄에 따라 결정됩니다.\n수류탄에 영향을 주는 모든 {g|Encyclopedia:Talent}재능{/g}과 효과는 유탄 발사기로 발사할 때도 적용되지만, {g|Encyclopedia:ActionPoints}행동력{/g} 비용을 바꾸는 효과는 적용되지 않습니다.\n수류탄은 빠른 사용 슬롯 중 수류탄이 있는 첫 번째 슬롯부터 슬롯 순서대로 발사됩니다.
 163	유탄 발사기
-164	광기 기술
-165	일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g} 기준치 아래로 떨어지면 캐릭터들이 특별한 광기 {g|Encyclopedia:Ability}기술{/g}을 사용할 수 있습니다.\n사람마다 마음이 다르듯 광기 기술도 저마다 다릅니다. 각 캐릭터는 저마다 다른 갈등과 {g|Encyclopedia:Traumas}중상{/g}을 겪어 왔기에, 오직 자신만 사용할 수 있는 고유 능력을 얻습니다. 용병은 이 능력을 얻지 못합니다.\n각 캐릭터는 전투당 1회만 광기 기술을 사용할 수 있습니다. 광기 기술을 사용한 뒤에도 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}이나 필사의 결단을 사용할 수 있으며, 광기 기술 사용 자체는 원동력에 영향을 주지 않습니다.\n광기 기술은 전세를 유리하게 {g|Encyclopedia:Turn}뒤집을{/g} 만큼 강력하지만 반드시 대가가 따릅니다. 사용할지, 언제 사용할지 신중히 결정하십시오.
+164	광기 능력
+165	일행의 {g|Encyclopedia:MomentumWithDetailsGlossary}원동력{/g}이 {g|Encyclopedia:DesperateMeasure}필사의 결단{/g} 기준치 아래로 떨어지면 캐릭터들이 특별한 광기 {g|Encyclopedia:Ability}능력{/g}을 사용할 수 있습니다.\n사람마다 마음이 다르듯 광기 능력도 저마다 다릅니다. 각 캐릭터는 저마다 다른 갈등과 {g|Encyclopedia:Traumas}중상{/g}을 겪어 왔기에, 오직 자신만 사용할 수 있는 고유 능력을 얻습니다. 용병은 이 능력을 얻지 못합니다.\n각 캐릭터는 전투당 1회만 광기 능력을 사용할 수 있습니다. 광기 능력을 사용한 뒤에도 {g|Encyclopedia:HeroicAct}영웅적 행동{/g}이나 필사의 결단을 사용할 수 있으며, 광기 능력 사용 자체는 원동력에 영향을 주지 않습니다.\n광기 능력은 전세를 유리하게 {g|Encyclopedia:Turn}뒤집을{/g} 만큼 강력하지만 반드시 대가가 따릅니다. 사용할지, 언제 사용할지 신중히 결정하십시오.
 166	기적술사는 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 힘을 {g|f:0a082390814b4300b9478b8d05ebc933}후광 분출: 축복{/g}과 {g|f:8340e5103ce546308c4c3ec60126a2a2}후광 분출: 저주{/g}라는 두 가지 방식으로 발산할 수 있습니다.\n둘 다 {g|Encyclopedia:ActionPoints}행동력{/g} 비용은 <b>0</b>이며, 기적술사 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 소모합니다. 어느 쪽을 사용하든 양쪽 모두 재사용 대기시간이 적용됩니다. 효과는 현재 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}의 성향인 {g|f:a295984819cf4810941db2a426d06c78}작열{/g}, {g|f:ee88a32e9c8b435bbbb59a13d6661d00}정화{/g}, {g|f:3a62b115027b40ea952f5d4289dbf10c}예언{/g}, {g|f:d61cd0eca2654a31a6188e74594a313e}왜곡{/g}에 따라 달라집니다. 각 후광 분출은 해당 성향에 연결된 두 효과 중 하나를 무작위로 일으키며, 기적술사의 {g|Encyclopedia:PsyRating}사이 등급{/g}이 높을수록 위력이 증가합니다.\n<b>축복</b>은 {g|f:395fe5b2fb2240759daa7c84cbcc753c}후광에 닿은{/g} 아군에게만 영향을 줍니다. 무기 공격에 {g|Encyclopedia:FireDamage}화염 피해{/g}를 추가하거나 화염으로부터 보호하고, 피해 감소나 반격을 부여하며, 실패한 {g|Encyclopedia:Test}판정{/g}을 한 번 더 시도하거나 {g|Encyclopedia:Lethality}치명적인{/g} 피해를 견디게 하고, 능력치나 {g|Encyclopedia:MovementPoints}이동력{/g}을 증가시킵니다.\n<b>저주</b>는 후광에 닿은 적에게만 영향을 줍니다. 화염, 직접, 정신 또는 {g|Encyclopedia:WarpDamage}워프 피해{/g}를 주거나, {g|Encyclopedia:ResistanceTest}저항 판정{/g}에 실패하면 {g|Encyclopedia:BlindedEffect}실명{/g}, 당혹, 비틀거림 상태가 되거나 기적술사에게서 도망치게 합니다.
 167	기적술사의 능력
 168	{g|f:08082ac19aad440e846d629c2e05bc92}기적술사{/g}는 특별한 배경입니다. 신황제의 뜻을 전하는 살아 있는 매개체로, {g|Encyclopedia:VeilThickness}베일 손상{/g}이 커질수록 넓어지는 사이킥 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g}에 둘러싸여 있습니다.\n아군이든 적이든 {g|f:51ce592ee4bb4ee9841625b85e70bd68}후광{/g} 안에서 {g|Encyclopedia:PsykerPowersGlossary}사이킥 능력{/g}을 사용할 때마다 후광의 형태와 {g|f:25ad946b76504c7c9636bf090604b013}성향{/g}이 바뀝니다. {g|f:c00ac521d3804e03b9e97c108e572c79}후광 분출{/g}은 자신의 {g|Encyclopedia:HitPoints}체력{/g}을 대가로 그 힘을 아군을 위한 축복이나 주변 {g|Encyclopedia:SoulMarkCorruption}이단자{/g}를 향한 징벌로 {g|Encyclopedia:Turn}바꿉니다{/g}.\n기적술사의 많은 {g|Encyclopedia:Ability}능력{/g}은 {g|Encyclopedia:PsyRating}사이 등급{/g}과 핵심 {g|Encyclopedia:Characteristic}능력치{/g}인 {g|Encyclopedia:WarhammerWillpower}의지력{/g}에 비례하여 강화됩니다.\n이 은사에는 위험도 따릅니다. 사이킥 능력을 사용할 때마다 {g|Encyclopedia:PerilsOfWarp}페릴 오브 더 워프{/g}가 발생할 수 있습니다.
@@ -215,14 +215,14 @@
 215	광란의 목소리
 216	"불멸자시여, 당신의 뜻으로 저를 이끄소서! 저를 당신의 적을 쓰러뜨릴 칼날로 만드소서!"
 217	<u>(키벨라의 {g|Encyclopedia:MaxWounds}최대 체력{/g}의 5%)</u> (최소 1)
-218	키벨라의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 무작위 적 <b>3</b>명에게 키벨라의 {g|f:d700cb52455249ffa88e2d39c4c31ec1}망자{/g} 표식이 부여되며, 키벨라와 표식이 부여된 각 적 사이의 모든 칸이 피의 거미줄로 덮입니다. 키벨라는 피의 거미줄로 덮인 칸을 이동할 때 {g|Encyclopedia:MovementPoints}이동력{/g}을 소모하지 않고 턴 종료 시까지 {g|f:13aa823ba0d647689add221205b7a0f6}불멸{/g} 1중첩을 얻지만, {uip|Damage|08fdd4b49f5941a7bc446e659af94149}의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다.\n키벨라가 표식이 부여된 적을 죽이면 {g|f:13aa823ba0d647689add221205b7a0f6}불멸{/g}이 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 더 유지되지만, 다른 모든 {g|f:d700cb52455249ffa88e2d39c4c31ec1}망자{/g} 표식과 피의 거미줄은 제거됩니다.
+218	키벨라의 {g|Encyclopedia:Turn}턴{/g} 종료 시까지 무작위 적 <b>3</b>명에게 키벨라의 {g|f:d700cb52455249ffa88e2d39c4c31ec1}망자{/g} 표식이 부여되며, 키벨라와 표식이 부여된 각 적 사이의 모든 칸이 피의 거미줄로 덮입니다. 키벨라는 피의 거미줄로 덮인 칸을 이동할 때 {g|Encyclopedia:MovementPoints}이동력{/g}을 소모하지 않고 턴 종료 시까지 {g|f:13aa823ba0d647689add221205b7a0f6}불멸{/g} 1중첩을 얻지만, {uip|Damage|08fdd4b49f5941a7bc446e659af94149}의 {g|Encyclopedia:DirectDamage}직접 피해{/g}를 받습니다.\n키벨라가 표식이 부여된 적을 처치하면 {g|f:13aa823ba0d647689add221205b7a0f6}불멸{/g}이 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 더 유지되지만, 다른 모든 {g|f:d700cb52455249ffa88e2d39c4c31ec1}망자{/g} 표식과 피의 거미줄은 제거됩니다.
 219	불멸 혹은 망자
 220	"그분의 뜻을 이루었습니다."
-221	키벨라가 이 적에게 죽음의 표식을 남겼습니다. 키벨라가 이 적을 죽이면 {g|f:13aa823ba0d647689add221205b7a0f6}불멸{/g}이 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 더 유지되지만, 다른 모든 표식과 피의 거미줄은 제거됩니다.
+221	키벨라가 이 적에게 죽음의 표식을 남겼습니다. 키벨라가 이 적을 처치하면 {g|f:13aa823ba0d647689add221205b7a0f6}불멸{/g}이 <b>1</b>{g|Encyclopedia:Round}라운드{/g} 더 유지되지만, 다른 모든 표식과 피의 거미줄은 제거됩니다.
 222	망자
 223	이 효과가 중첩될 때마다 키벨라의 {g|Encyclopedia:MeleeAttacksGlossary}근접{/g} {g|Encyclopedia:DamageGlossary}피해{/g}가 +<b>5</b>% 증가합니다. {g|f:d700cb52455249ffa88e2d39c4c31ec1}망자{/g} 표식이 있는 대상에게는 이 {g|Encyclopedia:Bonus}보너스{/g}가 두 배로 적용됩니다.
 224	불멸
-225	첫 대상을 죽여도 {g|f:08fdd4b49f5941a7bc446e659af94149}불멸 혹은 망자{/g}가 끝나지 않습니다. 대신 새로운 적 <b>3</b>명을 대상으로 지정합니다.
+225	첫 대상을 처치해도 {g|f:08fdd4b49f5941a7bc446e659af94149}불멸 혹은 망자{/g}가 끝나지 않습니다. 대신 새로운 적 <b>3</b>명을 대상으로 지정합니다.
 226	실잣는 자의 발걸음
 227	"선홍빛 물결이여, 솟구쳐라!"
 228	마라자이가 인접한 무작위 대상(아군 포함)에게 {g|Encyclopedia:MeleeAttacksGlossary}근접 공격{/g}을 {uip|Attacks|e955823f54d24088ae1fdefe88d3684d}회 합니다. 검을 두 자루 장비했다면 대신 각 검으로 {uip|DualAttack|e955823f54d24088ae1fdefe88d3684d}회씩 공격합니다. 이 {g|Encyclopedia:Ability}능력{/g}은 {g|Encyclopedia:AttacksPerTurn}턴당 공격 횟수 제한{/g}에 포함되지 않는 근접 {g|Encyclopedia:BurstAttacksGlossary}연사{/g} 공격이며, 검을 장비해야 사용할 수 있습니다.\n공격할 때마다 마라자이 자신에게는 항상 {g|Encyclopedia:BleedingEffect}출혈{/g}이 +<b>3</b>단계 부여되고, 대상에게는 {g|Encyclopedia:DamageGlossary}피해{/g}를 주었을 때만 부여됩니다. 이 출혈은 해당 대상의 기존 출혈 단계에 더해집니다.
